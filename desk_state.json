@@ -1,13 +1,12 @@
 {
- "generated": "2026-11-28T09:54:23.686849+00:00",
+ "generated": "2026-11-28T17:59:49.568897+00:00",
  "version": 2,
  "ticker": "NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final  //  NFL: DEN 5 - PIT 27 Final",
  "breaking": {
-  "id": "gnews:How to Safely Buy Sports Tickets For NBA",
-  "title": "How to Safely Buy Sports Tickets For NBA, NFL, NHL, MLB & More - Ticketmaster Blog",
-  "source": "Google News",
-  "age_min": 30,
-  "score": 0
+  "id": "espn:50622628",
+  "title": "Josh Johnson to start for the Cardinals",
+  "source": "ESPN NFL",
+  "age_min": 12.172896033333334
  },
  "games": [
   {
@@ -72,63 +71,53 @@
   },
   {
    "league": "NBA",
-   "name": "MIA @ NY",
-   "away": "MIA",
-   "away_score": "108",
-   "home": "NY",
-   "home_score": "105",
-   "status": "Final",
-   "date": "2026-11-28T00:00Z"
+   "name": "ORL @ WSH",
+   "away": "ORL",
+   "away_score": "0",
+   "home": "WSH",
+   "home_score": "0",
+   "status": "11/28 - 5:00 PM EST",
+   "date": "2026-11-28T22:00Z"
   },
   {
    "league": "NBA",
-   "name": "MIL @ DET",
-   "away": "MIL",
-   "away_score": "98",
-   "home": "DET",
-   "home_score": "113",
-   "status": "Final",
-   "date": "2026-11-28T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "PHI @ IND",
-   "away": "PHI",
-   "away_score": "111",
-   "home": "IND",
-   "home_score": "87",
-   "status": "Final",
-   "date": "2026-11-28T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "BKN @ TOR",
+   "name": "BKN @ CHA",
    "away": "BKN",
-   "away_score": "100",
-   "home": "TOR",
-   "home_score": "124",
-   "status": "Final",
-   "date": "2026-11-28T00:30Z"
+   "away_score": "0",
+   "home": "CHA",
+   "home_score": "0",
+   "status": "11/28 - 6:00 PM EST",
+   "date": "2026-11-28T23:00Z"
   },
   {
    "league": "NBA",
-   "name": "ATL @ BOS",
-   "away": "ATL",
-   "away_score": "87",
-   "home": "BOS",
-   "home_score": "86",
-   "status": "Final",
-   "date": "2026-11-28T01:00Z"
+   "name": "IND @ CHI",
+   "away": "IND",
+   "away_score": "0",
+   "home": "CHI",
+   "home_score": "0",
+   "status": "11/28 - 8:00 PM EST",
+   "date": "2026-11-29T01:00Z"
   },
   {
    "league": "NBA",
-   "name": "MEM @ MIN",
-   "away": "MEM",
-   "away_score": "114",
-   "home": "MIN",
-   "home_score": "109",
-   "status": "Final",
-   "date": "2026-11-28T01:30Z"
+   "name": "OKC @ MIL",
+   "away": "OKC",
+   "away_score": "0",
+   "home": "MIL",
+   "home_score": "0",
+   "status": "11/28 - 8:00 PM EST",
+   "date": "2026-11-29T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "PHI @ HOU",
+   "away": "PHI",
+   "away_score": "0",
+   "home": "HOU",
+   "home_score": "0",
+   "status": "11/28 - 8:30 PM EST",
+   "date": "2026-11-29T01:30Z"
   },
   {
    "league": "MLB",
@@ -162,24 +151,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1764h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1772h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 105848
+   "data_age_min": 106333
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1764h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1772h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 105848
+   "data_age_min": 106333
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1764h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1772h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 105848
+   "data_age_min": 106333
   }
  ],
  "sources": {
@@ -190,17 +179,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: How to Safely Buy Sports Tickets For NBA, NFL, NHL, MLB & More - Ticketmaster Blog",
+  "BREAKING: Josh Johnson to start for the Cardinals",
   "GB 13 - LAR 26 (Final)",
   "CHI 39 - DET 35 (Final)",
   "PHI 39 - DAL 38 (Final)",
   "KC 10 - BUF 13 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1764h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1764h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1764h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1772h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1772h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1772h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Brewers\u2013Rays Game 5 had October tension in every pitch, and Milwaukee delivered when the moment got loud."
+  "Brewers\u2013Rays Game 5 had October tension in every swing, and neither team made an inch feel easy."
  ],
- "script_hint": "Brewers\u2013Rays Game 5 had October tension in every pitch, and Milwaukee delivered when the moment got loud.  [brain]"
+ "script_hint": "Brewers\u2013Rays Game 5 had October tension in every swing, and neither team made an inch feel easy.  [brain]"
 }

@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50513896",
-  "espn:50515349",
-  "espn:50085674",
-  "espn:50514699",
-  "espn:50514496",
-  "espn:50513416",
-  "espn:50514320",
-  "espn:50515571",
-  "espn:50513467",
-  "gnews:Sports equinox on tap with MLB, NFL, NBA",
   "espn:50517561",
   "espn:50516834",
   "espn:50518350",
@@ -399,17 +389,27 @@
   "espn:50619616",
   "espn:50619615",
   "espn:50618251",
-  "gnews:How to Safely Buy Sports Tickets For NBA"
+  "gnews:How to Safely Buy Sports Tickets For NBA",
+  "espn:50622628",
+  "espn:50573508",
+  "espn:50573676",
+  "espn:50573297",
+  "espn:50573725",
+  "espn:50621894",
+  "espn:50620775",
+  "espn:50619806",
+  "gnews:From \u2018Game of the Week\u2019 to the Olympics:",
+  "gnews:Sports equinox underway with MLB, NFL, N"
  ],
  "recent_topics": [
-  "Sweeping the outfield for that first\u2011innings RBI, the Brewers\u2019 Tom Murphy sent the Ray\u2019s defense scrambling, setting the game\u2019s furious tone.",
   "With a jaw\u2011dropping blast for a walk\u2011off, the Brewers threw the Rays into a Monday night nightmare!",
   "Cole\u2019s raw, two\u2011run blast catapulted the Brewers to a 4\u20111 triumph, clinching a brutal Game 5 over the Rays.",
   "What a swing\u2011off! Matt Moore gives the Brewers a cue\u2011in, then left\u2011fielder Bryson Johnson turns the Rays\u2019 high\u2011scoring spree into a breathtaking .300\u2011off eight ",
   "Game 5, season on the line\u2014and Milwaukee and Tampa Bay brought every ounce of October pressure.",
   "Milwaukee and Tampa Bay turned Game 5 into a heavyweight fight\u2014exactly the kind of October baseball that makes every pitch feel enormous.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to slam the door.",
-  "Brewers\u2013Rays Game 5 had October tension in every pitch, and Milwaukee delivered when the moment got loud."
+  "Brewers\u2013Rays Game 5 had October tension in every pitch, and Milwaukee delivered when the moment got loud.",
+  "Brewers\u2013Rays Game 5 had October tension in every swing, and neither team made an inch feel easy."
  ],
  "used_highlight_pks": [
   849818,
