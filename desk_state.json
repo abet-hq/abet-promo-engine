@@ -1,123 +1,133 @@
 {
- "generated": "2026-11-29T13:07:57.478779+00:00",
+ "generated": "2026-11-29T21:17:48.674256+00:00",
  "version": 2,
- "ticker": "NFL: NO 0 - CIN 0 11/29 - 1:00 PM EST  //  NFL: NYG 0 - IND 0 11/29 - 1:00 PM EST  //  NFL: NYJ 0 - MIA 0 11/29 - 1:00 PM EST  //  NFL: ATL 0 - MIN 0 11/29 - 1:00 PM EST  //  NFL: TEN 0 - JAX 0 11/29 - 1:00 PM EST",
+ "ticker": "NFL: NYJ 23 - MIA 12 1:45 - 4th  //  NFL: BAL 23 - HOU 23 5:07 - OT  //  NFL: NE 0 - LAC 0 9:48 - 1st  //  NFL: NO 9 - CIN 19 Final  //  NFL: NYG 34 - IND 30 Final",
  "breaking": {
-  "id": "espn:50631132",
-  "title": "NFL expected to review catch rules again after recent controversial calls",
+  "id": "espn:50637153",
+  "title": "Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
   "source": "ESPN NFL",
-  "age_min": 3.1133124666666663
+  "age_min": 4.1613720333333335
  },
  "games": [
   {
    "league": "NFL",
-   "name": "NO @ CIN",
-   "away": "NO",
-   "away_score": "0",
-   "home": "CIN",
-   "home_score": "0",
-   "status": "11/29 - 1:00 PM EST",
-   "date": "2026-11-29T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "NYG @ IND",
-   "away": "NYG",
-   "away_score": "0",
-   "home": "IND",
-   "home_score": "0",
-   "status": "11/29 - 1:00 PM EST",
-   "date": "2026-11-29T18:00Z"
-  },
-  {
-   "league": "NFL",
    "name": "NYJ @ MIA",
    "away": "NYJ",
-   "away_score": "0",
+   "away_score": "23",
    "home": "MIA",
-   "home_score": "0",
-   "status": "11/29 - 1:00 PM EST",
-   "date": "2026-11-29T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "ATL @ MIN",
-   "away": "ATL",
-   "away_score": "0",
-   "home": "MIN",
-   "home_score": "0",
-   "status": "11/29 - 1:00 PM EST",
-   "date": "2026-11-29T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "TEN @ JAX",
-   "away": "TEN",
-   "away_score": "0",
-   "home": "JAX",
-   "home_score": "0",
-   "status": "11/29 - 1:00 PM EST",
+   "home_score": "12",
+   "status": "1:45 - 4th",
    "date": "2026-11-29T18:00Z"
   },
   {
    "league": "NFL",
    "name": "BAL @ HOU",
    "away": "BAL",
-   "away_score": "0",
+   "away_score": "23",
    "home": "HOU",
+   "home_score": "23",
+   "status": "5:07 - OT",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NE @ LAC",
+   "away": "NE",
+   "away_score": "0",
+   "home": "LAC",
    "home_score": "0",
-   "status": "11/29 - 1:00 PM EST",
+   "status": "9:48 - 1st",
+   "date": "2026-11-29T21:05Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NO @ CIN",
+   "away": "NO",
+   "away_score": "9",
+   "home": "CIN",
+   "home_score": "19",
+   "status": "Final",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NYG @ IND",
+   "away": "NYG",
+   "away_score": "34",
+   "home": "IND",
+   "home_score": "30",
+   "status": "Final",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "ATL @ MIN",
+   "away": "ATL",
+   "away_score": "14",
+   "home": "MIN",
+   "home_score": "28",
+   "status": "Final",
    "date": "2026-11-29T18:00Z"
   },
   {
    "league": "NBA",
-   "name": "ORL @ WSH",
+   "name": "MIA @ CLE",
+   "away": "MIA",
+   "away_score": "40",
+   "home": "CLE",
+   "home_score": "29",
+   "status": "10:04 - 2nd",
+   "date": "2026-11-29T20:30Z"
+  },
+  {
+   "league": "NBA",
+   "name": "LAL @ MEM",
+   "away": "LAL",
+   "away_score": "5",
+   "home": "MEM",
+   "home_score": "5",
+   "status": "9:00 - 1st",
+   "date": "2026-11-29T21:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "BOS @ SA",
+   "away": "BOS",
+   "away_score": "10",
+   "home": "SA",
+   "home_score": "7",
+   "status": "8:25 - 1st",
+   "date": "2026-11-29T21:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "PHX @ UTAH",
+   "away": "PHX",
+   "away_score": "0",
+   "home": "UTAH",
+   "home_score": "0",
+   "status": "11/29 - 5:00 PM EST",
+   "date": "2026-11-29T22:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "ORL @ DET",
    "away": "ORL",
-   "away_score": "116",
-   "home": "WSH",
-   "home_score": "91",
-   "status": "Final",
-   "date": "2026-11-28T22:00Z"
+   "away_score": "0",
+   "home": "DET",
+   "home_score": "0",
+   "status": "11/29 - 6:00 PM EST",
+   "date": "2026-11-29T23:00Z"
   },
   {
    "league": "NBA",
-   "name": "BKN @ CHA",
-   "away": "BKN",
-   "away_score": "118",
-   "home": "CHA",
-   "home_score": "116",
-   "status": "Final",
-   "date": "2026-11-28T23:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "IND @ CHI",
-   "away": "IND",
-   "away_score": "107",
-   "home": "CHI",
-   "home_score": "108",
-   "status": "Final",
-   "date": "2026-11-29T01:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "OKC @ MIL",
-   "away": "OKC",
-   "away_score": "111",
-   "home": "MIL",
-   "home_score": "119",
-   "status": "Final",
-   "date": "2026-11-29T01:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "PHI @ HOU",
-   "away": "PHI",
-   "away_score": "93",
-   "home": "HOU",
-   "home_score": "131",
-   "status": "Final",
-   "date": "2026-11-29T01:30Z"
+   "name": "ATL @ NY",
+   "away": "ATL",
+   "away_score": "0",
+   "home": "NY",
+   "home_score": "0",
+   "status": "11/29 - 6:00 PM EST",
+   "date": "2026-11-29T23:00Z"
   },
   {
    "league": "MLB",
@@ -201,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1791h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1800h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 107481
+   "data_age_min": 107971
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1791h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1800h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 107481
+   "data_age_min": 107971
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1791h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1800h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 107481
+   "data_age_min": 107971
   }
  ],
  "sources": {
@@ -229,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: NFL expected to review catch rules again after recent controversial calls",
-  "NO 0 - CIN 0 (11/29 - 1:00 PM EST)",
-  "NYG 0 - IND 0 (11/29 - 1:00 PM EST)",
-  "NYJ 0 - MIA 0 (11/29 - 1:00 PM EST)",
-  "ATL 0 - MIN 0 (11/29 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1791h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1791h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1791h old]",
+  "BREAKING: Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
+  "NYJ 23 - MIA 12 (1:45 - 4th)",
+  "BAL 23 - HOU 23 (5:07 - OT)",
+  "NE 0 - LAC 0 (9:48 - 1st)",
+  "NO 9 - CIN 19 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1800h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1800h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1800h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the nerve to make it count."
+  "Brewers-Rays Game 5 had October tension written all over it\u2014every pitch felt like the season was hanging in the balance."
  ],
- "script_hint": "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the nerve to make it count.  [brain]"
+ "script_hint": "Brewers-Rays Game 5 had October tension written all over it\u2014every pitch felt like the season was hanging in the balance.  [brain]"
 }

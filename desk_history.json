@@ -1,14 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50524576",
-  "espn:50524458",
-  "espn:50524109",
-  "espn:50523800",
-  "espn:50523527",
-  "espn:50525196",
-  "espn:50525193",
-  "espn:50523313",
-  "espn:50522225",
   "espn:50521964",
   "espn:50524552",
   "espn:50523891",
@@ -399,17 +390,26 @@
   "espn:50629217",
   "espn:50629197",
   "gnews:How Major League Soccer Can (Finally) Ri",
-  "gnews:Four Major Leagues, WNBA Finals Share a "
+  "gnews:Four Major Leagues, WNBA Finals Share a ",
+  "espn:50637153",
+  "espn:50633042",
+  "espn:50637064",
+  "espn:50588078",
+  "espn:50636193",
+  "espn:50635048",
+  "espn:50631436",
+  "espn:50634680",
+  "espn:50632981"
  ],
  "recent_topics": [
-  "Game 5, season on the line\u2014and Milwaukee and Tampa Bay brought every ounce of October pressure.",
   "Milwaukee and Tampa Bay turned Game 5 into a heavyweight fight\u2014exactly the kind of October baseball that makes every pitch feel enormous.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to slam the door.",
   "Brewers\u2013Rays Game 5 had October tension in every pitch, and Milwaukee delivered when the moment got loud.",
   "Brewers\u2013Rays Game 5 had October tension in every swing, and neither team made an inch feel easy.",
   "Game 5 gave us the kind of October baseball that makes every pitch feel like a plot twist.",
   "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014exactly the kind of baseball that makes one swing feel enormous.",
-  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the nerve to make it count."
+  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the nerve to make it count.",
+  "Brewers-Rays Game 5 had October tension written all over it\u2014every pitch felt like the season was hanging in the balance."
  ],
  "used_highlight_pks": [
   849818,
