@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-28T23:36:52.213783+00:00",
+ "generated": "2026-11-29T03:56:41.557262+00:00",
  "version": 2,
  "ticker": "NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final  //  NFL: DEN 5 - PIT 27 Final",
  "breaking": {
-  "id": "espn:50626450",
-  "title": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal",
-  "source": "ESPN MLB",
-  "age_min": 3.773160433333333
+  "id": "espn:50628996",
+  "title": "Indiana Pacers vs. Chicago Bulls: Game Highlights",
+  "source": "ESPN NBA",
+  "age_min": 0.8206534666666666
  },
  "games": [
   {
@@ -73,50 +73,50 @@
    "league": "NBA",
    "name": "ORL @ WSH",
    "away": "ORL",
-   "away_score": "85",
+   "away_score": "116",
    "home": "WSH",
-   "home_score": "51",
-   "status": "5:57 - 3rd",
+   "home_score": "91",
+   "status": "Final",
    "date": "2026-11-28T22:00Z"
   },
   {
    "league": "NBA",
    "name": "BKN @ CHA",
    "away": "BKN",
-   "away_score": "38",
+   "away_score": "118",
    "home": "CHA",
-   "home_score": "21",
-   "status": "0.1 - 1st",
+   "home_score": "116",
+   "status": "Final",
    "date": "2026-11-28T23:00Z"
   },
   {
    "league": "NBA",
    "name": "IND @ CHI",
    "away": "IND",
-   "away_score": "0",
+   "away_score": "107",
    "home": "CHI",
-   "home_score": "0",
-   "status": "11/28 - 8:00 PM EST",
+   "home_score": "108",
+   "status": "Final",
    "date": "2026-11-29T01:00Z"
   },
   {
    "league": "NBA",
    "name": "OKC @ MIL",
    "away": "OKC",
-   "away_score": "0",
+   "away_score": "111",
    "home": "MIL",
-   "home_score": "0",
-   "status": "11/28 - 8:00 PM EST",
+   "home_score": "119",
+   "status": "Final",
    "date": "2026-11-29T01:00Z"
   },
   {
    "league": "NBA",
    "name": "PHI @ HOU",
    "away": "PHI",
-   "away_score": "0",
+   "away_score": "93",
    "home": "HOU",
-   "home_score": "0",
-   "status": "11/28 - 8:30 PM EST",
+   "home_score": "131",
+   "status": "Final",
    "date": "2026-11-29T01:30Z"
   },
   {
@@ -151,24 +151,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1778h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1782h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 106670
+   "data_age_min": 106930
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1778h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1782h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 106670
+   "data_age_min": 106930
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1778h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1782h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 106670
+   "data_age_min": 106930
   }
  ],
  "sources": {
@@ -179,17 +179,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Sources: Mets extend OF Carson Benge on 8-year, $130M deal",
+  "BREAKING: Indiana Pacers vs. Chicago Bulls: Game Highlights",
   "GB 13 - LAR 26 (Final)",
   "CHI 39 - DET 35 (Final)",
   "PHI 39 - DAL 38 (Final)",
   "KC 10 - BUF 13 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1778h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1778h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1778h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1782h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1782h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1782h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Game 5 gave us the kind of October baseball that makes every pitch feel like a plot twist."
+  "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014exactly the kind of baseball that makes one swing feel enormous."
  ],
- "script_hint": "Game 5 gave us the kind of October baseball that makes every pitch feel like a plot twist.  [brain]"
+ "script_hint": "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014exactly the kind of baseball that makes one swing feel enormous.  [brain]"
 }
