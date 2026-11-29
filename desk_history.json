@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50522640",
-  "espn:50522531",
-  "espn:50521008",
-  "espn:50522801",
-  "espn:50521575",
-  "espn:50521531",
-  "espn:50521520",
-  "espn:50521511",
-  "espn:50521509",
-  "espn:50521866",
-  "espn:50521652",
-  "espn:50512111",
-  "espn:50524890",
   "espn:50524576",
   "espn:50524458",
   "espn:50524109",
@@ -399,17 +386,30 @@
   "espn:50629103",
   "espn:50629058",
   "espn:50628996",
-  "espn:50628147"
+  "espn:50628147",
+  "espn:50624170",
+  "espn:50624736",
+  "espn:50631132",
+  "espn:50119009",
+  "espn:50453172",
+  "espn:50573763",
+  "espn:50630419",
+  "espn:50630417",
+  "espn:50629974",
+  "espn:50629217",
+  "espn:50629197",
+  "gnews:How Major League Soccer Can (Finally) Ri",
+  "gnews:Four Major Leagues, WNBA Finals Share a "
  ],
  "recent_topics": [
-  "What a swing\u2011off! Matt Moore gives the Brewers a cue\u2011in, then left\u2011fielder Bryson Johnson turns the Rays\u2019 high\u2011scoring spree into a breathtaking .300\u2011off eight ",
   "Game 5, season on the line\u2014and Milwaukee and Tampa Bay brought every ounce of October pressure.",
   "Milwaukee and Tampa Bay turned Game 5 into a heavyweight fight\u2014exactly the kind of October baseball that makes every pitch feel enormous.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to slam the door.",
   "Brewers\u2013Rays Game 5 had October tension in every pitch, and Milwaukee delivered when the moment got loud.",
   "Brewers\u2013Rays Game 5 had October tension in every swing, and neither team made an inch feel easy.",
   "Game 5 gave us the kind of October baseball that makes every pitch feel like a plot twist.",
-  "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014exactly the kind of baseball that makes one swing feel enormous."
+  "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014exactly the kind of baseball that makes one swing feel enormous.",
+  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the nerve to make it count."
  ],
  "used_highlight_pks": [
   849818,

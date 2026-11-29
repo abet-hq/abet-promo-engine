@@ -1,70 +1,70 @@
 {
- "generated": "2026-11-29T03:56:41.557262+00:00",
+ "generated": "2026-11-29T13:07:57.478779+00:00",
  "version": 2,
- "ticker": "NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final  //  NFL: DEN 5 - PIT 27 Final",
+ "ticker": "NFL: NO 0 - CIN 0 11/29 - 1:00 PM EST  //  NFL: NYG 0 - IND 0 11/29 - 1:00 PM EST  //  NFL: NYJ 0 - MIA 0 11/29 - 1:00 PM EST  //  NFL: ATL 0 - MIN 0 11/29 - 1:00 PM EST  //  NFL: TEN 0 - JAX 0 11/29 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50628996",
-  "title": "Indiana Pacers vs. Chicago Bulls: Game Highlights",
-  "source": "ESPN NBA",
-  "age_min": 0.8206534666666666
+  "id": "espn:50631132",
+  "title": "NFL expected to review catch rules again after recent controversial calls",
+  "source": "ESPN NFL",
+  "age_min": 3.1133124666666663
  },
  "games": [
-  {
-   "league": "NFL",
-   "name": "GB @ LAR",
-   "away": "GB",
-   "away_score": "13",
-   "home": "LAR",
-   "home_score": "26",
-   "status": "Final",
-   "date": "2026-11-26T01:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "CHI @ DET",
-   "away": "CHI",
-   "away_score": "39",
-   "home": "DET",
-   "home_score": "35",
-   "status": "Final",
-   "date": "2026-11-26T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "PHI @ DAL",
-   "away": "PHI",
-   "away_score": "39",
-   "home": "DAL",
-   "home_score": "38",
-   "status": "Final",
-   "date": "2026-11-26T21:30Z"
-  },
-  {
-   "league": "NFL",
-   "name": "KC @ BUF",
-   "away": "KC",
-   "away_score": "10",
-   "home": "BUF",
-   "home_score": "13",
-   "status": "Final",
-   "date": "2026-11-27T01:20Z"
-  },
-  {
-   "league": "NFL",
-   "name": "DEN @ PIT",
-   "away": "DEN",
-   "away_score": "5",
-   "home": "PIT",
-   "home_score": "27",
-   "status": "Final",
-   "date": "2026-11-27T20:00Z"
-  },
   {
    "league": "NFL",
    "name": "NO @ CIN",
    "away": "NO",
    "away_score": "0",
    "home": "CIN",
+   "home_score": "0",
+   "status": "11/29 - 1:00 PM EST",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NYG @ IND",
+   "away": "NYG",
+   "away_score": "0",
+   "home": "IND",
+   "home_score": "0",
+   "status": "11/29 - 1:00 PM EST",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NYJ @ MIA",
+   "away": "NYJ",
+   "away_score": "0",
+   "home": "MIA",
+   "home_score": "0",
+   "status": "11/29 - 1:00 PM EST",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "ATL @ MIN",
+   "away": "ATL",
+   "away_score": "0",
+   "home": "MIN",
+   "home_score": "0",
+   "status": "11/29 - 1:00 PM EST",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "TEN @ JAX",
+   "away": "TEN",
+   "away_score": "0",
+   "home": "JAX",
+   "home_score": "0",
+   "status": "11/29 - 1:00 PM EST",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "BAL @ HOU",
+   "away": "BAL",
+   "away_score": "0",
+   "home": "HOU",
    "home_score": "0",
    "status": "11/29 - 1:00 PM EST",
    "date": "2026-11-29T18:00Z"
@@ -121,13 +121,63 @@
   },
   {
    "league": "MLB",
-   "name": "MIL @ TB",
-   "away": "MIL",
-   "away_score": "4",
-   "home": "TB",
-   "home_score": "1",
-   "status": "Final",
-   "date": "2026-10-29T00:00Z"
+   "name": "CLE @ CIN",
+   "away": "CLE",
+   "away_score": "0",
+   "home": "CIN",
+   "home_score": "0",
+   "status": "TBD",
+   "date": "2027-02-19T05:00Z"
+  },
+  {
+   "league": "MLB",
+   "name": "COL @ ARI",
+   "away": "COL",
+   "away_score": "0",
+   "home": "ARI",
+   "home_score": "0",
+   "status": "TBD",
+   "date": "2027-02-19T05:00Z"
+  },
+  {
+   "league": "MLB",
+   "name": "WSH @ HOU",
+   "away": "WSH",
+   "away_score": "0",
+   "home": "HOU",
+   "home_score": "0",
+   "status": "TBD",
+   "date": "2027-02-19T05:00Z"
+  },
+  {
+   "league": "MLB",
+   "name": "ARI @ SF",
+   "away": "ARI",
+   "away_score": "0",
+   "home": "SF",
+   "home_score": "0",
+   "status": "TBD",
+   "date": "2027-02-19T05:00Z"
+  },
+  {
+   "league": "MLB",
+   "name": "TOR @ PIT",
+   "away": "TOR",
+   "away_score": "0",
+   "home": "PIT",
+   "home_score": "0",
+   "status": "TBD",
+   "date": "2027-02-19T05:00Z"
+  },
+  {
+   "league": "MLB",
+   "name": "PHI @ DET",
+   "away": "PHI",
+   "away_score": "0",
+   "home": "DET",
+   "home_score": "0",
+   "status": "TBD",
+   "date": "2027-02-19T05:00Z"
   }
  ],
  "highlights": [
@@ -151,24 +201,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1782h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1791h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 106930
+   "data_age_min": 107481
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1782h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1791h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 106930
+   "data_age_min": 107481
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1782h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1791h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 106930
+   "data_age_min": 107481
   }
  ],
  "sources": {
@@ -179,17 +229,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Indiana Pacers vs. Chicago Bulls: Game Highlights",
-  "GB 13 - LAR 26 (Final)",
-  "CHI 39 - DET 35 (Final)",
-  "PHI 39 - DAL 38 (Final)",
-  "KC 10 - BUF 13 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1782h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1782h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1782h old]",
+  "BREAKING: NFL expected to review catch rules again after recent controversial calls",
+  "NO 0 - CIN 0 (11/29 - 1:00 PM EST)",
+  "NYG 0 - IND 0 (11/29 - 1:00 PM EST)",
+  "NYJ 0 - MIA 0 (11/29 - 1:00 PM EST)",
+  "ATL 0 - MIN 0 (11/29 - 1:00 PM EST)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1791h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1791h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1791h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014exactly the kind of baseball that makes one swing feel enormous."
+  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the nerve to make it count."
  ],
- "script_hint": "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014exactly the kind of baseball that makes one swing feel enormous.  [brain]"
+ "script_hint": "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the nerve to make it count.  [brain]"
 }
