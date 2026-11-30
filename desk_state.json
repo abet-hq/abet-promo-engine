@@ -1,73 +1,73 @@
 {
- "generated": "2026-11-30T02:52:07.303611+00:00",
+ "generated": "2026-11-30T13:05:27.601505+00:00",
  "version": 2,
- "ticker": "NFL: LV 3 - CLE 10 Halftime  //  NFL: NO 9 - CIN 19 Final  //  NFL: NYG 34 - IND 30 Final  //  NFL: NYJ 23 - MIA 12 Final  //  NFL: ATL 14 - MIN 28 Final",
+ "ticker": "NFL: CAR 0 - TB 0 11/30 - 8:15 PM EST  //  NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final",
  "breaking": {
-  "id": "espn:50640607",
-  "title": "Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
-  "source": "ESPN NBA",
-  "age_min": 0.8434558833333334
+  "id": "espn:50644007",
+  "title": "Sources: Jaguars fear starting LT Walker Little will miss rest of season",
+  "source": "ESPN NFL",
+  "age_min": 30.759260700000002
  },
  "games": [
   {
    "league": "NFL",
-   "name": "LV @ CLE",
-   "away": "LV",
-   "away_score": "3",
-   "home": "CLE",
-   "home_score": "10",
-   "status": "Halftime",
-   "date": "2026-11-30T01:20Z"
+   "name": "CAR @ TB",
+   "away": "CAR",
+   "away_score": "0",
+   "home": "TB",
+   "home_score": "0",
+   "status": "11/30 - 8:15 PM EST",
+   "date": "2026-12-01T01:15Z"
   },
   {
    "league": "NFL",
-   "name": "NO @ CIN",
-   "away": "NO",
-   "away_score": "9",
-   "home": "CIN",
-   "home_score": "19",
+   "name": "GB @ LAR",
+   "away": "GB",
+   "away_score": "13",
+   "home": "LAR",
+   "home_score": "26",
    "status": "Final",
-   "date": "2026-11-29T18:00Z"
+   "date": "2026-11-26T01:00Z"
   },
   {
    "league": "NFL",
-   "name": "NYG @ IND",
-   "away": "NYG",
-   "away_score": "34",
-   "home": "IND",
-   "home_score": "30",
+   "name": "CHI @ DET",
+   "away": "CHI",
+   "away_score": "39",
+   "home": "DET",
+   "home_score": "35",
    "status": "Final",
-   "date": "2026-11-29T18:00Z"
+   "date": "2026-11-26T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "NYJ @ MIA",
-   "away": "NYJ",
-   "away_score": "23",
-   "home": "MIA",
-   "home_score": "12",
+   "name": "PHI @ DAL",
+   "away": "PHI",
+   "away_score": "39",
+   "home": "DAL",
+   "home_score": "38",
    "status": "Final",
-   "date": "2026-11-29T18:00Z"
+   "date": "2026-11-26T21:30Z"
   },
   {
    "league": "NFL",
-   "name": "ATL @ MIN",
-   "away": "ATL",
-   "away_score": "14",
-   "home": "MIN",
-   "home_score": "28",
+   "name": "KC @ BUF",
+   "away": "KC",
+   "away_score": "10",
+   "home": "BUF",
+   "home_score": "13",
    "status": "Final",
-   "date": "2026-11-29T18:00Z"
+   "date": "2026-11-27T01:20Z"
   },
   {
    "league": "NFL",
-   "name": "TEN @ JAX",
-   "away": "TEN",
-   "away_score": "20",
-   "home": "JAX",
-   "home_score": "37",
+   "name": "DEN @ PIT",
+   "away": "DEN",
+   "away_score": "5",
+   "home": "PIT",
+   "home_score": "27",
    "status": "Final",
-   "date": "2026-11-29T18:00Z"
+   "date": "2026-11-27T20:00Z"
   },
   {
    "league": "NBA",
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1805h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1815h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 108305
+   "data_age_min": 108919
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1805h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1815h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 108305
+   "data_age_min": 108919
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1805h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1815h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 108305
+   "data_age_min": 108919
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
-  "LV 3 - CLE 10 (Halftime)",
-  "NO 9 - CIN 19 (Final)",
-  "NYG 34 - IND 30 (Final)",
-  "NYJ 23 - MIA 12 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1805h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1805h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1805h old]",
+  "BREAKING: Sources: Jaguars fear starting LT Walker Little will miss rest of season",
+  "CAR 0 - TB 0 (11/30 - 8:15 PM EST)",
+  "GB 13 - LAR 26 (Final)",
+  "CHI 39 - DET 35 (Final)",
+  "PHI 39 - DAL 38 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1815h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1815h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1815h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "This Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every out feel expensive."
+  "The Brewers-Rays Game 5 had October tension in every pitch\u2014Milwaukee made the biggest moments count."
  ],
- "script_hint": "This Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every out feel expensive.  [brain]"
+ "script_hint": "The Brewers-Rays Game 5 had October tension in every pitch\u2014Milwaukee made the biggest moments count.  [brain]"
 }
