@@ -1,43 +1,23 @@
 {
- "generated": "2026-11-29T21:17:48.674256+00:00",
+ "generated": "2026-11-30T02:52:07.303611+00:00",
  "version": 2,
- "ticker": "NFL: NYJ 23 - MIA 12 1:45 - 4th  //  NFL: BAL 23 - HOU 23 5:07 - OT  //  NFL: NE 0 - LAC 0 9:48 - 1st  //  NFL: NO 9 - CIN 19 Final  //  NFL: NYG 34 - IND 30 Final",
+ "ticker": "NFL: LV 3 - CLE 10 Halftime  //  NFL: NO 9 - CIN 19 Final  //  NFL: NYG 34 - IND 30 Final  //  NFL: NYJ 23 - MIA 12 Final  //  NFL: ATL 14 - MIN 28 Final",
  "breaking": {
-  "id": "espn:50637153",
-  "title": "Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
-  "source": "ESPN NFL",
-  "age_min": 4.1613720333333335
+  "id": "espn:50640607",
+  "title": "Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
+  "source": "ESPN NBA",
+  "age_min": 0.8434558833333334
  },
  "games": [
   {
    "league": "NFL",
-   "name": "NYJ @ MIA",
-   "away": "NYJ",
-   "away_score": "23",
-   "home": "MIA",
-   "home_score": "12",
-   "status": "1:45 - 4th",
-   "date": "2026-11-29T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "BAL @ HOU",
-   "away": "BAL",
-   "away_score": "23",
-   "home": "HOU",
-   "home_score": "23",
-   "status": "5:07 - OT",
-   "date": "2026-11-29T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "NE @ LAC",
-   "away": "NE",
-   "away_score": "0",
-   "home": "LAC",
-   "home_score": "0",
-   "status": "9:48 - 1st",
-   "date": "2026-11-29T21:05Z"
+   "name": "LV @ CLE",
+   "away": "LV",
+   "away_score": "3",
+   "home": "CLE",
+   "home_score": "10",
+   "status": "Halftime",
+   "date": "2026-11-30T01:20Z"
   },
   {
    "league": "NFL",
@@ -61,6 +41,16 @@
   },
   {
    "league": "NFL",
+   "name": "NYJ @ MIA",
+   "away": "NYJ",
+   "away_score": "23",
+   "home": "MIA",
+   "home_score": "12",
+   "status": "Final",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
+   "league": "NFL",
    "name": "ATL @ MIN",
    "away": "ATL",
    "away_score": "14",
@@ -70,63 +60,73 @@
    "date": "2026-11-29T18:00Z"
   },
   {
+   "league": "NFL",
+   "name": "TEN @ JAX",
+   "away": "TEN",
+   "away_score": "20",
+   "home": "JAX",
+   "home_score": "37",
+   "status": "Final",
+   "date": "2026-11-29T18:00Z"
+  },
+  {
    "league": "NBA",
    "name": "MIA @ CLE",
    "away": "MIA",
-   "away_score": "40",
+   "away_score": "124",
    "home": "CLE",
-   "home_score": "29",
-   "status": "10:04 - 2nd",
+   "home_score": "119",
+   "status": "Final",
    "date": "2026-11-29T20:30Z"
   },
   {
    "league": "NBA",
    "name": "LAL @ MEM",
    "away": "LAL",
-   "away_score": "5",
+   "away_score": "103",
    "home": "MEM",
-   "home_score": "5",
-   "status": "9:00 - 1st",
+   "home_score": "95",
+   "status": "Final",
    "date": "2026-11-29T21:00Z"
   },
   {
    "league": "NBA",
    "name": "BOS @ SA",
    "away": "BOS",
-   "away_score": "10",
+   "away_score": "105",
    "home": "SA",
-   "home_score": "7",
-   "status": "8:25 - 1st",
+   "home_score": "126",
+   "status": "Final",
    "date": "2026-11-29T21:00Z"
   },
   {
    "league": "NBA",
    "name": "PHX @ UTAH",
    "away": "PHX",
-   "away_score": "0",
+   "away_score": "105",
    "home": "UTAH",
-   "home_score": "0",
-   "status": "11/29 - 5:00 PM EST",
+   "home_score": "112",
+   "status": "Final",
    "date": "2026-11-29T22:00Z"
   },
   {
    "league": "NBA",
    "name": "ORL @ DET",
    "away": "ORL",
-   "away_score": "0",
+   "away_score": "108",
    "home": "DET",
-   "home_score": "0",
-   "status": "11/29 - 6:00 PM EST",
+   "home_score": "101",
+   "status": "Final",
    "date": "2026-11-29T23:00Z"
   },
   {
    "league": "NBA",
    "name": "ATL @ NY",
    "away": "ATL",
-   "away_score": "0",
+   "away_score": "132",
    "home": "NY",
-   "home_score": "0",
-   "status": "11/29 - 6:00 PM EST",
+   "home_score": "108",
+   "status": "Final",
    "date": "2026-11-29T23:00Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1800h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1805h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 107971
+   "data_age_min": 108305
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1800h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1805h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 107971
+   "data_age_min": 108305
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1800h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1805h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 107971
+   "data_age_min": 108305
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
-  "NYJ 23 - MIA 12 (1:45 - 4th)",
-  "BAL 23 - HOU 23 (5:07 - OT)",
-  "NE 0 - LAC 0 (9:48 - 1st)",
+  "BREAKING: Ja Morant returns with 24 points, 10 assists to key Blazers' rally",
+  "LV 3 - CLE 10 (Halftime)",
   "NO 9 - CIN 19 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1800h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1800h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1800h old]",
+  "NYG 34 - IND 30 (Final)",
+  "NYJ 23 - MIA 12 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1805h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1805h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1805h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Brewers-Rays Game 5 had October tension written all over it\u2014every pitch felt like the season was hanging in the balance."
+  "This Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every out feel expensive."
  ],
- "script_hint": "Brewers-Rays Game 5 had October tension written all over it\u2014every pitch felt like the season was hanging in the balance.  [brain]"
+ "script_hint": "This Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every out feel expensive.  [brain]"
 }
