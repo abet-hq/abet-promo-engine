@@ -1,22 +1,22 @@
 {
- "generated": "2026-11-30T13:05:27.601505+00:00",
+ "generated": "2026-12-01T03:52:37.193610+00:00",
  "version": 2,
- "ticker": "NFL: CAR 0 - TB 0 11/30 - 8:15 PM EST  //  NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final",
+ "ticker": "NFL: CAR 38 - TB 20 9:25 - 4th  //  NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final",
  "breaking": {
-  "id": "espn:50644007",
-  "title": "Sources: Jaguars fear starting LT Walker Little will miss rest of season",
-  "source": "ESPN NFL",
-  "age_min": 30.759260700000002
+  "id": "espn:50650204",
+  "title": "Rollins, Ware pace Bucks to 132-125 win over Spurs with Wembanyama sidelined",
+  "source": "ESPN NBA",
+  "age_min": 5.990732066666666
  },
  "games": [
   {
    "league": "NFL",
    "name": "CAR @ TB",
    "away": "CAR",
-   "away_score": "0",
+   "away_score": "38",
    "home": "TB",
-   "home_score": "0",
-   "status": "11/30 - 8:15 PM EST",
+   "home_score": "20",
+   "status": "9:25 - 4th",
    "date": "2026-12-01T01:15Z"
   },
   {
@@ -71,63 +71,63 @@
   },
   {
    "league": "NBA",
-   "name": "MIA @ CLE",
-   "away": "MIA",
-   "away_score": "124",
-   "home": "CLE",
-   "home_score": "119",
-   "status": "Final",
-   "date": "2026-11-29T20:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "LAL @ MEM",
-   "away": "LAL",
+   "name": "WSH @ CHA",
+   "away": "WSH",
    "away_score": "103",
-   "home": "MEM",
-   "home_score": "95",
+   "home": "CHA",
+   "home_score": "115",
    "status": "Final",
-   "date": "2026-11-29T21:00Z"
+   "date": "2026-12-01T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "BOS @ SA",
-   "away": "BOS",
-   "away_score": "105",
-   "home": "SA",
-   "home_score": "126",
-   "status": "Final",
-   "date": "2026-11-29T21:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "PHX @ UTAH",
-   "away": "PHX",
-   "away_score": "105",
-   "home": "UTAH",
+   "name": "DEN @ DET",
+   "away": "DEN",
+   "away_score": "99",
+   "home": "DET",
    "home_score": "112",
    "status": "Final",
-   "date": "2026-11-29T22:00Z"
+   "date": "2026-12-01T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "ORL @ DET",
-   "away": "ORL",
-   "away_score": "108",
-   "home": "DET",
+   "name": "OKC @ BKN",
+   "away": "OKC",
+   "away_score": "109",
+   "home": "BKN",
    "home_score": "101",
    "status": "Final",
-   "date": "2026-11-29T23:00Z"
+   "date": "2026-12-01T00:30Z"
   },
   {
    "league": "NBA",
-   "name": "ATL @ NY",
-   "away": "ATL",
-   "away_score": "132",
-   "home": "NY",
-   "home_score": "108",
+   "name": "LAL @ HOU",
+   "away": "LAL",
+   "away_score": "105",
+   "home": "HOU",
+   "home_score": "110",
    "status": "Final",
-   "date": "2026-11-29T23:00Z"
+   "date": "2026-12-01T00:30Z"
+  },
+  {
+   "league": "NBA",
+   "name": "BOS @ DAL",
+   "away": "BOS",
+   "away_score": "125",
+   "home": "DAL",
+   "home_score": "101",
+   "status": "Final",
+   "date": "2026-12-01T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "SA @ MIL",
+   "away": "SA",
+   "away_score": "125",
+   "home": "MIL",
+   "home_score": "132",
+   "status": "Final",
+   "date": "2026-12-01T01:00Z"
   },
   {
    "league": "MLB",
@@ -141,43 +141,13 @@
   },
   {
    "league": "MLB",
-   "name": "COL @ ARI",
-   "away": "COL",
-   "away_score": "0",
-   "home": "ARI",
-   "home_score": "0",
-   "status": "TBD",
-   "date": "2027-02-19T05:00Z"
-  },
-  {
-   "league": "MLB",
-   "name": "WSH @ HOU",
-   "away": "WSH",
-   "away_score": "0",
-   "home": "HOU",
-   "home_score": "0",
-   "status": "TBD",
-   "date": "2027-02-19T05:00Z"
-  },
-  {
-   "league": "MLB",
-   "name": "ARI @ SF",
-   "away": "ARI",
-   "away_score": "0",
-   "home": "SF",
-   "home_score": "0",
-   "status": "TBD",
-   "date": "2027-02-19T05:00Z"
-  },
-  {
-   "league": "MLB",
    "name": "TOR @ PIT",
    "away": "TOR",
    "away_score": "0",
    "home": "PIT",
    "home_score": "0",
-   "status": "TBD",
-   "date": "2027-02-19T05:00Z"
+   "status": "2/19 - 1:05 PM EST",
+   "date": "2027-02-19T18:05Z"
   },
   {
    "league": "MLB",
@@ -186,8 +156,38 @@
    "away_score": "0",
    "home": "DET",
    "home_score": "0",
-   "status": "TBD",
-   "date": "2027-02-19T05:00Z"
+   "status": "2/19 - 1:05 PM EST",
+   "date": "2027-02-19T18:05Z"
+  },
+  {
+   "league": "MLB",
+   "name": "ATL @ BAL",
+   "away": "ATL",
+   "away_score": "0",
+   "home": "BAL",
+   "home_score": "0",
+   "status": "2/19 - 1:05 PM EST",
+   "date": "2027-02-19T18:05Z"
+  },
+  {
+   "league": "MLB",
+   "name": "NYY @ TOR",
+   "away": "NYY",
+   "away_score": "0",
+   "home": "TOR",
+   "home_score": "0",
+   "status": "2/19 - 1:07 PM EST",
+   "date": "2027-02-19T18:07Z"
+  },
+  {
+   "league": "MLB",
+   "name": "MIA @ NYM",
+   "away": "MIA",
+   "away_score": "0",
+   "home": "NYM",
+   "home_score": "0",
+   "status": "2/19 - 1:10 PM EST",
+   "date": "2027-02-19T18:10Z"
   }
  ],
  "highlights": [
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1815h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1830h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 108919
+   "data_age_min": 109806
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1815h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1830h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 108919
+   "data_age_min": 109806
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1815h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1830h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 108919
+   "data_age_min": 109806
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Sources: Jaguars fear starting LT Walker Little will miss rest of season",
-  "CAR 0 - TB 0 (11/30 - 8:15 PM EST)",
+  "BREAKING: Rollins, Ware pace Bucks to 132-125 win over Spurs with Wembanyama sidelined",
+  "CAR 38 - TB 20 (9:25 - 4th)",
   "GB 13 - LAR 26 (Final)",
   "CHI 39 - DET 35 (Final)",
   "PHI 39 - DAL 38 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1815h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1815h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1815h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1830h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1830h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1830h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "The Brewers-Rays Game 5 had October tension in every pitch\u2014Milwaukee made the biggest moments count."
+  "Game 5 delivered October baseball at its best: tight tension, sharp execution, and no room for a lazy pitch."
  ],
- "script_hint": "The Brewers-Rays Game 5 had October tension in every pitch\u2014Milwaukee made the biggest moments count.  [brain]"
+ "script_hint": "Game 5 delivered October baseball at its best: tight tension, sharp execution, and no room for a lazy pitch.  [brain]"
 }
