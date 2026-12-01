@@ -1,24 +1,14 @@
 {
- "generated": "2026-12-01T03:52:37.193610+00:00",
+ "generated": "2026-12-01T22:19:29.965082+00:00",
  "version": 2,
- "ticker": "NFL: CAR 38 - TB 20 9:25 - 4th  //  NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final",
+ "ticker": "NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final  //  NFL: DEN 5 - PIT 27 Final",
  "breaking": {
-  "id": "espn:50650204",
-  "title": "Rollins, Ware pace Bucks to 132-125 win over Spurs with Wembanyama sidelined",
-  "source": "ESPN NBA",
-  "age_min": 5.990732066666666
+  "id": "espn:50657236",
+  "title": "Seahawks put QB Drew Lock on IR due to lingering elbow injury",
+  "source": "ESPN NFL",
+  "age_min": 6.7733363833333335
  },
  "games": [
-  {
-   "league": "NFL",
-   "name": "CAR @ TB",
-   "away": "CAR",
-   "away_score": "38",
-   "home": "TB",
-   "home_score": "20",
-   "status": "9:25 - 4th",
-   "date": "2026-12-01T01:15Z"
-  },
   {
    "league": "NFL",
    "name": "GB @ LAR",
@@ -70,64 +60,74 @@
    "date": "2026-11-27T20:00Z"
   },
   {
-   "league": "NBA",
-   "name": "WSH @ CHA",
-   "away": "WSH",
-   "away_score": "103",
-   "home": "CHA",
-   "home_score": "115",
+   "league": "NFL",
+   "name": "NO @ CIN",
+   "away": "NO",
+   "away_score": "9",
+   "home": "CIN",
+   "home_score": "19",
    "status": "Final",
-   "date": "2026-12-01T00:00Z"
+   "date": "2026-11-29T18:00Z"
   },
   {
    "league": "NBA",
-   "name": "DEN @ DET",
-   "away": "DEN",
-   "away_score": "99",
-   "home": "DET",
-   "home_score": "112",
-   "status": "Final",
-   "date": "2026-12-01T00:00Z"
+   "name": "IND @ CLE",
+   "away": "IND",
+   "away_score": "0",
+   "home": "CLE",
+   "home_score": "0",
+   "status": "12/1 - 7:00 PM EST",
+   "date": "2026-12-02T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "OKC @ BKN",
-   "away": "OKC",
-   "away_score": "109",
-   "home": "BKN",
-   "home_score": "101",
-   "status": "Final",
-   "date": "2026-12-01T00:30Z"
+   "name": "MEM @ PHI",
+   "away": "MEM",
+   "away_score": "0",
+   "home": "PHI",
+   "home_score": "0",
+   "status": "12/1 - 7:00 PM EST",
+   "date": "2026-12-02T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "LAL @ HOU",
-   "away": "LAL",
-   "away_score": "105",
+   "name": "ATL @ MIA",
+   "away": "ATL",
+   "away_score": "0",
+   "home": "MIA",
+   "home_score": "0",
+   "status": "12/1 - 7:30 PM EST",
+   "date": "2026-12-02T00:30Z"
+  },
+  {
+   "league": "NBA",
+   "name": "NY @ CHI",
+   "away": "NY",
+   "away_score": "0",
+   "home": "CHI",
+   "home_score": "0",
+   "status": "12/1 - 8:00 PM EST",
+   "date": "2026-12-02T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "TOR @ HOU",
+   "away": "TOR",
+   "away_score": "0",
    "home": "HOU",
-   "home_score": "110",
-   "status": "Final",
-   "date": "2026-12-01T00:30Z"
+   "home_score": "0",
+   "status": "12/1 - 8:30 PM EST",
+   "date": "2026-12-02T01:30Z"
   },
   {
    "league": "NBA",
-   "name": "BOS @ DAL",
-   "away": "BOS",
-   "away_score": "125",
-   "home": "DAL",
-   "home_score": "101",
-   "status": "Final",
-   "date": "2026-12-01T01:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "SA @ MIL",
-   "away": "SA",
-   "away_score": "125",
-   "home": "MIL",
-   "home_score": "132",
-   "status": "Final",
-   "date": "2026-12-01T01:00Z"
+   "name": "LAC @ PHX",
+   "away": "LAC",
+   "away_score": "0",
+   "home": "PHX",
+   "home_score": "0",
+   "status": "12/1 - 9:00 PM EST",
+   "date": "2026-12-02T02:00Z"
   },
   {
    "league": "MLB",
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1830h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1849h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 109806
+   "data_age_min": 110913
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1830h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1849h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 109806
+   "data_age_min": 110913
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1830h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1849h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 109806
+   "data_age_min": 110913
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Rollins, Ware pace Bucks to 132-125 win over Spurs with Wembanyama sidelined",
-  "CAR 38 - TB 20 (9:25 - 4th)",
+  "BREAKING: Seahawks put QB Drew Lock on IR due to lingering elbow injury",
   "GB 13 - LAR 26 (Final)",
   "CHI 39 - DET 35 (Final)",
   "PHI 39 - DAL 38 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1830h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1830h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1830h old]",
+  "KC 10 - BUF 13 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1849h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1849h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1849h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Game 5 delivered October baseball at its best: tight tension, sharp execution, and no room for a lazy pitch."
+  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned one win into a full-on survival test."
  ],
- "script_hint": "Game 5 delivered October baseball at its best: tight tension, sharp execution, and no room for a lazy pitch.  [brain]"
+ "script_hint": "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned one win into a full-on survival test.  [brain]"
 }
