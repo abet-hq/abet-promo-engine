@@ -1,133 +1,133 @@
 {
- "generated": "2026-12-01T22:19:29.965082+00:00",
+ "generated": "2026-12-02T17:44:09.306790+00:00",
  "version": 2,
- "ticker": "NFL: GB 13 - LAR 26 Final  //  NFL: CHI 39 - DET 35 Final  //  NFL: PHI 39 - DAL 38 Final  //  NFL: KC 10 - BUF 13 Final  //  NFL: DEN 5 - PIT 27 Final",
+ "ticker": "NFL: KC 0 - LAR 0 12/3 - 8:15 PM EST  //  NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50657236",
-  "title": "Seahawks put QB Drew Lock on IR due to lingering elbow injury",
+  "id": "espn:50665449",
+  "title": "Source: Cowboys guard T.J. Bass to have knee scoped, out rest of regular season",
   "source": "ESPN NFL",
-  "age_min": 6.7733363833333335
+  "age_min": 6.614855700000001
  },
  "games": [
   {
    "league": "NFL",
-   "name": "GB @ LAR",
-   "away": "GB",
-   "away_score": "13",
-   "home": "LAR",
-   "home_score": "26",
-   "status": "Final",
-   "date": "2026-11-26T01:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "CHI @ DET",
-   "away": "CHI",
-   "away_score": "39",
-   "home": "DET",
-   "home_score": "35",
-   "status": "Final",
-   "date": "2026-11-26T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "PHI @ DAL",
-   "away": "PHI",
-   "away_score": "39",
-   "home": "DAL",
-   "home_score": "38",
-   "status": "Final",
-   "date": "2026-11-26T21:30Z"
-  },
-  {
-   "league": "NFL",
-   "name": "KC @ BUF",
+   "name": "KC @ LAR",
    "away": "KC",
-   "away_score": "10",
-   "home": "BUF",
-   "home_score": "13",
-   "status": "Final",
-   "date": "2026-11-27T01:20Z"
+   "away_score": "0",
+   "home": "LAR",
+   "home_score": "0",
+   "status": "12/3 - 8:15 PM EST",
+   "date": "2026-12-04T01:15Z"
   },
   {
    "league": "NFL",
-   "name": "DEN @ PIT",
-   "away": "DEN",
-   "away_score": "5",
-   "home": "PIT",
-   "home_score": "27",
-   "status": "Final",
-   "date": "2026-11-27T20:00Z"
+   "name": "DET @ ATL",
+   "away": "DET",
+   "away_score": "0",
+   "home": "ATL",
+   "home_score": "0",
+   "status": "12/6 - 1:00 PM EST",
+   "date": "2026-12-06T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "NO @ CIN",
-   "away": "NO",
-   "away_score": "9",
-   "home": "CIN",
-   "home_score": "19",
-   "status": "Final",
-   "date": "2026-11-29T18:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "IND @ CLE",
-   "away": "IND",
-   "away_score": "0",
-   "home": "CLE",
-   "home_score": "0",
-   "status": "12/1 - 7:00 PM EST",
-   "date": "2026-12-02T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "MEM @ PHI",
-   "away": "MEM",
-   "away_score": "0",
-   "home": "PHI",
-   "home_score": "0",
-   "status": "12/1 - 7:00 PM EST",
-   "date": "2026-12-02T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "ATL @ MIA",
-   "away": "ATL",
-   "away_score": "0",
-   "home": "MIA",
-   "home_score": "0",
-   "status": "12/1 - 7:30 PM EST",
-   "date": "2026-12-02T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "NY @ CHI",
-   "away": "NY",
+   "name": "JAX @ CHI",
+   "away": "JAX",
    "away_score": "0",
    "home": "CHI",
    "home_score": "0",
-   "status": "12/1 - 8:00 PM EST",
-   "date": "2026-12-02T01:00Z"
+   "status": "12/6 - 1:00 PM EST",
+   "date": "2026-12-06T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "CIN @ CLE",
+   "away": "CIN",
+   "away_score": "0",
+   "home": "CLE",
+   "home_score": "0",
+   "status": "12/6 - 1:00 PM EST",
+   "date": "2026-12-06T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "WSH @ TEN",
+   "away": "WSH",
+   "away_score": "0",
+   "home": "TEN",
+   "home_score": "0",
+   "status": "12/6 - 1:00 PM EST",
+   "date": "2026-12-06T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "GB @ NO",
+   "away": "GB",
+   "away_score": "0",
+   "home": "NO",
+   "home_score": "0",
+   "status": "12/6 - 1:00 PM EST",
+   "date": "2026-12-06T18:00Z"
   },
   {
    "league": "NBA",
-   "name": "TOR @ HOU",
-   "away": "TOR",
+   "name": "MEM @ DET",
+   "away": "MEM",
    "away_score": "0",
-   "home": "HOU",
+   "home": "DET",
    "home_score": "0",
-   "status": "12/1 - 8:30 PM EST",
-   "date": "2026-12-02T01:30Z"
+   "status": "12/2 - 7:00 PM EST",
+   "date": "2026-12-03T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "LAC @ PHX",
-   "away": "LAC",
+   "name": "DEN @ PHI",
+   "away": "DEN",
    "away_score": "0",
-   "home": "PHX",
+   "home": "PHI",
    "home_score": "0",
-   "status": "12/1 - 9:00 PM EST",
-   "date": "2026-12-02T02:00Z"
+   "status": "12/2 - 7:00 PM EST",
+   "date": "2026-12-03T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "CHA @ BOS",
+   "away": "CHA",
+   "away_score": "0",
+   "home": "BOS",
+   "home_score": "0",
+   "status": "12/2 - 7:30 PM EST",
+   "date": "2026-12-03T00:30Z"
+  },
+  {
+   "league": "NBA",
+   "name": "ORL @ DAL",
+   "away": "ORL",
+   "away_score": "0",
+   "home": "DAL",
+   "home_score": "0",
+   "status": "12/2 - 8:00 PM EST",
+   "date": "2026-12-03T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "NY @ MIL",
+   "away": "NY",
+   "away_score": "0",
+   "home": "MIL",
+   "home_score": "0",
+   "status": "12/2 - 8:00 PM EST",
+   "date": "2026-12-03T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "LAL @ NO",
+   "away": "LAL",
+   "away_score": "0",
+   "home": "NO",
+   "home_score": "0",
+   "status": "12/2 - 8:00 PM EST",
+   "date": "2026-12-03T01:00Z"
   },
   {
    "league": "MLB",
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1849h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1868h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 110913
+   "data_age_min": 112077
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1849h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1868h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 110913
+   "data_age_min": 112077
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1849h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1868h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 110913
+   "data_age_min": 112077
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Seahawks put QB Drew Lock on IR due to lingering elbow injury",
-  "GB 13 - LAR 26 (Final)",
-  "CHI 39 - DET 35 (Final)",
-  "PHI 39 - DAL 38 (Final)",
-  "KC 10 - BUF 13 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1849h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1849h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1849h old]",
+  "BREAKING: Source: Cowboys guard T.J. Bass to have knee scoped, out rest of regular season",
+  "KC 0 - LAR 0 (12/3 - 8:15 PM EST)",
+  "DET 0 - ATL 0 (12/6 - 1:00 PM EST)",
+  "JAX 0 - CHI 0 (12/6 - 1:00 PM EST)",
+  "CIN 0 - CLE 0 (12/6 - 1:00 PM EST)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1868h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1868h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1868h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned one win into a full-on survival test."
+  "That Game 5 was a pressure cooker, and Milwaukee and Tampa Bay gave every inning a pulse."
  ],
- "script_hint": "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned one win into a full-on survival test.  [brain]"
+ "script_hint": "That Game 5 was a pressure cooker, and Milwaukee and Tampa Bay gave every inning a pulse.  [brain]"
 }
