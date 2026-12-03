@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T17:44:09.306790+00:00",
+ "generated": "2026-12-03T19:05:22.475046+00:00",
  "version": 2,
  "ticker": "NFL: KC 0 - LAR 0 12/3 - 8:15 PM EST  //  NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50665449",
-  "title": "Source: Cowboys guard T.J. Bass to have knee scoped, out rest of regular season",
-  "source": "ESPN NFL",
-  "age_min": 6.614855700000001
+  "id": "espn:50647164",
+  "title": "What the MLB lockout means for the free agents left on the market",
+  "source": "ESPN MLB",
+  "age_min": 2.5607914666666667
  },
  "games": [
   {
@@ -71,63 +71,33 @@
   },
   {
    "league": "NBA",
-   "name": "MEM @ DET",
-   "away": "MEM",
+   "name": "WSH @ MIA",
+   "away": "WSH",
    "away_score": "0",
-   "home": "DET",
+   "home": "MIA",
    "home_score": "0",
-   "status": "12/2 - 7:00 PM EST",
-   "date": "2026-12-03T00:00Z"
+   "status": "12/3 - 7:30 PM EST",
+   "date": "2026-12-04T00:30Z"
   },
   {
    "league": "NBA",
-   "name": "DEN @ PHI",
-   "away": "DEN",
+   "name": "CLE @ CHI",
+   "away": "CLE",
    "away_score": "0",
-   "home": "PHI",
+   "home": "CHI",
    "home_score": "0",
-   "status": "12/2 - 7:00 PM EST",
-   "date": "2026-12-03T00:00Z"
+   "status": "12/3 - 8:00 PM EST",
+   "date": "2026-12-04T01:00Z"
   },
   {
    "league": "NBA",
-   "name": "CHA @ BOS",
-   "away": "CHA",
+   "name": "UTAH @ POR",
+   "away": "UTAH",
    "away_score": "0",
-   "home": "BOS",
+   "home": "POR",
    "home_score": "0",
-   "status": "12/2 - 7:30 PM EST",
-   "date": "2026-12-03T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "ORL @ DAL",
-   "away": "ORL",
-   "away_score": "0",
-   "home": "DAL",
-   "home_score": "0",
-   "status": "12/2 - 8:00 PM EST",
-   "date": "2026-12-03T01:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "NY @ MIL",
-   "away": "NY",
-   "away_score": "0",
-   "home": "MIL",
-   "home_score": "0",
-   "status": "12/2 - 8:00 PM EST",
-   "date": "2026-12-03T01:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "LAL @ NO",
-   "away": "LAL",
-   "away_score": "0",
-   "home": "NO",
-   "home_score": "0",
-   "status": "12/2 - 8:00 PM EST",
-   "date": "2026-12-03T01:00Z"
+   "status": "12/3 - 10:00 PM EST",
+   "date": "2026-12-04T03:00Z"
   },
   {
    "league": "MLB",
@@ -211,24 +181,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1868h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1893h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 112077
+   "data_age_min": 113599
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1868h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1893h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 112077
+   "data_age_min": 113599
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1868h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1893h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 112077
+   "data_age_min": 113599
   }
  ],
  "sources": {
@@ -239,17 +209,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Source: Cowboys guard T.J. Bass to have knee scoped, out rest of regular season",
+  "BREAKING: What the MLB lockout means for the free agents left on the market",
   "KC 0 - LAR 0 (12/3 - 8:15 PM EST)",
   "DET 0 - ATL 0 (12/6 - 1:00 PM EST)",
   "JAX 0 - CHI 0 (12/6 - 1:00 PM EST)",
   "CIN 0 - CLE 0 (12/6 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1868h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1868h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1868h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1893h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1893h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1893h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "That Game 5 was a pressure cooker, and Milwaukee and Tampa Bay gave every inning a pulse."
+  "That Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every inch feel earned."
  ],
- "script_hint": "That Game 5 was a pressure cooker, and Milwaukee and Tampa Bay gave every inning a pulse.  [brain]"
+ "script_hint": "That Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every inch feel earned.  [brain]"
 }
