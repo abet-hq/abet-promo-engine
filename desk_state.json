@@ -1,22 +1,23 @@
 {
- "generated": "2026-12-03T19:05:22.475046+00:00",
+ "generated": "2026-12-04T09:56:03.324340+00:00",
  "version": 2,
- "ticker": "NFL: KC 0 - LAR 0 12/3 - 8:15 PM EST  //  NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST",
+ "ticker": "NFL: KC 17 - LAR 10 Final  //  NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50647164",
-  "title": "What the MLB lockout means for the free agents left on the market",
-  "source": "ESPN MLB",
-  "age_min": 2.5607914666666667
+  "id": "gnews:How Canadian Sports Fans Follow the NFL,",
+  "title": "How Canadian Sports Fans Follow the NFL, NBA, and MLB From North of the Border - NGSC Sports -",
+  "source": "Google News",
+  "age_min": 30,
+  "score": 0
  },
  "games": [
   {
    "league": "NFL",
    "name": "KC @ LAR",
    "away": "KC",
-   "away_score": "0",
+   "away_score": "17",
    "home": "LAR",
-   "home_score": "0",
-   "status": "12/3 - 8:15 PM EST",
+   "home_score": "10",
+   "status": "Final",
    "date": "2026-12-04T01:15Z"
   },
   {
@@ -73,30 +74,30 @@
    "league": "NBA",
    "name": "WSH @ MIA",
    "away": "WSH",
-   "away_score": "0",
+   "away_score": "121",
    "home": "MIA",
-   "home_score": "0",
-   "status": "12/3 - 7:30 PM EST",
+   "home_score": "125",
+   "status": "Final",
    "date": "2026-12-04T00:30Z"
   },
   {
    "league": "NBA",
    "name": "CLE @ CHI",
    "away": "CLE",
-   "away_score": "0",
+   "away_score": "116",
    "home": "CHI",
-   "home_score": "0",
-   "status": "12/3 - 8:00 PM EST",
+   "home_score": "104",
+   "status": "Final",
    "date": "2026-12-04T01:00Z"
   },
   {
    "league": "NBA",
    "name": "UTAH @ POR",
    "away": "UTAH",
-   "away_score": "0",
+   "away_score": "109",
    "home": "POR",
-   "home_score": "0",
-   "status": "12/3 - 10:00 PM EST",
+   "home_score": "118",
+   "status": "Final",
    "date": "2026-12-04T03:00Z"
   },
   {
@@ -181,24 +182,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1893h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1908h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 113599
+   "data_age_min": 114489
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1893h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1908h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 113599
+   "data_age_min": 114489
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1893h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1908h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 113599
+   "data_age_min": 114489
   }
  ],
  "sources": {
@@ -209,17 +210,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: What the MLB lockout means for the free agents left on the market",
-  "KC 0 - LAR 0 (12/3 - 8:15 PM EST)",
+  "BREAKING: How Canadian Sports Fans Follow the NFL, NBA, and MLB From North of the Border - NGSC Sports -",
+  "KC 17 - LAR 10 (Final)",
   "DET 0 - ATL 0 (12/6 - 1:00 PM EST)",
   "JAX 0 - CHI 0 (12/6 - 1:00 PM EST)",
   "CIN 0 - CLE 0 (12/6 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1893h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1893h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1893h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1908h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1908h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1908h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "That Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every inch feel earned."
+  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers had the sharper edge when it mattered."
  ],
- "script_hint": "That Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every inch feel earned.  [brain]"
+ "script_hint": "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers had the sharper edge when it mattered.  [brain]"
 }
