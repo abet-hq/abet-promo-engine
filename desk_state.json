@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T18:49:47.142186+00:00",
+ "generated": "2026-12-05T01:36:36.764835+00:00",
  "version": 2,
  "ticker": "NFL: KC 17 - LAR 10 Final  //  NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50685826",
-  "title": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
-  "source": "ESPN NFL",
-  "age_min": 27.957869883333334
+  "id": "espn:50688056",
+  "title": "Trail Blazers president of business operations Dewayne Hankins to step down",
+  "source": "ESPN NBA",
+  "age_min": 1.5886843
  },
  "games": [
   {
@@ -73,10 +73,10 @@
    "league": "NBA",
    "name": "PHI @ ATL",
    "away": "PHI",
-   "away_score": "0",
+   "away_score": "64",
    "home": "ATL",
-   "home_score": "0",
-   "status": "12/4 - 7:00 PM EST",
+   "home_score": "58",
+   "status": "8:07 - 3rd",
    "date": "2026-12-05T00:00Z"
   },
   {
@@ -171,24 +171,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1917h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1924h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 115023
+   "data_age_min": 115430
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1917h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1924h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 115023
+   "data_age_min": 115430
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1917h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1924h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 115023
+   "data_age_min": 115430
   }
  ],
  "sources": {
@@ -199,17 +199,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
+  "BREAKING: Trail Blazers president of business operations Dewayne Hankins to step down",
   "KC 17 - LAR 10 (Final)",
   "DET 0 - ATL 0 (12/6 - 1:00 PM EST)",
   "JAX 0 - CHI 0 (12/6 - 1:00 PM EST)",
   "CIN 0 - CLE 0 (12/6 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1917h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1917h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1917h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1924h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1924h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1924h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Game 5 had the tension of October baseball and the kind of finish that makes every pitch feel personal."
+  "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch."
  ],
- "script_hint": "Game 5 had the tension of October baseball and the kind of finish that makes every pitch feel personal.  [brain]"
+ "script_hint": "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch.  [brain]"
 }

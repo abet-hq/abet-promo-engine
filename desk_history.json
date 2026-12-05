@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50562956",
-  "espn:50535179",
-  "espn:49881131",
-  "espn:50562283",
-  "espn:50562182",
-  "espn:50560887",
-  "espn:50566873",
-  "espn:50566741",
-  "espn:50566642",
-  "espn:39286200",
-  "espn:50565801",
-  "espn:50563342",
-  "espn:50566635",
   "espn:50566482",
   "espn:50564924",
   "espn:50564049",
@@ -399,17 +386,30 @@
   "espn:50679190",
   "espn:50677325",
   "gnews:2026 Holiday gift guide: Stuff sports fa",
-  "gnews:Trump says he could be involved in MLB l"
+  "gnews:Trump says he could be involved in MLB l",
+  "espn:50677030",
+  "espn:50675196",
+  "espn:50646292",
+  "espn:50687151",
+  "espn:50686885",
+  "espn:50679283",
+  "espn:50688056",
+  "espn:50687617",
+  "espn:50687378",
+  "espn:50687095",
+  "espn:50686106",
+  "espn:50687535",
+  "gnews:What is DAZN? How to watch your local te"
  ],
  "recent_topics": [
-  "This Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every out feel expensive.",
   "The Brewers-Rays Game 5 had October tension in every pitch\u2014Milwaukee made the biggest moments count.",
   "Game 5 delivered October baseball at its best: tight tension, sharp execution, and no room for a lazy pitch.",
   "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned one win into a full-on survival test.",
   "That Game 5 was a pressure cooker, and Milwaukee and Tampa Bay gave every inning a pulse.",
   "That Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every inch feel earned.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers had the sharper edge when it mattered.",
-  "Game 5 had the tension of October baseball and the kind of finish that makes every pitch feel personal."
+  "Game 5 had the tension of October baseball and the kind of finish that makes every pitch feel personal.",
+  "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch."
  ],
  "used_highlight_pks": [
   849818,
