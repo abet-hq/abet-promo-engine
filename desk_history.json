@@ -1,11 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50566482",
-  "espn:50564924",
-  "espn:50564049",
-  "espn:50565674",
-  "espn:50521081",
-  "espn:50565569",
   "espn:50569582",
   "espn:50569390",
   "espn:50569388",
@@ -399,17 +393,23 @@
   "espn:50687095",
   "espn:50686106",
   "espn:50687535",
-  "gnews:What is DAZN? How to watch your local te"
+  "gnews:What is DAZN? How to watch your local te",
+  "espn:50690481",
+  "espn:50690380",
+  "espn:50690379",
+  "espn:50690378",
+  "espn:50690377",
+  "gnews:The Cap Question: An SBJ analysis challe"
  ],
  "recent_topics": [
-  "The Brewers-Rays Game 5 had October tension in every pitch\u2014Milwaukee made the biggest moments count.",
   "Game 5 delivered October baseball at its best: tight tension, sharp execution, and no room for a lazy pitch.",
   "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned one win into a full-on survival test.",
   "That Game 5 was a pressure cooker, and Milwaukee and Tampa Bay gave every inning a pulse.",
   "That Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every inch feel earned.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers had the sharper edge when it mattered.",
   "Game 5 had the tension of October baseball and the kind of finish that makes every pitch feel personal.",
-  "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch."
+  "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch.",
+  "Brewers\u2013Rays Game 5 had October written all over it: every pitch felt like it could flip the series."
  ],
  "used_highlight_pks": [
   849818,

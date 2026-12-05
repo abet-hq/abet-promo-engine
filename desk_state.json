@@ -1,12 +1,13 @@
 {
- "generated": "2026-12-05T01:36:36.764835+00:00",
+ "generated": "2026-12-05T09:47:55.525006+00:00",
  "version": 2,
  "ticker": "NFL: KC 17 - LAR 10 Final  //  NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50688056",
-  "title": "Trail Blazers president of business operations Dewayne Hankins to step down",
-  "source": "ESPN NBA",
-  "age_min": 1.5886843
+  "id": "gnews:The Cap Question: An SBJ analysis challe",
+  "title": "The Cap Question: An SBJ analysis challenges conventional wisdom about the merits of a salary cap - Sports Business Journal",
+  "source": "Google News",
+  "age_min": 30,
+  "score": 0
  },
  "games": [
   {
@@ -73,20 +74,20 @@
    "league": "NBA",
    "name": "PHI @ ATL",
    "away": "PHI",
-   "away_score": "64",
+   "away_score": "98",
    "home": "ATL",
-   "home_score": "58",
-   "status": "8:07 - 3rd",
+   "home_score": "107",
+   "status": "Final",
    "date": "2026-12-05T00:00Z"
   },
   {
    "league": "NBA",
    "name": "SA @ DAL",
    "away": "SA",
-   "away_score": "0",
+   "away_score": "129",
    "home": "DAL",
-   "home_score": "0",
-   "status": "12/4 - 9:30 PM EST",
+   "home_score": "122",
+   "status": "Final",
    "date": "2026-12-05T02:30Z"
   },
   {
@@ -171,24 +172,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1924h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1932h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 115430
+   "data_age_min": 115921
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1924h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1932h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 115430
+   "data_age_min": 115921
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1924h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1932h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 115430
+   "data_age_min": 115921
   }
  ],
  "sources": {
@@ -199,17 +200,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Trail Blazers president of business operations Dewayne Hankins to step down",
+  "BREAKING: The Cap Question: An SBJ analysis challenges conventional wisdom about the merits of a salary cap - Sports Business Journal",
   "KC 17 - LAR 10 (Final)",
   "DET 0 - ATL 0 (12/6 - 1:00 PM EST)",
   "JAX 0 - CHI 0 (12/6 - 1:00 PM EST)",
   "CIN 0 - CLE 0 (12/6 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1924h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1924h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1924h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1932h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1932h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1932h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch."
+  "Brewers\u2013Rays Game 5 had October written all over it: every pitch felt like it could flip the series."
  ],
- "script_hint": "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch.  [brain]"
+ "script_hint": "Brewers\u2013Rays Game 5 had October written all over it: every pitch felt like it could flip the series.  [brain]"
 }
