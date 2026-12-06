@@ -1,9 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50569206",
-  "espn:50569015",
-  "espn:50568964",
-  "espn:50568860",
   "espn:50568810",
   "espn:50567971",
   "espn:50521569",
@@ -399,17 +395,21 @@
   "espn:50648261",
   "espn:49797082",
   "espn:50648044",
-  "espn:50692608"
+  "espn:50692608",
+  "espn:50694733",
+  "espn:50693489",
+  "espn:50693720",
+  "espn:50695591"
  ],
  "recent_topics": [
-  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned one win into a full-on survival test.",
   "That Game 5 was a pressure cooker, and Milwaukee and Tampa Bay gave every inning a pulse.",
   "That Brewers\u2013Rays Game 5 had October tension in every pitch\u2014and Milwaukee and Tampa Bay made every inch feel earned.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers had the sharper edge when it mattered.",
   "Game 5 had the tension of October baseball and the kind of finish that makes every pitch feel personal.",
   "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch.",
   "Brewers\u2013Rays Game 5 had October written all over it: every pitch felt like it could flip the series.",
-  "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014Milwaukee brought the thunder when it mattered most."
+  "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014Milwaukee brought the thunder when it mattered most.",
+  "Game 5 had October tension in every pitch\u2014the Brewers and Rays turned this series into a heavyweight fight."
  ],
  "used_highlight_pks": [
   849818,

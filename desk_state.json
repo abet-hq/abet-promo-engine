@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T18:39:55.653114+00:00",
+ "generated": "2026-12-06T00:35:07.427240+00:00",
  "version": 2,
  "ticker": "NFL: KC 17 - LAR 10 Final  //  NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50693557",
-  "title": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+  "id": "espn:50694733",
+  "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
   "source": "ESPN NFL",
-  "age_min": 12.977462050000002
+  "age_min": 30.291123533333334
  },
  "games": [
   {
@@ -171,24 +171,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1941h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1947h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 116453
+   "data_age_min": 116808
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1941h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1947h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 116453
+   "data_age_min": 116808
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1941h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1947h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 116453
+   "data_age_min": 116808
   }
  ],
  "sources": {
@@ -199,17 +199,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+  "BREAKING: Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
   "KC 17 - LAR 10 (Final)",
   "DET 0 - ATL 0 (12/6 - 1:00 PM EST)",
   "JAX 0 - CHI 0 (12/6 - 1:00 PM EST)",
   "CIN 0 - CLE 0 (12/6 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1941h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1941h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1941h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1947h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1947h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1947h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014Milwaukee brought the thunder when it mattered most."
+  "Game 5 had October tension in every pitch\u2014the Brewers and Rays turned this series into a heavyweight fight."
  ],
- "script_hint": "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014Milwaukee brought the thunder when it mattered most.  [brain]"
+ "script_hint": "Game 5 had October tension in every pitch\u2014the Brewers and Rays turned this series into a heavyweight fight.  [brain]"
 }
