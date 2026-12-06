@@ -1,12 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50565876",
-  "espn:50558987",
-  "espn:50572252",
-  "espn:50571229",
-  "espn:50570668",
-  "espn:50569693",
-  "espn:50552449",
   "espn:50525075",
   "gnews:NFL Has No Plan to Follow MLB, NBA in Lo",
   "gnews:Beyond the Game: Tracking 2026\u2019s Pro Spo",
@@ -399,17 +392,24 @@
   "espn:50679596",
   "espn:50702100",
   "espn:50702168",
-  "espn:50701117"
+  "espn:50701117",
+  "espn:50708457",
+  "espn:50703785",
+  "espn:50708134",
+  "espn:50708060",
+  "espn:50707662",
+  "espn:50707547",
+  "espn:50708144"
  ],
  "recent_topics": [
-  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers had the sharper edge when it mattered.",
   "Game 5 had the tension of October baseball and the kind of finish that makes every pitch feel personal.",
   "Brewers\u2013Rays Game 5 had October bite: every swing felt loaded, and neither side gave an inch.",
   "Brewers\u2013Rays Game 5 had October written all over it: every pitch felt like it could flip the series.",
   "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014Milwaukee brought the thunder when it mattered most.",
   "Game 5 had October tension in every pitch\u2014the Brewers and Rays turned this series into a heavyweight fight.",
   "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned every inch into a fight.",
-  "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee came out swinging when it mattered most."
+  "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee came out swinging when it mattered most.",
+  "That Game 5 clash had October tension from the first pitch\u2014Milwaukee and Tampa Bay refused to give an inch."
  ],
  "used_highlight_pks": [
   849818,
