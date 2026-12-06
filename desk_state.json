@@ -1,24 +1,9 @@
 {
- "generated": "2026-12-06T00:35:07.427240+00:00",
+ "generated": "2026-12-06T08:13:53.552673+00:00",
  "version": 2,
- "ticker": "NFL: KC 17 - LAR 10 Final  //  NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST",
- "breaking": {
-  "id": "espn:50694733",
-  "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
-  "source": "ESPN NFL",
-  "age_min": 30.291123533333334
- },
+ "ticker": "NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST  //  NFL: GB 0 - NO 0 12/6 - 1:00 PM EST",
+ "breaking": null,
  "games": [
-  {
-   "league": "NFL",
-   "name": "KC @ LAR",
-   "away": "KC",
-   "away_score": "17",
-   "home": "LAR",
-   "home_score": "10",
-   "status": "Final",
-   "date": "2026-12-04T01:15Z"
-  },
   {
    "league": "NFL",
    "name": "DET @ ATL",
@@ -70,23 +55,33 @@
    "date": "2026-12-06T18:00Z"
   },
   {
+   "league": "NFL",
+   "name": "SF @ NYG",
+   "away": "SF",
+   "away_score": "0",
+   "home": "NYG",
+   "home_score": "0",
+   "status": "12/6 - 1:00 PM EST",
+   "date": "2026-12-06T18:00Z"
+  },
+  {
    "league": "NBA",
    "name": "BOS @ DET",
    "away": "BOS",
-   "away_score": "0",
+   "away_score": "117",
    "home": "DET",
-   "home_score": "0",
-   "status": "12/5 - 7:30 PM EST",
+   "home_score": "103",
+   "status": "Final",
    "date": "2026-12-06T00:30Z"
   },
   {
    "league": "NBA",
    "name": "MEM @ POR",
    "away": "MEM",
-   "away_score": "0",
+   "away_score": "102",
    "home": "POR",
-   "home_score": "0",
-   "status": "12/5 - 10:00 PM EST",
+   "home_score": "88",
+   "status": "Final",
    "date": "2026-12-06T03:00Z"
   },
   {
@@ -171,24 +166,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1947h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1954h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 116808
+   "data_age_min": 117267
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1947h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1954h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 116808
+   "data_age_min": 117267
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1947h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1954h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 116808
+   "data_age_min": 117267
   }
  ],
  "sources": {
@@ -199,17 +194,16 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
-  "KC 17 - LAR 10 (Final)",
   "DET 0 - ATL 0 (12/6 - 1:00 PM EST)",
   "JAX 0 - CHI 0 (12/6 - 1:00 PM EST)",
   "CIN 0 - CLE 0 (12/6 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1947h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1947h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1947h old]",
+  "WSH 0 - TEN 0 (12/6 - 1:00 PM EST)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1954h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1954h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1954h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Game 5 had October tension in every pitch\u2014the Brewers and Rays turned this series into a heavyweight fight."
+  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned every inch into a fight."
  ],
- "script_hint": "Game 5 had October tension in every pitch\u2014the Brewers and Rays turned this series into a heavyweight fight.  [brain]"
+ "script_hint": "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned every inch into a fight.  [brain]"
 }
