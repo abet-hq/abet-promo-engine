@@ -1,8 +1,13 @@
 {
- "generated": "2026-12-06T08:13:53.552673+00:00",
+ "generated": "2026-12-06T17:15:16.271651+00:00",
  "version": 2,
  "ticker": "NFL: DET 0 - ATL 0 12/6 - 1:00 PM EST  //  NFL: JAX 0 - CHI 0 12/6 - 1:00 PM EST  //  NFL: CIN 0 - CLE 0 12/6 - 1:00 PM EST  //  NFL: WSH 0 - TEN 0 12/6 - 1:00 PM EST  //  NFL: GB 0 - NO 0 12/6 - 1:00 PM EST",
- "breaking": null,
+ "breaking": {
+  "id": "espn:50703237",
+  "title": "Bengals WR Tee Higgins a last-minute scratch vs. Browns; 2nd straight game out",
+  "source": "ESPN NFL",
+  "age_min": 3.6387403666666667
+ },
  "games": [
   {
    "league": "NFL",
@@ -66,23 +71,63 @@
   },
   {
    "league": "NBA",
-   "name": "BOS @ DET",
-   "away": "BOS",
-   "away_score": "117",
-   "home": "DET",
-   "home_score": "103",
-   "status": "Final",
-   "date": "2026-12-06T00:30Z"
+   "name": "PHX @ HOU",
+   "away": "PHX",
+   "away_score": "0",
+   "home": "HOU",
+   "home_score": "0",
+   "status": "12/6 - 3:30 PM EST",
+   "date": "2026-12-06T20:30Z"
   },
   {
    "league": "NBA",
-   "name": "MEM @ POR",
-   "away": "MEM",
-   "away_score": "102",
-   "home": "POR",
-   "home_score": "88",
-   "status": "Final",
-   "date": "2026-12-06T03:00Z"
+   "name": "MIL @ UTAH",
+   "away": "MIL",
+   "away_score": "0",
+   "home": "UTAH",
+   "home_score": "0",
+   "status": "12/6 - 5:00 PM EST",
+   "date": "2026-12-06T22:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "ORL @ CLE",
+   "away": "ORL",
+   "away_score": "0",
+   "home": "CLE",
+   "home_score": "0",
+   "status": "12/6 - 6:00 PM EST",
+   "date": "2026-12-06T23:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "WSH @ NY",
+   "away": "WSH",
+   "away_score": "0",
+   "home": "NY",
+   "home_score": "0",
+   "status": "12/6 - 6:00 PM EST",
+   "date": "2026-12-06T23:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "LAC @ MIN",
+   "away": "LAC",
+   "away_score": "0",
+   "home": "MIN",
+   "home_score": "0",
+   "status": "12/6 - 7:00 PM EST",
+   "date": "2026-12-07T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "LAL @ OKC",
+   "away": "LAL",
+   "away_score": "0",
+   "home": "OKC",
+   "home_score": "0",
+   "status": "12/6 - 7:00 PM EST",
+   "date": "2026-12-07T00:00Z"
   },
   {
    "league": "MLB",
@@ -166,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1954h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1963h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 117267
+   "data_age_min": 117808
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1954h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1963h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 117267
+   "data_age_min": 117808
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1954h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1963h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 117267
+   "data_age_min": 117808
   }
  ],
  "sources": {
@@ -194,16 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
+  "BREAKING: Bengals WR Tee Higgins a last-minute scratch vs. Browns; 2nd straight game out",
   "DET 0 - ATL 0 (12/6 - 1:00 PM EST)",
   "JAX 0 - CHI 0 (12/6 - 1:00 PM EST)",
   "CIN 0 - CLE 0 (12/6 - 1:00 PM EST)",
   "WSH 0 - TEN 0 (12/6 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1954h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1954h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1954h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 1963h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 1963h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 1963h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned every inch into a fight."
+  "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee came out swinging when it mattered most."
  ],
- "script_hint": "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned every inch into a fight.  [brain]"
+ "script_hint": "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee came out swinging when it mattered most.  [brain]"
 }
