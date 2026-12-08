@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50585635",
-  "espn:50585562",
-  "espn:50585543",
-  "espn:50584319",
-  "espn:50584006",
-  "espn:50584000",
-  "espn:50318517",
-  "espn:50473334",
-  "espn:50585003",
-  "espn:50584880",
-  "espn:50584756",
-  "gnews:Sports Franchise Values Expected To Keep",
-  "gnews:The Sports Equinox 2026: When MLB, NBA, ",
   "espn:50589757",
   "espn:50588773",
   "espn:50587324",
@@ -399,17 +386,30 @@
   "espn:39908218",
   "espn:50715063",
   "espn:50714680",
-  "gnews:Team Valuations Outpace Surge in America"
+  "gnews:Team Valuations Outpace Surge in America",
+  "espn:50723014",
+  "espn:50718552",
+  "espn:50712074",
+  "espn:50712030",
+  "espn:50711961",
+  "espn:50700327",
+  "espn:50710083",
+  "espn:50721156",
+  "espn:50720273",
+  "espn:50720165",
+  "espn:50714955",
+  "espn:50715816",
+  "espn:49425027"
  ],
  "recent_topics": [
-  "Brewers\u2013Rays Game 5 had October tension in every pitch\u2014Milwaukee brought the thunder when it mattered most.",
   "Game 5 had October tension in every pitch\u2014the Brewers and Rays turned this series into a heavyweight fight.",
   "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned every inch into a fight.",
   "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee came out swinging when it mattered most.",
   "That Game 5 clash had October tension from the first pitch\u2014Milwaukee and Tampa Bay refused to give an inch.",
   "Game 5 had October written all over it\u2014the Brewers and Rays turned every inning into a pressure test.",
   "Milwaukee and Tampa Bay turned Game 5 into a nerve-jangler\u2014one swing had the power to flip the whole series.",
-  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned baseball into a full-on nerve test."
+  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned baseball into a full-on nerve test.",
+  "Game 5 had postseason grit in every inning\u2014the Brewers and Rays turned pressure into the whole show."
  ],
  "used_highlight_pks": [
   849818,
