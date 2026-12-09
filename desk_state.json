@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T17:01:37.249817+00:00",
+ "generated": "2026-12-09T02:37:54.346088+00:00",
  "version": 2,
  "ticker": "NFL: KC 17 - LAR 10 Final  //  NFL: DET 20 - ATL 12 Final  //  NFL: JAX 9 - CHI 27 Final  //  NFL: CIN 10 - CLE 27 Final  //  NFL: WSH 20 - TEN 27 Final",
  "breaking": {
-  "id": "espn:50723014",
-  "title": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
-  "source": "ESPN NFL",
-  "age_min": 0.5238924666666667
+  "id": "espn:50717440",
+  "title": "NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
+  "source": "ESPN NBA",
+  "age_min": 4.807516916666667
  },
  "games": [
   {
@@ -73,10 +73,10 @@
    "league": "NBA",
    "name": "BOS @ ATL",
    "away": "BOS",
-   "away_score": "0",
+   "away_score": "111",
    "home": "ATL",
-   "home_score": "0",
-   "status": "12/8 - 7:00 PM EST",
+   "home_score": "97",
+   "status": "Final",
    "date": "2026-12-09T00:00Z"
   },
   {
@@ -171,45 +171,45 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2011h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2021h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 120675
+   "data_age_min": 121251
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2011h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2021h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 120675
+   "data_age_min": 121251
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2011h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2021h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 120675
+   "data_age_min": 121251
   }
  ],
  "sources": {
   "espn": true,
-  "reddit": false,
+  "reddit": true,
   "mlb_statsapi": true,
   "abet_board": true
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
+  "BREAKING: NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
   "KC 17 - LAR 10 (Final)",
   "DET 20 - ATL 12 (Final)",
   "JAX 9 - CHI 27 (Final)",
   "CIN 10 - CLE 27 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2011h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2011h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2011h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2021h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2021h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2021h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Game 5 had postseason grit in every inning\u2014the Brewers and Rays turned pressure into the whole show."
+  "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like it could swing on a dime."
  ],
- "script_hint": "Game 5 had postseason grit in every inning\u2014the Brewers and Rays turned pressure into the whole show.  [brain]"
+ "script_hint": "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like it could swing on a dime.  [brain]"
 }
