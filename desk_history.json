@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50593396",
-  "espn:50570870",
-  "espn:50572372",
-  "espn:50593112",
-  "espn:50592810",
-  "espn:50592591",
-  "espn:50592672",
-  "espn:50389727",
-  "espn:50587119",
-  "espn:50583781",
-  "espn:50584790",
-  "espn:50575245",
-  "espn:50575214",
   "gnews:NFL, MLB, NBA, other pro leagues band to",
   "gnews:Sports equinox brings NFL, MLB, NBA, NHL",
   "espn:50598716",
@@ -399,17 +386,30 @@
   "espn:50726030",
   "espn:50723479",
   "gnews:The Sports Equinox 2026: When MLB, NBA, ",
-  "gnews:20 Best Athletes to Wear Jersey Number 0"
+  "gnews:20 Best Athletes to Wear Jersey Number 0",
+  "espn:50731944",
+  "espn:50731933",
+  "espn:50731851",
+  "espn:50731748",
+  "espn:50731224",
+  "espn:50731619",
+  "espn:50715077",
+  "espn:50730962",
+  "espn:50725768",
+  "espn:50658808",
+  "espn:50729591",
+  "espn:50729590",
+  "espn:50722858"
  ],
  "recent_topics": [
-  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned every inch into a fight.",
   "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee came out swinging when it mattered most.",
   "That Game 5 clash had October tension from the first pitch\u2014Milwaukee and Tampa Bay refused to give an inch.",
   "Game 5 had October written all over it\u2014the Brewers and Rays turned every inning into a pressure test.",
   "Milwaukee and Tampa Bay turned Game 5 into a nerve-jangler\u2014one swing had the power to flip the whole series.",
   "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned baseball into a full-on nerve test.",
   "Game 5 had postseason grit in every inning\u2014the Brewers and Rays turned pressure into the whole show.",
-  "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like it could swing on a dime."
+  "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like it could swing on a dime.",
+  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the escape hatch."
  ],
  "used_highlight_pks": [
   849818,

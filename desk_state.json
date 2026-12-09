@@ -1,73 +1,73 @@
 {
- "generated": "2026-12-09T02:37:54.346088+00:00",
+ "generated": "2026-12-09T15:31:48.886754+00:00",
  "version": 2,
- "ticker": "NFL: KC 17 - LAR 10 Final  //  NFL: DET 20 - ATL 12 Final  //  NFL: JAX 9 - CHI 27 Final  //  NFL: CIN 10 - CLE 27 Final  //  NFL: WSH 20 - TEN 27 Final",
+ "ticker": "NFL: MIN 0 - NE 0 12/10 - 8:15 PM EST  //  NFL: KC 0 - CIN 0 12/13 - 1:00 PM EST  //  NFL: ATL 0 - CLE 0 12/13 - 1:00 PM EST  //  NFL: TEN 0 - DET 0 12/13 - 1:00 PM EST  //  NFL: CHI 0 - MIA 0 12/13 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50717440",
-  "title": "NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
-  "source": "ESPN NBA",
-  "age_min": 4.807516916666667
+  "id": "espn:50731944",
+  "title": "Kyle Brandt: The Chiefs are the last team you want to see",
+  "source": "ESPN NFL",
+  "age_min": 8.788399516666667
  },
  "games": [
   {
    "league": "NFL",
-   "name": "KC @ LAR",
+   "name": "MIN @ NE",
+   "away": "MIN",
+   "away_score": "0",
+   "home": "NE",
+   "home_score": "0",
+   "status": "12/10 - 8:15 PM EST",
+   "date": "2026-12-11T01:15Z"
+  },
+  {
+   "league": "NFL",
+   "name": "KC @ CIN",
    "away": "KC",
-   "away_score": "17",
-   "home": "LAR",
-   "home_score": "10",
-   "status": "Final",
-   "date": "2026-12-04T01:15Z"
+   "away_score": "0",
+   "home": "CIN",
+   "home_score": "0",
+   "status": "12/13 - 1:00 PM EST",
+   "date": "2026-12-13T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "DET @ ATL",
-   "away": "DET",
-   "away_score": "20",
-   "home": "ATL",
-   "home_score": "12",
-   "status": "Final",
-   "date": "2026-12-06T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "JAX @ CHI",
-   "away": "JAX",
-   "away_score": "9",
-   "home": "CHI",
-   "home_score": "27",
-   "status": "Final",
-   "date": "2026-12-06T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "CIN @ CLE",
-   "away": "CIN",
-   "away_score": "10",
+   "name": "ATL @ CLE",
+   "away": "ATL",
+   "away_score": "0",
    "home": "CLE",
-   "home_score": "27",
-   "status": "Final",
-   "date": "2026-12-06T18:00Z"
+   "home_score": "0",
+   "status": "12/13 - 1:00 PM EST",
+   "date": "2026-12-13T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "WSH @ TEN",
-   "away": "WSH",
-   "away_score": "20",
-   "home": "TEN",
-   "home_score": "27",
-   "status": "Final",
-   "date": "2026-12-06T18:00Z"
+   "name": "TEN @ DET",
+   "away": "TEN",
+   "away_score": "0",
+   "home": "DET",
+   "home_score": "0",
+   "status": "12/13 - 1:00 PM EST",
+   "date": "2026-12-13T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "GB @ NO",
-   "away": "GB",
-   "away_score": "33",
-   "home": "NO",
-   "home_score": "20",
-   "status": "Final",
-   "date": "2026-12-06T18:00Z"
+   "name": "CHI @ MIA",
+   "away": "CHI",
+   "away_score": "0",
+   "home": "MIA",
+   "home_score": "0",
+   "status": "12/13 - 1:00 PM EST",
+   "date": "2026-12-13T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "DEN @ NYJ",
+   "away": "DEN",
+   "away_score": "0",
+   "home": "NYJ",
+   "home_score": "0",
+   "status": "12/13 - 1:00 PM EST",
+   "date": "2026-12-13T18:00Z"
   },
   {
    "league": "NBA",
@@ -83,10 +83,10 @@
    "league": "NBA",
    "name": "SA @ MEM",
    "away": "SA",
-   "away_score": "0",
+   "away_score": "109",
    "home": "MEM",
-   "home_score": "0",
-   "status": "12/8 - 9:30 PM EST",
+   "home_score": "91",
+   "status": "Final",
    "date": "2026-12-09T02:30Z"
   },
   {
@@ -171,45 +171,45 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2021h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2034h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 121251
+   "data_age_min": 122025
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2021h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2034h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 121251
+   "data_age_min": 122025
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2021h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2034h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 121251
+   "data_age_min": 122025
   }
  ],
  "sources": {
   "espn": true,
-  "reddit": true,
+  "reddit": false,
   "mlb_statsapi": true,
   "abet_board": true
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
-  "KC 17 - LAR 10 (Final)",
-  "DET 20 - ATL 12 (Final)",
-  "JAX 9 - CHI 27 (Final)",
-  "CIN 10 - CLE 27 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2021h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2021h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2021h old]",
+  "BREAKING: Kyle Brandt: The Chiefs are the last team you want to see",
+  "MIN 0 - NE 0 (12/10 - 8:15 PM EST)",
+  "KC 0 - CIN 0 (12/13 - 1:00 PM EST)",
+  "ATL 0 - CLE 0 (12/13 - 1:00 PM EST)",
+  "TEN 0 - DET 0 (12/13 - 1:00 PM EST)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2034h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2034h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2034h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like it could swing on a dime."
+  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the escape hatch."
  ],
- "script_hint": "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like it could swing on a dime.  [brain]"
+ "script_hint": "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the escape hatch.  [brain]"
 }
