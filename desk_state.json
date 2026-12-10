@@ -1,13 +1,8 @@
 {
- "generated": "2026-12-09T15:31:48.886754+00:00",
+ "generated": "2026-12-10T05:57:07.988822+00:00",
  "version": 2,
  "ticker": "NFL: MIN 0 - NE 0 12/10 - 8:15 PM EST  //  NFL: KC 0 - CIN 0 12/13 - 1:00 PM EST  //  NFL: ATL 0 - CLE 0 12/13 - 1:00 PM EST  //  NFL: TEN 0 - DET 0 12/13 - 1:00 PM EST  //  NFL: CHI 0 - MIA 0 12/13 - 1:00 PM EST",
- "breaking": {
-  "id": "espn:50731944",
-  "title": "Kyle Brandt: The Chiefs are the last team you want to see",
-  "source": "ESPN NFL",
-  "age_min": 8.788399516666667
- },
+ "breaking": null,
  "games": [
   {
    "league": "NFL",
@@ -71,23 +66,63 @@
   },
   {
    "league": "NBA",
-   "name": "BOS @ ATL",
-   "away": "BOS",
-   "away_score": "111",
-   "home": "ATL",
-   "home_score": "97",
-   "status": "Final",
-   "date": "2026-12-09T00:00Z"
+   "name": "NY @ CHA",
+   "away": "NY",
+   "away_score": "0",
+   "home": "CHA",
+   "home_score": "0",
+   "status": "12/10 - 7:00 PM EST",
+   "date": "2026-12-11T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "SA @ MEM",
-   "away": "SA",
-   "away_score": "109",
-   "home": "MEM",
-   "home_score": "91",
-   "status": "Final",
-   "date": "2026-12-09T02:30Z"
+   "name": "CHI @ ORL",
+   "away": "CHI",
+   "away_score": "0",
+   "home": "ORL",
+   "home_score": "0",
+   "status": "12/10 - 7:00 PM EST",
+   "date": "2026-12-11T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "IND @ WSH",
+   "away": "IND",
+   "away_score": "0",
+   "home": "WSH",
+   "home_score": "0",
+   "status": "12/10 - 7:00 PM EST",
+   "date": "2026-12-11T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "DET @ PHI",
+   "away": "DET",
+   "away_score": "0",
+   "home": "PHI",
+   "home_score": "0",
+   "status": "12/10 - 7:00 PM EST",
+   "date": "2026-12-11T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "NO @ BKN",
+   "away": "NO",
+   "away_score": "0",
+   "home": "BKN",
+   "home_score": "0",
+   "status": "12/10 - 7:30 PM EST",
+   "date": "2026-12-11T00:30Z"
+  },
+  {
+   "league": "NBA",
+   "name": "CLE @ MIA",
+   "away": "CLE",
+   "away_score": "0",
+   "home": "MIA",
+   "home_score": "0",
+   "status": "12/10 - 7:30 PM EST",
+   "date": "2026-12-11T00:30Z"
   },
   {
    "league": "MLB",
@@ -171,45 +206,44 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2034h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2048h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 122025
+   "data_age_min": 122890
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2034h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2048h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 122025
+   "data_age_min": 122890
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2034h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2048h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 122025
+   "data_age_min": 122890
   }
  ],
  "sources": {
   "espn": true,
-  "reddit": false,
+  "reddit": true,
   "mlb_statsapi": true,
   "abet_board": true
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Kyle Brandt: The Chiefs are the last team you want to see",
   "MIN 0 - NE 0 (12/10 - 8:15 PM EST)",
   "KC 0 - CIN 0 (12/13 - 1:00 PM EST)",
   "ATL 0 - CLE 0 (12/13 - 1:00 PM EST)",
   "TEN 0 - DET 0 (12/13 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2034h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2034h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2034h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2048h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2048h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2048h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the escape hatch."
+  "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like baseball refusing to blink."
  ],
- "script_hint": "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the escape hatch.  [brain]"
+ "script_hint": "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like baseball refusing to blink.  [brain]"
 }
