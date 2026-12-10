@@ -1,8 +1,13 @@
 {
- "generated": "2026-12-10T05:57:07.988822+00:00",
+ "generated": "2026-12-10T22:19:55.978693+00:00",
  "version": 2,
  "ticker": "NFL: MIN 0 - NE 0 12/10 - 8:15 PM EST  //  NFL: KC 0 - CIN 0 12/13 - 1:00 PM EST  //  NFL: ATL 0 - CLE 0 12/13 - 1:00 PM EST  //  NFL: TEN 0 - DET 0 12/13 - 1:00 PM EST  //  NFL: CHI 0 - MIA 0 12/13 - 1:00 PM EST",
- "breaking": null,
+ "breaking": {
+  "id": "espn:50745437",
+  "title": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
+  "source": "ESPN NFL",
+  "age_min": 3.4810069166666664
+ },
  "games": [
   {
    "league": "NFL",
@@ -206,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2048h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2065h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 122890
+   "data_age_min": 123873
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2048h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2065h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 122890
+   "data_age_min": 123873
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2048h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2065h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 122890
+   "data_age_min": 123873
   }
  ],
  "sources": {
@@ -234,16 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
+  "BREAKING: With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
   "MIN 0 - NE 0 (12/10 - 8:15 PM EST)",
   "KC 0 - CIN 0 (12/13 - 1:00 PM EST)",
   "ATL 0 - CLE 0 (12/13 - 1:00 PM EST)",
   "TEN 0 - DET 0 (12/13 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2048h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2048h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2048h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2065h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2065h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2065h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like baseball refusing to blink."
+  "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee kept its nerve when every pitch mattered."
  ],
- "script_hint": "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like baseball refusing to blink.  [brain]"
+ "script_hint": "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee kept its nerve when every pitch mattered.  [brain]"
 }
