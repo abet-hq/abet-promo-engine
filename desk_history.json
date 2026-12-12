@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50582828",
-  "espn:50609856",
-  "espn:50612845",
-  "espn:50612564",
-  "espn:50612051",
-  "espn:50612050",
-  "espn:50611994",
-  "espn:50611852",
-  "espn:50612457",
-  "espn:50599642",
   "espn:50612781",
   "espn:50616624",
   "espn:50595780",
@@ -399,17 +389,27 @@
   "espn:50741502",
   "espn:50743263",
   "gnews:The Needle: NBA vs. MLB Tale of the Tape",
-  "gnews:Most consecutive games played in MLB, NF"
+  "gnews:Most consecutive games played in MLB, NF",
+  "espn:50762663",
+  "espn:50711881",
+  "espn:50711916",
+  "espn:50711811",
+  "espn:50762210",
+  "espn:50761975",
+  "espn:50761239",
+  "espn:50757826",
+  "espn:50724364",
+  "espn:50758789"
  ],
  "recent_topics": [
-  "That Game 5 had October tension in every pitch\u2014the Brewers and Rays turned baseball into a full-on nerve test.",
   "Game 5 had postseason grit in every inning\u2014the Brewers and Rays turned pressure into the whole show.",
   "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like it could swing on a dime.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the escape hatch.",
   "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like baseball refusing to blink.",
   "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee kept its nerve when every pitch mattered.",
   "Game 5 had October tension in every pitch\u2014Milwaukee and Tampa Bay made this one feel bigger than the box score.",
-  "Game 5 had October tension and one bad swing away from heartbreak\u2014Brewers and Rays turned every pitch into a pressure test."
+  "Game 5 had October tension and one bad swing away from heartbreak\u2014Brewers and Rays turned every pitch into a pressure test.",
+  "Game 5 belongs to Milwaukee\u2014the Brewers turn October pressure into a statement and send Tampa Bay packing."
  ],
  "used_highlight_pks": [
   849818,
