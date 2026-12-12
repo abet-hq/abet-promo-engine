@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T11:42:38.556001+00:00",
+ "generated": "2026-12-12T04:32:16.419420+00:00",
  "version": 2,
  "ticker": "NFL: MIN 10 - NE 9 Final  //  NFL: KC 0 - CIN 0 12/13 - 1:00 PM EST  //  NFL: ATL 0 - CLE 0 12/13 - 1:00 PM EST  //  NFL: TEN 0 - DET 0 12/13 - 1:00 PM EST  //  NFL: CHI 0 - MIA 0 12/13 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50742950",
-  "title": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
-  "source": "ESPN NFL",
-  "age_min": 6.3737391500000005
+  "id": "espn:50755606",
+  "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
+  "source": "ESPN NBA",
+  "age_min": 8.16143595
  },
  "games": [
   {
@@ -71,63 +71,13 @@
   },
   {
    "league": "NBA",
-   "name": "NY @ CHA",
-   "away": "NY",
-   "away_score": "114",
-   "home": "CHA",
-   "home_score": "103",
+   "name": "SA VS BOS",
+   "away": "SA",
+   "away_score": "84",
+   "home": "BOS",
+   "home_score": "94",
    "status": "Final",
-   "date": "2026-12-11T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "CHI @ ORL",
-   "away": "CHI",
-   "away_score": "106",
-   "home": "ORL",
-   "home_score": "101",
-   "status": "Final",
-   "date": "2026-12-11T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "IND @ WSH",
-   "away": "IND",
-   "away_score": "105",
-   "home": "WSH",
-   "home_score": "106",
-   "status": "Final",
-   "date": "2026-12-11T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "DET @ PHI",
-   "away": "DET",
-   "away_score": "110",
-   "home": "PHI",
-   "home_score": "93",
-   "status": "Final",
-   "date": "2026-12-11T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "NO @ BKN",
-   "away": "NO",
-   "away_score": "116",
-   "home": "BKN",
-   "home_score": "121",
-   "status": "Final/OT",
-   "date": "2026-12-11T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "CLE @ MIA",
-   "away": "CLE",
-   "away_score": "89",
-   "home": "MIA",
-   "home_score": "139",
-   "status": "Final",
-   "date": "2026-12-11T00:30Z"
+   "date": "2026-12-12T01:00Z"
   },
   {
    "league": "MLB",
@@ -211,24 +161,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2078h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2095h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 124676
+   "data_age_min": 125686
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2078h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2095h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 124676
+   "data_age_min": 125686
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2078h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2095h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 124676
+   "data_age_min": 125686
   }
  ],
  "sources": {
@@ -239,17 +189,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
+  "BREAKING: NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
   "MIN 10 - NE 9 (Final)",
   "KC 0 - CIN 0 (12/13 - 1:00 PM EST)",
   "ATL 0 - CLE 0 (12/13 - 1:00 PM EST)",
   "TEN 0 - DET 0 (12/13 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2078h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2078h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2078h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2095h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2095h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2095h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Game 5 had October tension in every pitch\u2014Milwaukee and Tampa Bay made this one feel bigger than the box score."
+  "Game 5 had October tension and one bad swing away from heartbreak\u2014Brewers and Rays turned every pitch into a pressure test."
  ],
- "script_hint": "Game 5 had October tension in every pitch\u2014Milwaukee and Tampa Bay made this one feel bigger than the box score.  [brain]"
+ "script_hint": "Game 5 had October tension and one bad swing away from heartbreak\u2014Brewers and Rays turned every pitch into a pressure test.  [brain]"
 }
