@@ -1,133 +1,133 @@
 {
- "generated": "2026-12-13T08:35:09.174477+00:00",
+ "generated": "2026-12-14T00:09:27.903362+00:00",
  "version": 2,
- "ticker": "NFL: KC 0 - CIN 0 12/13 - 1:00 PM EST  //  NFL: ATL 0 - CLE 0 12/13 - 1:00 PM EST  //  NFL: TEN 0 - DET 0 12/13 - 1:00 PM EST  //  NFL: CHI 0 - MIA 0 12/13 - 1:00 PM EST  //  NFL: DEN 0 - NYJ 0 12/13 - 1:00 PM EST",
+ "ticker": "NFL: LAC 41 - LV 18 1:41 - 4th  //  NFL: LAR 12 - SF 27 2:00 - 4th  //  NFL: NYG 10 - SEA 38 8:40 - 4th  //  NFL: KC 20 - CIN 30 Final  //  NFL: ATL 13 - CLE 27 Final",
  "breaking": {
-  "id": "espn:50767822",
-  "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
-  "source": "ESPN NBA",
-  "age_min": 5.624067383333334
+  "id": "espn:50775182",
+  "title": "Anthony Richardson Sr. reflects on journey after emotional win leading Colts",
+  "source": "ESPN NFL",
+  "age_min": 3.8184524
  },
  "games": [
   {
    "league": "NFL",
+   "name": "LAC @ LV",
+   "away": "LAC",
+   "away_score": "41",
+   "home": "LV",
+   "home_score": "18",
+   "status": "1:41 - 4th",
+   "date": "2026-12-13T21:05Z"
+  },
+  {
+   "league": "NFL",
+   "name": "LAR @ SF",
+   "away": "LAR",
+   "away_score": "12",
+   "home": "SF",
+   "home_score": "27",
+   "status": "2:00 - 4th",
+   "date": "2026-12-13T21:25Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NYG @ SEA",
+   "away": "NYG",
+   "away_score": "10",
+   "home": "SEA",
+   "home_score": "38",
+   "status": "8:40 - 4th",
+   "date": "2026-12-13T21:25Z"
+  },
+  {
+   "league": "NFL",
    "name": "KC @ CIN",
    "away": "KC",
-   "away_score": "0",
+   "away_score": "20",
    "home": "CIN",
-   "home_score": "0",
-   "status": "12/13 - 1:00 PM EST",
+   "home_score": "30",
+   "status": "Final",
    "date": "2026-12-13T18:00Z"
   },
   {
    "league": "NFL",
    "name": "ATL @ CLE",
    "away": "ATL",
-   "away_score": "0",
+   "away_score": "13",
    "home": "CLE",
-   "home_score": "0",
-   "status": "12/13 - 1:00 PM EST",
+   "home_score": "27",
+   "status": "Final",
    "date": "2026-12-13T18:00Z"
   },
   {
    "league": "NFL",
    "name": "TEN @ DET",
    "away": "TEN",
-   "away_score": "0",
+   "away_score": "24",
    "home": "DET",
-   "home_score": "0",
-   "status": "12/13 - 1:00 PM EST",
+   "home_score": "31",
+   "status": "Final",
    "date": "2026-12-13T18:00Z"
   },
   {
-   "league": "NFL",
-   "name": "CHI @ MIA",
-   "away": "CHI",
+   "league": "NBA",
+   "name": "BOS @ BKN",
+   "away": "BOS",
+   "away_score": "115",
+   "home": "BKN",
+   "home_score": "105",
+   "status": "Final",
+   "date": "2026-12-13T20:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "TOR @ OKC",
+   "away": "TOR",
+   "away_score": "110",
+   "home": "OKC",
+   "home_score": "116",
+   "status": "Final",
+   "date": "2026-12-13T20:30Z"
+  },
+  {
+   "league": "NBA",
+   "name": "DET @ IND",
+   "away": "DET",
+   "away_score": "95",
+   "home": "IND",
+   "home_score": "105",
+   "status": "6:19 - 4th",
+   "date": "2026-12-13T22:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "HOU @ CHI",
+   "away": "HOU",
+   "away_score": "53",
+   "home": "CHI",
+   "home_score": "55",
+   "status": "Halftime",
+   "date": "2026-12-13T23:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "LAC @ SA",
+   "away": "LAC",
    "away_score": "0",
-   "home": "MIA",
+   "home": "SA",
    "home_score": "0",
-   "status": "12/13 - 1:00 PM EST",
-   "date": "2026-12-13T18:00Z"
+   "status": "12/13 - 7:00 PM EST",
+   "date": "2026-12-14T00:00Z"
   },
   {
-   "league": "NFL",
-   "name": "DEN @ NYJ",
-   "away": "DEN",
+   "league": "NBA",
+   "name": "NO @ SAC",
+   "away": "NO",
    "away_score": "0",
-   "home": "NYJ",
+   "home": "SAC",
    "home_score": "0",
-   "status": "12/13 - 1:00 PM EST",
-   "date": "2026-12-13T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "IND @ PHI",
-   "away": "IND",
-   "away_score": "0",
-   "home": "PHI",
-   "home_score": "0",
-   "status": "12/13 - 1:00 PM EST",
-   "date": "2026-12-13T18:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "MIL @ MEM",
-   "away": "MIL",
-   "away_score": "103",
-   "home": "MEM",
-   "home_score": "136",
-   "status": "Final",
-   "date": "2026-12-12T22:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "CHA @ WSH",
-   "away": "CHA",
-   "away_score": "96",
-   "home": "WSH",
-   "home_score": "90",
-   "status": "Final",
-   "date": "2026-12-13T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "ORL @ PHI",
-   "away": "ORL",
-   "away_score": "118",
-   "home": "PHI",
-   "home_score": "100",
-   "status": "Final",
-   "date": "2026-12-13T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "GS @ CLE",
-   "away": "GS",
-   "away_score": "116",
-   "home": "CLE",
-   "home_score": "106",
-   "status": "Final",
-   "date": "2026-12-13T01:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "NY @ MIA",
-   "away": "NY",
-   "away_score": "98",
-   "home": "MIA",
-   "home_score": "104",
-   "status": "Final",
-   "date": "2026-12-13T01:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "MIN @ PHX",
-   "away": "MIN",
-   "away_score": "131",
-   "home": "PHX",
-   "home_score": "119",
-   "status": "Final",
-   "date": "2026-12-13T02:00Z"
+   "status": "12/13 - 9:00 PM EST",
+   "date": "2026-12-14T02:00Z"
   },
   {
    "league": "MLB",
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2123h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2138h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 127368
+   "data_age_min": 128303
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2123h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2138h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 127368
+   "data_age_min": 128303
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2123h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2138h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 127368
+   "data_age_min": 128303
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
-  "KC 0 - CIN 0 (12/13 - 1:00 PM EST)",
-  "ATL 0 - CLE 0 (12/13 - 1:00 PM EST)",
-  "TEN 0 - DET 0 (12/13 - 1:00 PM EST)",
-  "CHI 0 - MIA 0 (12/13 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2123h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2123h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2123h old]",
+  "BREAKING: Anthony Richardson Sr. reflects on journey after emotional win leading Colts",
+  "LAC 41 - LV 18 (1:41 - 4th)",
+  "LAR 12 - SF 27 (2:00 - 4th)",
+  "NYG 10 - SEA 38 (8:40 - 4th)",
+  "KC 20 - CIN 30 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2138h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2138h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2138h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "That Game 5 had October tension written all over it\u2014the Brewers and Rays turned every swing into a verdict."
+  "That Brewers\u2013Rays Game 5 had October tension from the first pitch\u2014and Milwaukee made every moment count."
  ],
- "script_hint": "That Game 5 had October tension written all over it\u2014the Brewers and Rays turned every swing into a verdict.  [brain]"
+ "script_hint": "That Brewers\u2013Rays Game 5 had October tension from the first pitch\u2014and Milwaukee made every moment count.  [brain]"
 }
