@@ -1,43 +1,33 @@
 {
- "generated": "2026-12-14T00:09:27.903362+00:00",
+ "generated": "2026-12-14T14:08:39.458159+00:00",
  "version": 2,
- "ticker": "NFL: LAC 41 - LV 18 1:41 - 4th  //  NFL: LAR 12 - SF 27 2:00 - 4th  //  NFL: NYG 10 - SEA 38 8:40 - 4th  //  NFL: KC 20 - CIN 30 Final  //  NFL: ATL 13 - CLE 27 Final",
+ "ticker": "NFL: PIT 0 - JAX 0 12/14 - 8:15 PM EST  //  NFL: MIN 10 - NE 9 Final  //  NFL: KC 20 - CIN 30 Final  //  NFL: ATL 13 - CLE 27 Final  //  NFL: TEN 24 - DET 31 Final",
  "breaking": {
-  "id": "espn:50775182",
-  "title": "Anthony Richardson Sr. reflects on journey after emotional win leading Colts",
-  "source": "ESPN NFL",
-  "age_min": 3.8184524
+  "id": "espn:35438162",
+  "title": "ESPN fantasy baseball rankings: 2027 category and roto leagues",
+  "source": "ESPN MLB",
+  "age_min": 2.800112833333333
  },
  "games": [
   {
    "league": "NFL",
-   "name": "LAC @ LV",
-   "away": "LAC",
-   "away_score": "41",
-   "home": "LV",
-   "home_score": "18",
-   "status": "1:41 - 4th",
-   "date": "2026-12-13T21:05Z"
+   "name": "PIT @ JAX",
+   "away": "PIT",
+   "away_score": "0",
+   "home": "JAX",
+   "home_score": "0",
+   "status": "12/14 - 8:15 PM EST",
+   "date": "2026-12-15T01:15Z"
   },
   {
    "league": "NFL",
-   "name": "LAR @ SF",
-   "away": "LAR",
-   "away_score": "12",
-   "home": "SF",
-   "home_score": "27",
-   "status": "2:00 - 4th",
-   "date": "2026-12-13T21:25Z"
-  },
-  {
-   "league": "NFL",
-   "name": "NYG @ SEA",
-   "away": "NYG",
+   "name": "MIN @ NE",
+   "away": "MIN",
    "away_score": "10",
-   "home": "SEA",
-   "home_score": "38",
-   "status": "8:40 - 4th",
-   "date": "2026-12-13T21:25Z"
+   "home": "NE",
+   "home_score": "9",
+   "status": "Final",
+   "date": "2026-12-11T01:15Z"
   },
   {
    "league": "NFL",
@@ -70,6 +60,16 @@
    "date": "2026-12-13T18:00Z"
   },
   {
+   "league": "NFL",
+   "name": "CHI @ MIA",
+   "away": "CHI",
+   "away_score": "29",
+   "home": "MIA",
+   "home_score": "23",
+   "status": "Final",
+   "date": "2026-12-13T18:00Z"
+  },
+  {
    "league": "NBA",
    "name": "BOS @ BKN",
    "away": "BOS",
@@ -93,40 +93,40 @@
    "league": "NBA",
    "name": "DET @ IND",
    "away": "DET",
-   "away_score": "95",
+   "away_score": "108",
    "home": "IND",
-   "home_score": "105",
-   "status": "6:19 - 4th",
+   "home_score": "122",
+   "status": "Final",
    "date": "2026-12-13T22:00Z"
   },
   {
    "league": "NBA",
    "name": "HOU @ CHI",
    "away": "HOU",
-   "away_score": "53",
+   "away_score": "107",
    "home": "CHI",
-   "home_score": "55",
-   "status": "Halftime",
+   "home_score": "115",
+   "status": "Final",
    "date": "2026-12-13T23:00Z"
   },
   {
    "league": "NBA",
    "name": "LAC @ SA",
    "away": "LAC",
-   "away_score": "0",
+   "away_score": "106",
    "home": "SA",
-   "home_score": "0",
-   "status": "12/13 - 7:00 PM EST",
+   "home_score": "111",
+   "status": "Final/OT",
    "date": "2026-12-14T00:00Z"
   },
   {
    "league": "NBA",
    "name": "NO @ SAC",
    "away": "NO",
-   "away_score": "0",
+   "away_score": "122",
    "home": "SAC",
-   "home_score": "0",
-   "status": "12/13 - 9:00 PM EST",
+   "home_score": "110",
+   "status": "Final",
    "date": "2026-12-14T02:00Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2138h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2152h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 128303
+   "data_age_min": 129142
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2138h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2152h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 128303
+   "data_age_min": 129142
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2138h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2152h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 128303
+   "data_age_min": 129142
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Anthony Richardson Sr. reflects on journey after emotional win leading Colts",
-  "LAC 41 - LV 18 (1:41 - 4th)",
-  "LAR 12 - SF 27 (2:00 - 4th)",
-  "NYG 10 - SEA 38 (8:40 - 4th)",
+  "BREAKING: ESPN fantasy baseball rankings: 2027 category and roto leagues",
+  "PIT 0 - JAX 0 (12/14 - 8:15 PM EST)",
+  "MIN 10 - NE 9 (Final)",
   "KC 20 - CIN 30 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2138h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2138h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2138h old]",
+  "ATL 13 - CLE 27 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2152h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2152h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2152h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "That Brewers\u2013Rays Game 5 had October tension from the first pitch\u2014and Milwaukee made every moment count."
+  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to own the moment."
  ],
- "script_hint": "That Brewers\u2013Rays Game 5 had October tension from the first pitch\u2014and Milwaukee made every moment count.  [brain]"
+ "script_hint": "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to own the moment.  [brain]"
 }

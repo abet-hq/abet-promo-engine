@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50619619",
-  "espn:50619618",
-  "espn:50619617",
-  "espn:50619616",
-  "espn:50619615",
-  "espn:50618251",
-  "gnews:How to Safely Buy Sports Tickets For NBA",
-  "espn:50622628",
-  "espn:50573508",
-  "espn:50573676",
-  "espn:50573297",
-  "espn:50573725",
-  "espn:50621894",
   "espn:50620775",
   "espn:50619806",
   "gnews:From \u2018Game of the Week\u2019 to the Olympics:",
@@ -399,17 +386,30 @@
   "espn:50774114",
   "espn:50774288",
   "espn:50774188",
-  "espn:50774022"
+  "espn:50774022",
+  "espn:50779767",
+  "espn:50779481",
+  "espn:50770766",
+  "espn:50771422",
+  "espn:50776574",
+  "espn:50776378",
+  "espn:50771971",
+  "espn:50778264",
+  "espn:50777931",
+  "espn:50777930",
+  "espn:50777929",
+  "espn:35438162",
+  "espn:50753616"
  ],
  "recent_topics": [
-  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker\u2014and the Brewers found the escape hatch.",
   "Brewers-Rays Game 5 had October tension in every pitch\u2014this one felt like baseball refusing to blink.",
   "The Brewers and Rays turned Game 5 into a pressure cooker, and Milwaukee kept its nerve when every pitch mattered.",
   "Game 5 had October tension in every pitch\u2014Milwaukee and Tampa Bay made this one feel bigger than the box score.",
   "Game 5 had October tension and one bad swing away from heartbreak\u2014Brewers and Rays turned every pitch into a pressure test.",
   "Game 5 belongs to Milwaukee\u2014the Brewers turn October pressure into a statement and send Tampa Bay packing.",
   "That Game 5 had October tension written all over it\u2014the Brewers and Rays turned every swing into a verdict.",
-  "That Brewers\u2013Rays Game 5 had October tension from the first pitch\u2014and Milwaukee made every moment count."
+  "That Brewers\u2013Rays Game 5 had October tension from the first pitch\u2014and Milwaukee made every moment count.",
+  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to own the moment."
  ],
  "used_highlight_pks": [
   849818,
