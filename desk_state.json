@@ -1,24 +1,14 @@
 {
- "generated": "2026-12-14T14:08:39.458159+00:00",
+ "generated": "2026-12-15T11:28:13.551047+00:00",
  "version": 2,
- "ticker": "NFL: PIT 0 - JAX 0 12/14 - 8:15 PM EST  //  NFL: MIN 10 - NE 9 Final  //  NFL: KC 20 - CIN 30 Final  //  NFL: ATL 13 - CLE 27 Final  //  NFL: TEN 24 - DET 31 Final",
+ "ticker": "NFL: MIN 10 - NE 9 Final  //  NFL: KC 20 - CIN 30 Final  //  NFL: ATL 13 - CLE 27 Final  //  NFL: TEN 24 - DET 31 Final  //  NFL: CHI 29 - MIA 23 Final",
  "breaking": {
-  "id": "espn:35438162",
-  "title": "ESPN fantasy baseball rankings: 2027 category and roto leagues",
-  "source": "ESPN MLB",
-  "age_min": 2.800112833333333
+  "id": "espn:50783370",
+  "title": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings",
+  "source": "ESPN NFL",
+  "age_min": 0.9835914666666666
  },
  "games": [
-  {
-   "league": "NFL",
-   "name": "PIT @ JAX",
-   "away": "PIT",
-   "away_score": "0",
-   "home": "JAX",
-   "home_score": "0",
-   "status": "12/14 - 8:15 PM EST",
-   "date": "2026-12-15T01:15Z"
-  },
   {
    "league": "NFL",
    "name": "MIN @ NE",
@@ -70,64 +60,74 @@
    "date": "2026-12-13T18:00Z"
   },
   {
-   "league": "NBA",
-   "name": "BOS @ BKN",
-   "away": "BOS",
-   "away_score": "115",
-   "home": "BKN",
-   "home_score": "105",
+   "league": "NFL",
+   "name": "DEN @ NYJ",
+   "away": "DEN",
+   "away_score": "24",
+   "home": "NYJ",
+   "home_score": "22",
    "status": "Final",
-   "date": "2026-12-13T20:00Z"
+   "date": "2026-12-13T18:00Z"
   },
   {
    "league": "NBA",
-   "name": "TOR @ OKC",
+   "name": "TOR @ CHA",
    "away": "TOR",
-   "away_score": "110",
-   "home": "OKC",
-   "home_score": "116",
-   "status": "Final",
-   "date": "2026-12-13T20:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "DET @ IND",
-   "away": "DET",
-   "away_score": "108",
-   "home": "IND",
-   "home_score": "122",
-   "status": "Final",
-   "date": "2026-12-13T22:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "HOU @ CHI",
-   "away": "HOU",
-   "away_score": "107",
-   "home": "CHI",
-   "home_score": "115",
-   "status": "Final",
-   "date": "2026-12-13T23:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "LAC @ SA",
-   "away": "LAC",
-   "away_score": "106",
-   "home": "SA",
-   "home_score": "111",
-   "status": "Final/OT",
-   "date": "2026-12-14T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "NO @ SAC",
-   "away": "NO",
-   "away_score": "122",
-   "home": "SAC",
+   "away_score": "99",
+   "home": "CHA",
    "home_score": "110",
    "status": "Final",
-   "date": "2026-12-14T02:00Z"
+   "date": "2026-12-15T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "BKN @ DET",
+   "away": "BKN",
+   "away_score": "108",
+   "home": "DET",
+   "home_score": "106",
+   "status": "Final",
+   "date": "2026-12-15T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "PHI @ ORL",
+   "away": "PHI",
+   "away_score": "101",
+   "home": "ORL",
+   "home_score": "133",
+   "status": "Final",
+   "date": "2026-12-15T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "WSH @ BOS",
+   "away": "WSH",
+   "away_score": "103",
+   "home": "BOS",
+   "home_score": "134",
+   "status": "Final",
+   "date": "2026-12-15T00:30Z"
+  },
+  {
+   "league": "NBA",
+   "name": "MIA @ CHI",
+   "away": "MIA",
+   "away_score": "125",
+   "home": "CHI",
+   "home_score": "120",
+   "status": "Final",
+   "date": "2026-12-15T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "MIL @ DAL",
+   "away": "MIL",
+   "away_score": "104",
+   "home": "DAL",
+   "home_score": "119",
+   "status": "Final",
+   "date": "2026-12-15T01:00Z"
   },
   {
    "league": "MLB",
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2152h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2174h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 129142
+   "data_age_min": 130421
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2152h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2174h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 129142
+   "data_age_min": 130421
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2152h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2174h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 129142
+   "data_age_min": 130421
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: ESPN fantasy baseball rankings: 2027 category and roto leagues",
-  "PIT 0 - JAX 0 (12/14 - 8:15 PM EST)",
+  "BREAKING: NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings",
   "MIN 10 - NE 9 (Final)",
   "KC 20 - CIN 30 (Final)",
   "ATL 13 - CLE 27 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2152h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2152h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2152h old]",
+  "TEN 24 - DET 31 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2174h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2174h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2174h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to own the moment."
+  "BREAKING - NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings - per ESPN NFL."
  ],
- "script_hint": "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to own the moment.  [brain]"
+ "script_hint": "BREAKING - NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings - per ESPN NFL."
 }
