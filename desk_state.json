@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T05:11:49.046037+00:00",
+ "generated": "2026-12-16T16:00:23.451531+00:00",
  "version": 2,
  "ticker": "NFL: SF 0 - LAC 0 12/17 - 8:15 PM EST  //  NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50795790",
-  "title": "Kendrick Perkins' one-on-one with LaMelo Ball",
-  "source": "ESPN NBA",
-  "age_min": 1.3759185833333334
+  "id": "espn:50799662",
+  "title": "How should fantasy managers handle uncertainty with Bucky Irving?",
+  "source": "ESPN NFL",
+  "age_min": 9.5942998
  },
  "games": [
   {
@@ -83,10 +83,10 @@
    "league": "NBA",
    "name": "DEN @ POR",
    "away": "DEN",
-   "away_score": "56",
+   "away_score": "120",
    "home": "POR",
-   "home_score": "45",
-   "status": "Halftime",
+   "home_score": "111",
+   "status": "Final",
    "date": "2026-12-16T04:00Z"
   },
   {
@@ -171,24 +171,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2191h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2202h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 131485
+   "data_age_min": 132134
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2191h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2202h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 131485
+   "data_age_min": 132134
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2191h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2202h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 131485
+   "data_age_min": 132134
   }
  ],
  "sources": {
@@ -199,17 +199,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Kendrick Perkins' one-on-one with LaMelo Ball",
+  "BREAKING: How should fantasy managers handle uncertainty with Bucky Irving?",
   "SF 0 - LAC 0 (12/17 - 8:15 PM EST)",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2191h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2191h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2191h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2202h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2202h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2202h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Kendrick Perkins' one-on-one with LaMelo Ball - per ESPN NBA."
+  "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Kendrick Perkins' one-on-one with LaMelo Ball - per ESPN NBA."
+ "script_hint": "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL."
 }
