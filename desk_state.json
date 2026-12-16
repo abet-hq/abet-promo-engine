@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T16:00:23.451531+00:00",
+ "generated": "2026-12-16T23:04:09.641931+00:00",
  "version": 2,
  "ticker": "NFL: SF 0 - LAC 0 12/17 - 8:15 PM EST  //  NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50799662",
-  "title": "How should fantasy managers handle uncertainty with Bucky Irving?",
+  "id": "espn:50803053",
+  "title": "Jaguars' Parker Washington to return after 3-game absence",
   "source": "ESPN NFL",
-  "age_min": 9.5942998
+  "age_min": 2.68407675
  },
  "games": [
   {
@@ -71,23 +71,63 @@
   },
   {
    "league": "NBA",
-   "name": "SA @ CLE",
-   "away": "SA",
-   "away_score": "117",
-   "home": "CLE",
-   "home_score": "113",
-   "status": "Final",
-   "date": "2026-12-16T01:00Z"
+   "name": "WSH @ BOS",
+   "away": "WSH",
+   "away_score": "0",
+   "home": "BOS",
+   "home_score": "0",
+   "status": "12/16 - 7:00 PM EST",
+   "date": "2026-12-17T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "DEN @ POR",
-   "away": "DEN",
-   "away_score": "120",
-   "home": "POR",
-   "home_score": "111",
-   "status": "Final",
-   "date": "2026-12-16T04:00Z"
+   "name": "LAC @ CHA",
+   "away": "LAC",
+   "away_score": "0",
+   "home": "CHA",
+   "home_score": "0",
+   "status": "12/16 - 7:00 PM EST",
+   "date": "2026-12-17T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "PHX @ DET",
+   "away": "PHX",
+   "away_score": "0",
+   "home": "DET",
+   "home_score": "0",
+   "status": "12/16 - 7:00 PM EST",
+   "date": "2026-12-17T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "GS @ IND",
+   "away": "GS",
+   "away_score": "0",
+   "home": "IND",
+   "home_score": "0",
+   "status": "12/16 - 7:00 PM EST",
+   "date": "2026-12-17T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "CLE @ ORL",
+   "away": "CLE",
+   "away_score": "0",
+   "home": "ORL",
+   "home_score": "0",
+   "status": "12/16 - 7:00 PM EST",
+   "date": "2026-12-17T00:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "DAL @ BKN",
+   "away": "DAL",
+   "away_score": "0",
+   "home": "BKN",
+   "home_score": "0",
+   "status": "12/16 - 7:30 PM EST",
+   "date": "2026-12-17T00:30Z"
   },
   {
    "league": "MLB",
@@ -171,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2202h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2209h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 132134
+   "data_age_min": 132557
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2202h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2209h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 132134
+   "data_age_min": 132557
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2202h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2209h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 132134
+   "data_age_min": 132557
   }
  ],
  "sources": {
@@ -199,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: How should fantasy managers handle uncertainty with Bucky Irving?",
+  "BREAKING: Jaguars' Parker Washington to return after 3-game absence",
   "SF 0 - LAC 0 (12/17 - 8:15 PM EST)",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2202h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2202h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2202h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2209h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2209h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2209h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL."
+  "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL."
  ],
- "script_hint": "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL."
+ "script_hint": "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL."
 }
