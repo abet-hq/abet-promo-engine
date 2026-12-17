@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T16:48:27.074983+00:00",
+ "generated": "2026-12-17T20:58:46.922266+00:00",
  "version": 2,
  "ticker": "NFL: SF 0 - LAC 0 12/17 - 8:15 PM EST  //  NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50809820",
-  "title": "Field Yates: Khalil Shakir is trending up in a notable way",
+  "id": "espn:50811595",
+  "title": "Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games",
   "source": "ESPN NFL",
-  "age_min": 9.10798535
+  "age_min": 0.9425985833333334
  },
  "games": [
   {
@@ -181,24 +181,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2227h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2231h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 133622
+   "data_age_min": 133872
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2227h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2231h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 133622
+   "data_age_min": 133872
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2227h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2231h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 133622
+   "data_age_min": 133872
   }
  ],
  "sources": {
@@ -209,17 +209,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Field Yates: Khalil Shakir is trending up in a notable way",
+  "BREAKING: Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games",
   "SF 0 - LAC 0 (12/17 - 8:15 PM EST)",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2227h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2227h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2227h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2231h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2231h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2231h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL."
+  "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL."
+ "script_hint": "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL."
 }

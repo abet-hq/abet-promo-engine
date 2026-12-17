@@ -1,17 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:49954186",
-  "espn:50656874",
-  "espn:50655112",
-  "espn:50458796",
-  "espn:50655489",
-  "espn:50655202",
-  "espn:50657000",
-  "espn:50656992",
-  "espn:50656961",
-  "espn:50656911",
-  "espn:50656862",
-  "espn:50656831",
   "gnews:MLB\u2019s players are refusing a salary cap.",
   "gnews:How baseball reached the brink: Why MLB\u2019",
   "gnews:What is a sports equinox? Here's when ML",
@@ -399,17 +387,29 @@
   "espn:50802613",
   "espn:50800936",
   "espn:50782972",
-  "gnews:From millions to billions: Explaining th"
+  "gnews:From millions to billions: Explaining th",
+  "espn:50811595",
+  "espn:50811924",
+  "espn:50811905",
+  "espn:50811899",
+  "espn:50811854",
+  "espn:50811759",
+  "espn:50811668",
+  "espn:49959975",
+  "espn:49960162",
+  "espn:50800784",
+  "espn:50800395",
+  "espn:50811250"
  ],
  "recent_topics": [
-  "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to own the moment.",
   "BREAKING - NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings - per ESPN NFL.",
   "BREAKING - Kendrick Perkins' one-on-one with LaMelo Ball - per ESPN NBA.",
   "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL.",
   "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL.",
   "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA.",
   "BREAKING - Portland takes on Indiana on 4-game losing streak - per ESPN NBA.",
-  "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL."
+  "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL.",
+  "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,
