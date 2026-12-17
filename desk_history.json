@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50598400",
-  "espn:50642489",
-  "espn:50642488",
-  "espn:50642487",
-  "espn:50642486",
-  "espn:50642485",
-  "espn:50634601",
-  "espn:50642323",
-  "espn:50641375",
-  "espn:50641289",
   "espn:50649571",
   "espn:50646627",
   "espn:50648936",
@@ -399,17 +389,27 @@
   "espn:50801281",
   "espn:50801424",
   "espn:50801161",
-  "espn:50800639"
+  "espn:50800639",
+  "espn:50803326",
+  "espn:50802795",
+  "espn:50803041",
+  "espn:50805391",
+  "espn:50805388",
+  "espn:50805272",
+  "espn:50805185",
+  "espn:50805182",
+  "espn:50805110",
+  "gnews:Sports equinox underway with MLB, NFL, N"
  ],
  "recent_topics": [
-  "Game 5 belongs to Milwaukee\u2014the Brewers turn October pressure into a statement and send Tampa Bay packing.",
   "That Game 5 had October tension written all over it\u2014the Brewers and Rays turned every swing into a verdict.",
   "That Brewers\u2013Rays Game 5 had October tension from the first pitch\u2014and Milwaukee made every moment count.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to own the moment.",
   "BREAKING - NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings - per ESPN NFL.",
   "BREAKING - Kendrick Perkins' one-on-one with LaMelo Ball - per ESPN NBA.",
   "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL.",
-  "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL."
+  "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL.",
+  "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,

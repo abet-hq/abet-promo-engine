@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T23:04:09.641931+00:00",
+ "generated": "2026-12-17T03:16:06.855578+00:00",
  "version": 2,
  "ticker": "NFL: SF 0 - LAC 0 12/17 - 8:15 PM EST  //  NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50803053",
-  "title": "Jaguars' Parker Washington to return after 3-game absence",
-  "source": "ESPN NFL",
-  "age_min": 2.68407675
+  "id": "espn:50805391",
+  "title": "San Antonio Spurs vs. Toronto Raptors: Game Highlights",
+  "source": "ESPN NBA",
+  "age_min": 5.370329916666666
  },
  "games": [
   {
@@ -73,60 +73,60 @@
    "league": "NBA",
    "name": "WSH @ BOS",
    "away": "WSH",
-   "away_score": "0",
+   "away_score": "114",
    "home": "BOS",
-   "home_score": "0",
-   "status": "12/16 - 7:00 PM EST",
+   "home_score": "119",
+   "status": "Final",
    "date": "2026-12-17T00:00Z"
   },
   {
    "league": "NBA",
    "name": "LAC @ CHA",
    "away": "LAC",
-   "away_score": "0",
+   "away_score": "86",
    "home": "CHA",
-   "home_score": "0",
-   "status": "12/16 - 7:00 PM EST",
+   "home_score": "109",
+   "status": "Final",
    "date": "2026-12-17T00:00Z"
   },
   {
    "league": "NBA",
    "name": "PHX @ DET",
    "away": "PHX",
-   "away_score": "0",
+   "away_score": "120",
    "home": "DET",
-   "home_score": "0",
-   "status": "12/16 - 7:00 PM EST",
+   "home_score": "108",
+   "status": "Final",
    "date": "2026-12-17T00:00Z"
   },
   {
    "league": "NBA",
    "name": "GS @ IND",
    "away": "GS",
-   "away_score": "0",
+   "away_score": "106",
    "home": "IND",
-   "home_score": "0",
-   "status": "12/16 - 7:00 PM EST",
+   "home_score": "129",
+   "status": "Final",
    "date": "2026-12-17T00:00Z"
   },
   {
    "league": "NBA",
    "name": "CLE @ ORL",
    "away": "CLE",
-   "away_score": "0",
+   "away_score": "130",
    "home": "ORL",
-   "home_score": "0",
-   "status": "12/16 - 7:00 PM EST",
+   "home_score": "112",
+   "status": "Final",
    "date": "2026-12-17T00:00Z"
   },
   {
    "league": "NBA",
    "name": "DAL @ BKN",
    "away": "DAL",
-   "away_score": "0",
+   "away_score": "124",
    "home": "BKN",
-   "home_score": "0",
-   "status": "12/16 - 7:30 PM EST",
+   "home_score": "118",
+   "status": "Final",
    "date": "2026-12-17T00:30Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2209h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2213h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 132557
+   "data_age_min": 132809
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2209h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2213h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 132557
+   "data_age_min": 132809
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2209h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2213h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 132557
+   "data_age_min": 132809
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Jaguars' Parker Washington to return after 3-game absence",
+  "BREAKING: San Antonio Spurs vs. Toronto Raptors: Game Highlights",
   "SF 0 - LAC 0 (12/17 - 8:15 PM EST)",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2209h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2209h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2209h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2213h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2213h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2213h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL."
+  "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA."
  ],
- "script_hint": "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL."
+ "script_hint": "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA."
 }
