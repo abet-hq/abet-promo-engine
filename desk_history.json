@@ -1,12 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50649571",
-  "espn:50646627",
-  "espn:50648936",
-  "espn:50648607",
-  "espn:50648472",
-  "espn:50650204",
-  "espn:50650163",
   "espn:50650152",
   "espn:50650134",
   "espn:50650050",
@@ -399,17 +392,24 @@
   "espn:50805185",
   "espn:50805182",
   "espn:50805110",
-  "gnews:Sports equinox underway with MLB, NFL, N"
+  "gnews:Sports equinox underway with MLB, NFL, N",
+  "espn:50807955",
+  "espn:50807952",
+  "espn:50807885",
+  "espn:50807884",
+  "espn:50807883",
+  "espn:50807882",
+  "gnews:This Week in Sports Trivia: Dec. 10, 202"
  ],
  "recent_topics": [
-  "That Game 5 had October tension written all over it\u2014the Brewers and Rays turned every swing into a verdict.",
   "That Brewers\u2013Rays Game 5 had October tension from the first pitch\u2014and Milwaukee made every moment count.",
   "Milwaukee and Tampa Bay turned Game 5 into a pressure cooker, and the Brewers found the nerve to own the moment.",
   "BREAKING - NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings - per ESPN NFL.",
   "BREAKING - Kendrick Perkins' one-on-one with LaMelo Ball - per ESPN NBA.",
   "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL.",
   "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL.",
-  "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA."
+  "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA.",
+  "BREAKING - Portland takes on Indiana on 4-game losing streak - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,

@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T03:16:06.855578+00:00",
+ "generated": "2026-12-17T10:20:15.365380+00:00",
  "version": 2,
  "ticker": "NFL: SF 0 - LAC 0 12/17 - 8:15 PM EST  //  NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50805391",
-  "title": "San Antonio Spurs vs. Toronto Raptors: Game Highlights",
+  "id": "espn:50807955",
+  "title": "Portland takes on Indiana on 4-game losing streak",
   "source": "ESPN NBA",
-  "age_min": 5.370329916666666
+  "age_min": 14.645674666666668
  },
  "games": [
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2213h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2221h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 132809
+   "data_age_min": 133234
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2213h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2221h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 132809
+   "data_age_min": 133234
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2213h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2221h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 132809
+   "data_age_min": 133234
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: San Antonio Spurs vs. Toronto Raptors: Game Highlights",
+  "BREAKING: Portland takes on Indiana on 4-game losing streak",
   "SF 0 - LAC 0 (12/17 - 8:15 PM EST)",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2213h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2213h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2213h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2221h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2221h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2221h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA."
+  "BREAKING - Portland takes on Indiana on 4-game losing streak - per ESPN NBA."
  ],
- "script_hint": "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA."
+ "script_hint": "BREAKING - Portland takes on Indiana on 4-game losing streak - per ESPN NBA."
 }
