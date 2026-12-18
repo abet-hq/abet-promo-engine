@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50682162",
-  "espn:50682091",
-  "espn:50678964",
-  "espn:50681408",
-  "espn:50682472",
-  "espn:50679767",
-  "espn:50679189",
-  "espn:50678462",
-  "espn:50676232",
-  "gnews:How Canadian Sports Fans Follow the NFL,",
   "gnews:Dynasties or Parity? How MLB, the NFL, a",
   "espn:50685826",
   "espn:50685450",
@@ -399,17 +389,27 @@
   "espn:47809892",
   "espn:50811945",
   "espn:50819146",
-  "espn:50818772"
+  "espn:50818772",
+  "espn:50820622",
+  "espn:50820580",
+  "espn:50820509",
+  "espn:50799439",
+  "espn:50820296",
+  "espn:50820210",
+  "espn:50820370",
+  "espn:50820071",
+  "espn:50820283",
+  "espn:50817835"
  ],
  "recent_topics": [
-  "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA.",
   "BREAKING - Portland takes on Indiana on 4-game losing streak - per ESPN NBA.",
   "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL.",
   "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL.",
   "BREAKING - Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment - per ESPN NFL.",
   "BREAKING - Week 15 TNF 49ers at Chargers: See the highlights, key plays - per ESPN NFL.",
   "BREAKING - NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options - per ESPN NBA.",
-  "BREAKING - 2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more - per ESPN NFL."
+  "BREAKING - 2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more - per ESPN NFL.",
+  "BREAKING - Bengals RB Samaje Perine questionable with hip injury - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,

@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T17:43:30.689631+00:00",
+ "generated": "2026-12-18T21:19:16.830112+00:00",
  "version": 2,
  "ticker": "NFL: SF 31 - LAC 21 Final  //  NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:48476156",
-  "title": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+  "id": "espn:50820580",
+  "title": "Bengals RB Samaje Perine questionable with hip injury",
   "source": "ESPN NFL",
-  "age_min": 6.4161479833333335
+  "age_min": 2.3946959833333334
  },
  "games": [
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2252h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2256h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 135117
+   "data_age_min": 135333
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2252h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2256h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 135117
+   "data_age_min": 135333
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2252h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2256h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 135117
+   "data_age_min": 135333
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: 2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+  "BREAKING: Bengals RB Samaje Perine questionable with hip injury",
   "SF 31 - LAC 21 (Final)",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2252h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2252h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2252h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2256h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2256h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2256h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - 2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more - per ESPN NFL."
+  "BREAKING - Bengals RB Samaje Perine questionable with hip injury - per ESPN NFL."
  ],
- "script_hint": "BREAKING - 2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more - per ESPN NFL."
+ "script_hint": "BREAKING - Bengals RB Samaje Perine questionable with hip injury - per ESPN NFL."
 }
