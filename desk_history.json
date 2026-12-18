@@ -1,10 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50677152",
-  "espn:50656912",
-  "espn:50681702",
-  "espn:50682465",
-  "espn:50682464",
   "espn:50682162",
   "espn:50682091",
   "espn:50678964",
@@ -399,17 +394,22 @@
   "espn:50816045",
   "espn:50809736",
   "espn:50816115",
-  "gnews:The World\u2019s 50 Most Valuable Sports Team"
+  "gnews:The World\u2019s 50 Most Valuable Sports Team",
+  "espn:48476156",
+  "espn:47809892",
+  "espn:50811945",
+  "espn:50819146",
+  "espn:50818772"
  ],
  "recent_topics": [
-  "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL.",
   "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA.",
   "BREAKING - Portland takes on Indiana on 4-game losing streak - per ESPN NBA.",
   "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL.",
   "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL.",
   "BREAKING - Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment - per ESPN NFL.",
   "BREAKING - Week 15 TNF 49ers at Chargers: See the highlights, key plays - per ESPN NFL.",
-  "BREAKING - NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options - per ESPN NBA."
+  "BREAKING - NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options - per ESPN NBA.",
+  "BREAKING - 2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,
