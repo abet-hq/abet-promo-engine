@@ -1,14 +1,5 @@
 {
  "seen_news_ids": [
-  "gnews:MLB\u2019s players are refusing a salary cap.",
-  "gnews:How baseball reached the brink: Why MLB\u2019",
-  "gnews:What is a sports equinox? Here's when ML",
-  "espn:50665449",
-  "espn:50664996",
-  "espn:50665078",
-  "espn:50664909",
-  "espn:50664848",
-  "espn:50664815",
   "espn:50655852",
   "espn:50647330",
   "espn:50661533",
@@ -399,17 +390,26 @@
   "espn:49960162",
   "espn:50800784",
   "espn:50800395",
-  "espn:50811250"
+  "espn:50811250",
+  "espn:50813292",
+  "espn:50813228",
+  "espn:50813160",
+  "espn:50813145",
+  "espn:50813128",
+  "espn:50813108",
+  "espn:50812658",
+  "espn:50812648",
+  "espn:50812002"
  ],
  "recent_topics": [
-  "BREAKING - NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking rankings - per ESPN NFL.",
   "BREAKING - Kendrick Perkins' one-on-one with LaMelo Ball - per ESPN NBA.",
   "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL.",
   "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL.",
   "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA.",
   "BREAKING - Portland takes on Indiana on 4-game losing streak - per ESPN NBA.",
   "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL.",
-  "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL."
+  "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL.",
+  "BREAKING - Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,
