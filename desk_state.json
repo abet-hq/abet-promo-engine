@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T05:46:00.484861+00:00",
+ "generated": "2026-12-18T12:10:14.994964+00:00",
  "version": 2,
  "ticker": "NFL: SF 31 - LAC 21 Final  //  NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50810635",
-  "title": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
-  "source": "ESPN NFL",
-  "age_min": 1.4229420166666666
+  "id": "espn:50810719",
+  "title": "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
+  "source": "ESPN NBA",
+  "age_min": 9.493118283333333
  },
  "games": [
   {
@@ -181,24 +181,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2240h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2246h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 134399
+   "data_age_min": 134784
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2240h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2246h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 134399
+   "data_age_min": 134784
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2240h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2246h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 134399
+   "data_age_min": 134784
   }
  ],
  "sources": {
@@ -209,17 +209,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+  "BREAKING: NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
   "SF 31 - LAC 21 (Final)",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2240h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2240h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2240h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2246h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2246h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2246h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Week 15 TNF 49ers at Chargers: See the highlights, key plays - per ESPN NFL."
+  "BREAKING - NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options - per ESPN NBA."
  ],
- "script_hint": "BREAKING - Week 15 TNF 49ers at Chargers: See the highlights, key plays - per ESPN NFL."
+ "script_hint": "BREAKING - NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options - per ESPN NBA."
 }

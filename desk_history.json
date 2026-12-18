@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50675929",
-  "espn:50676405",
-  "espn:50676068",
-  "espn:50676360",
-  "espn:50675892",
-  "espn:50220458",
-  "espn:50665834",
-  "espn:50647164",
-  "espn:35437997",
-  "espn:50666972",
-  "gnews:If the MLB players don\u2019t break in this l",
-  "espn:50682463",
-  "espn:50682233",
   "espn:50677152",
   "espn:50656912",
   "espn:50681702",
@@ -399,17 +386,30 @@
   "espn:50814666",
   "espn:50814648",
   "gnews:Latest MLB-union bargaining session tack",
-  "gnews:What is a sports equinox? Here's when ML"
+  "gnews:What is a sports equinox? Here's when ML",
+  "espn:50803269",
+  "espn:50809766",
+  "espn:50802990",
+  "espn:50792452",
+  "espn:50811998",
+  "espn:50799467",
+  "espn:50810719",
+  "espn:50810263",
+  "espn:50782048",
+  "espn:50816045",
+  "espn:50809736",
+  "espn:50816115",
+  "gnews:The World\u2019s 50 Most Valuable Sports Team"
  ],
  "recent_topics": [
-  "BREAKING - How should fantasy managers handle uncertainty with Bucky Irving? - per ESPN NFL.",
   "BREAKING - Jaguars' Parker Washington to return after 3-game absence - per ESPN NFL.",
   "BREAKING - San Antonio Spurs vs. Toronto Raptors: Game Highlights - per ESPN NBA.",
   "BREAKING - Portland takes on Indiana on 4-game losing streak - per ESPN NBA.",
   "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL.",
   "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL.",
   "BREAKING - Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment - per ESPN NFL.",
-  "BREAKING - Week 15 TNF 49ers at Chargers: See the highlights, key plays - per ESPN NFL."
+  "BREAKING - Week 15 TNF 49ers at Chargers: See the highlights, key plays - per ESPN NFL.",
+  "BREAKING - NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,
