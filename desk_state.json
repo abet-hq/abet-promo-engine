@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T16:40:02.101410+00:00",
+ "generated": "2026-12-19T19:57:49.991101+00:00",
  "version": 2,
  "ticker": "NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50827420",
-  "title": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
+  "id": "espn:50829137",
+  "title": "Dolphins QB Malik Willis returning to face Packers after IR activation",
   "source": "ESPN NFL",
-  "age_min": 21.083225916666667
+  "age_min": 5.20009275
  },
  "games": [
   {
@@ -197,14 +197,14 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
+  "BREAKING: Dolphins QB Malik Willis returning to face Packers after IR activation",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "SF 31 - LAC 21 (Final)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL."
+  "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL."
+ "script_hint": "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL."
 }
