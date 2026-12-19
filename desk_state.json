@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-19T19:57:49.991101+00:00",
+ "generated": "2026-12-19T22:55:17.379290+00:00",
  "version": 2,
- "ticker": "NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
+ "ticker": "NFL: SEA 6 - PHI 10 2:00 - 2nd  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50829137",
-  "title": "Dolphins QB Malik Willis returning to face Packers after IR activation",
-  "source": "ESPN NFL",
-  "age_min": 5.20009275
+  "id": "espn:50830798",
+  "title": "Sources: Knicks coaches, staffers have now all received rings",
+  "source": "ESPN NBA",
+  "age_min": 22.407251116666664
  },
  "games": [
   {
    "league": "NFL",
    "name": "SEA @ PHI",
    "away": "SEA",
-   "away_score": "0",
+   "away_score": "6",
    "home": "PHI",
-   "home_score": "0",
-   "status": "12/19 - 5:00 PM EST",
+   "home_score": "10",
+   "status": "2:00 - 2nd",
    "date": "2026-12-19T22:00Z"
   },
   {
@@ -197,14 +197,14 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Dolphins QB Malik Willis returning to face Packers after IR activation",
-  "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
+  "BREAKING: Sources: Knicks coaches, staffers have now all received rings",
+  "SEA 6 - PHI 10 (2:00 - 2nd)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "SF 31 - LAC 21 (Final)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL."
+  "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA."
  ],
- "script_hint": "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL."
+ "script_hint": "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA."
 }

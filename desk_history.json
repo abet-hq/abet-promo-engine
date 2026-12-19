@@ -1,11 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50648044",
-  "espn:50692608",
-  "espn:50694733",
-  "espn:50693489",
-  "espn:50693720",
-  "espn:50695591",
   "espn:50697464",
   "espn:50700614",
   "espn:50700613",
@@ -399,17 +393,23 @@
   "espn:50829048",
   "espn:50828013",
   "espn:50827607",
-  "gnews:What is DAZN? How to watch your local te"
+  "gnews:What is DAZN? How to watch your local te",
+  "espn:50813336",
+  "espn:50830268",
+  "espn:50830022",
+  "espn:50829576",
+  "espn:50830798",
+  "gnews:The Cap Question: An SBJ analysis challe"
  ],
  "recent_topics": [
-  "BREAKING - NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options - per ESPN NBA.",
   "BREAKING - 2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more - per ESPN NFL.",
   "BREAKING - Bengals RB Samaje Perine questionable with hip injury - per ESPN NFL.",
   "BREAKING - Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process - per ESPN NFL.",
   "BREAKING - Dynasties or Parity? How MLB, the NFL, and the NBA try to find competitive balance - CNBC - per Google News.",
   "BREAKING - NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - per ESPN NFL.",
   "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL.",
-  "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL."
+  "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL.",
+  "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,
