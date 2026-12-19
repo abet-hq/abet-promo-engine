@@ -1,13 +1,12 @@
 {
- "generated": "2026-12-19T05:57:28.310856+00:00",
+ "generated": "2026-12-19T11:50:05.169908+00:00",
  "version": 2,
  "ticker": "NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "gnews:Dynasties or Parity? How MLB, the NFL, a",
-  "title": "Dynasties or Parity? How MLB, the NFL, and the NBA try to find competitive balance - CNBC",
-  "source": "Google News",
-  "age_min": 30,
-  "score": 0
+  "id": "espn:50809979",
+  "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+  "source": "ESPN NFL",
+  "age_min": 3.6155111666666664
  },
  "games": [
   {
@@ -212,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2264h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2270h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 135851
+   "data_age_min": 136203
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2264h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2270h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 135851
+   "data_age_min": 136203
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2264h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2270h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 135851
+   "data_age_min": 136203
   }
  ],
  "sources": {
@@ -240,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Dynasties or Parity? How MLB, the NFL, and the NBA try to find competitive balance - CNBC",
+  "BREAKING: NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "SF 31 - LAC 21 (Final)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2264h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2264h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2264h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2270h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2270h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2270h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Dynasties or Parity? How MLB, the NFL, and the NBA try to find competitive balance - CNBC - per Google News."
+  "BREAKING - NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Dynasties or Parity? How MLB, the NFL, and the NBA try to find competitive balance - CNBC - per Google News."
+ "script_hint": "BREAKING - NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - per ESPN NFL."
 }
