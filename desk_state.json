@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T21:19:16.830112+00:00",
+ "generated": "2026-12-19T00:49:58.677289+00:00",
  "version": 2,
  "ticker": "NFL: SF 31 - LAC 21 Final  //  NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50820580",
-  "title": "Bengals RB Samaje Perine questionable with hip injury",
+  "id": "espn:50821638",
+  "title": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
   "source": "ESPN NFL",
-  "age_min": 2.3946959833333334
+  "age_min": 22.523550383333333
  },
  "games": [
   {
@@ -73,60 +73,60 @@
    "league": "NBA",
    "name": "OKC @ CHA",
    "away": "OKC",
-   "away_score": "0",
+   "away_score": "45",
    "home": "CHA",
-   "home_score": "0",
-   "status": "12/18 - 7:00 PM EST",
+   "home_score": "44",
+   "status": "7:13 - 2nd",
    "date": "2026-12-19T00:00Z"
   },
   {
    "league": "NBA",
    "name": "NY @ WSH",
    "away": "NY",
-   "away_score": "0",
+   "away_score": "33",
    "home": "WSH",
-   "home_score": "0",
-   "status": "12/18 - 7:00 PM EST",
+   "home_score": "43",
+   "status": "8:20 - 2nd",
    "date": "2026-12-19T00:00Z"
   },
   {
    "league": "NBA",
    "name": "GS @ TOR",
    "away": "GS",
-   "away_score": "0",
+   "away_score": "32",
    "home": "TOR",
-   "home_score": "0",
-   "status": "12/18 - 7:00 PM EST",
+   "home_score": "35",
+   "status": "9:17 - 2nd",
    "date": "2026-12-19T00:00Z"
   },
   {
    "league": "NBA",
    "name": "UTAH @ BOS",
    "away": "UTAH",
-   "away_score": "0",
+   "away_score": "8",
    "home": "BOS",
-   "home_score": "0",
-   "status": "12/18 - 7:30 PM EST",
+   "home_score": "10",
+   "status": "6:49 - 1st",
    "date": "2026-12-19T00:30Z"
   },
   {
    "league": "NBA",
    "name": "ORL @ BKN",
    "away": "ORL",
-   "away_score": "0",
+   "away_score": "6",
    "home": "BKN",
-   "home_score": "0",
-   "status": "12/18 - 7:30 PM EST",
+   "home_score": "9",
+   "status": "7:50 - 1st",
    "date": "2026-12-19T00:30Z"
   },
   {
    "league": "NBA",
    "name": "CLE @ DET",
    "away": "CLE",
-   "away_score": "0",
+   "away_score": "12",
    "home": "DET",
-   "home_score": "0",
-   "status": "12/18 - 7:30 PM EST",
+   "home_score": "10",
+   "status": "6:39 - 1st",
    "date": "2026-12-19T00:30Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2256h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2259h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 135333
+   "data_age_min": 135543
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2256h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2259h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 135333
+   "data_age_min": 135543
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2256h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2259h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 135333
+   "data_age_min": 135543
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Bengals RB Samaje Perine questionable with hip injury",
+  "BREAKING: Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
   "SF 31 - LAC 21 (Final)",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2256h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2256h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2256h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2259h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2259h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2259h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Bengals RB Samaje Perine questionable with hip injury - per ESPN NFL."
+  "BREAKING - Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Bengals RB Samaje Perine questionable with hip injury - per ESPN NFL."
+ "script_hint": "BREAKING - Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process - per ESPN NFL."
 }
