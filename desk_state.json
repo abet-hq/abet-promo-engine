@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-19T11:50:05.169908+00:00",
+ "generated": "2026-12-19T16:40:02.101410+00:00",
  "version": 2,
  "ticker": "NFL: SEA 0 - PHI 0 12/19 - 5:00 PM EST  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50809979",
-  "title": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+  "id": "espn:50827420",
+  "title": "Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
   "source": "ESPN NFL",
-  "age_min": 3.6155111666666664
+  "age_min": 21.083225916666667
  },
  "games": [
   {
@@ -71,63 +71,43 @@
   },
   {
    "league": "NBA",
-   "name": "OKC @ CHA",
-   "away": "OKC",
-   "away_score": "109",
+   "name": "POR @ CHA",
+   "away": "POR",
+   "away_score": "0",
    "home": "CHA",
-   "home_score": "121",
-   "status": "Final",
-   "date": "2026-12-19T00:00Z"
+   "home_score": "0",
+   "status": "12/19 - 6:00 PM EST",
+   "date": "2026-12-19T23:00Z"
   },
   {
    "league": "NBA",
-   "name": "NY @ WSH",
-   "away": "NY",
-   "away_score": "105",
-   "home": "WSH",
-   "home_score": "108",
-   "status": "Final",
-   "date": "2026-12-19T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "GS @ TOR",
-   "away": "GS",
-   "away_score": "112",
-   "home": "TOR",
-   "home_score": "115",
-   "status": "Final",
-   "date": "2026-12-19T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "UTAH @ BOS",
-   "away": "UTAH",
-   "away_score": "129",
-   "home": "BOS",
-   "home_score": "144",
-   "status": "Final",
-   "date": "2026-12-19T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "ORL @ BKN",
+   "name": "ORL @ ATL",
    "away": "ORL",
-   "away_score": "101",
-   "home": "BKN",
-   "home_score": "97",
-   "status": "Final",
-   "date": "2026-12-19T00:30Z"
+   "away_score": "0",
+   "home": "ATL",
+   "home_score": "0",
+   "status": "12/19 - 7:00 PM EST",
+   "date": "2026-12-20T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "CLE @ DET",
-   "away": "CLE",
-   "away_score": "109",
-   "home": "DET",
-   "home_score": "118",
-   "status": "Final",
-   "date": "2026-12-19T00:30Z"
+   "name": "CHI @ DAL",
+   "away": "CHI",
+   "away_score": "0",
+   "home": "DAL",
+   "home_score": "0",
+   "status": "12/19 - 8:00 PM EST",
+   "date": "2026-12-20T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "LAL @ DEN",
+   "away": "LAL",
+   "away_score": "0",
+   "home": "DEN",
+   "home_score": "0",
+   "status": "12/19 - 9:00 PM EST",
+   "date": "2026-12-20T02:00Z"
   },
   {
    "league": "MLB",
@@ -208,48 +188,23 @@
   "gamePk": 849799,
   "source": "statsapi /people/season"
  },
- "abet_lines": [
-  {
-   "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2270h old]",
-   "pp": 10.91,
-   "books": 3,
-   "data_age_min": 136203
-  },
-  {
-   "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2270h old]",
-   "pp": 10.47,
-   "books": 3,
-   "data_age_min": 136203
-  },
-  {
-   "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2270h old]",
-   "pp": 8.54,
-   "books": 4,
-   "data_age_min": 136203
-  }
- ],
+ "abet_lines": [],
  "sources": {
   "espn": true,
   "reddit": true,
   "mlb_statsapi": true,
-  "abet_board": true
+  "abet_board": false
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+  "BREAKING: Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas",
   "SEA 0 - PHI 0 (12/19 - 5:00 PM EST)",
   "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
   "SF 31 - LAC 21 (Final)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2270h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2270h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2270h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - per ESPN NFL."
+  "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL."
  ],
- "script_hint": "BREAKING - NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - per ESPN NFL."
+ "script_hint": "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL."
 }
