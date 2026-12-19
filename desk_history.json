@@ -1,14 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50685176",
-  "espn:50681708",
-  "espn:50685355",
-  "espn:50678928",
-  "espn:50679407",
-  "espn:50679190",
-  "espn:50677325",
-  "gnews:2026 Holiday gift guide: Stuff sports fa",
-  "gnews:Trump says he could be involved in MLB l",
   "espn:50677030",
   "espn:50675196",
   "espn:50646292",
@@ -399,17 +390,26 @@
   "espn:50821430",
   "espn:50821308",
   "espn:50821305",
-  "gnews:How Canadian Sports Fans Follow the NFL,"
+  "gnews:How Canadian Sports Fans Follow the NFL,",
+  "espn:50822135",
+  "espn:50824606",
+  "espn:50824436",
+  "espn:50824370",
+  "espn:50824369",
+  "espn:50824280",
+  "espn:50823253",
+  "espn:50822637",
+  "gnews:Dynasties or Parity? How MLB, the NFL, a"
  ],
  "recent_topics": [
-  "BREAKING - Field Yates: Khalil Shakir is trending up in a notable way - per ESPN NFL.",
   "BREAKING - Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games - per ESPN NFL.",
   "BREAKING - Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment - per ESPN NFL.",
   "BREAKING - Week 15 TNF 49ers at Chargers: See the highlights, key plays - per ESPN NFL.",
   "BREAKING - NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options - per ESPN NBA.",
   "BREAKING - 2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more - per ESPN NFL.",
   "BREAKING - Bengals RB Samaje Perine questionable with hip injury - per ESPN NFL.",
-  "BREAKING - Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process - per ESPN NFL."
+  "BREAKING - Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process - per ESPN NFL.",
+  "BREAKING - Dynasties or Parity? How MLB, the NFL, and the NBA try to find competitive balance - CNBC - per Google News."
  ],
  "used_highlight_pks": [
   849818,
