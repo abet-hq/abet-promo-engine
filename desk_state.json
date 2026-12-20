@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T07:08:00.098669+00:00",
+ "generated": "2026-12-20T13:20:46.966055+00:00",
  "version": 2,
  "ticker": "NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST  //  NFL: CLE 0 - NYG 0 12/20 - 1:00 PM EST  //  NFL: BAL 0 - PIT 0 12/20 - 1:00 PM EST  //  NFL: NO 0 - TB 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50835505",
-  "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
+  "id": "espn:50834602",
+  "title": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
   "source": "ESPN NFL",
-  "age_min": 2.2977332833333337
+  "age_min": 1.3091495833333333
  },
  "games": [
   {
@@ -191,24 +191,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2289h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2296h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 137361
+   "data_age_min": 137734
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2289h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2296h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 137361
+   "data_age_min": 137734
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2289h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2296h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 137361
+   "data_age_min": 137734
   }
  ],
  "sources": {
@@ -219,17 +219,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
+  "BREAKING: Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
   "IND 0 - TEN 0 (12/20 - 1:00 PM EST)",
   "CLE 0 - NYG 0 (12/20 - 1:00 PM EST)",
   "BAL 0 - PIT 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2289h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2289h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2289h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2296h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2296h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2296h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL."
+  "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL."
+ "script_hint": "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL."
 }

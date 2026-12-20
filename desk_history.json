@@ -1,13 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50707662",
-  "espn:50707547",
-  "espn:50708144",
-  "espn:50711269",
-  "espn:50706690",
-  "espn:50711191",
-  "espn:50710839",
-  "espn:50710706",
   "espn:47987750",
   "espn:50711112",
   "espn:50710723",
@@ -399,17 +391,25 @@
   "espn:50835099",
   "espn:50834991",
   "espn:50834348",
-  "espn:50834268"
+  "espn:50834268",
+  "espn:50834001",
+  "espn:50834837",
+  "espn:50834602",
+  "espn:50672913",
+  "espn:50821272",
+  "espn:49794361",
+  "espn:50835771",
+  "espn:50835770"
  ],
  "recent_topics": [
-  "BREAKING - Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process - per ESPN NFL.",
   "BREAKING - Dynasties or Parity? How MLB, the NFL, and the NBA try to find competitive balance - CNBC - per Google News.",
   "BREAKING - NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - per ESPN NFL.",
   "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL.",
   "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL.",
   "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA.",
   "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL.",
-  "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL."
+  "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL.",
+  "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,
