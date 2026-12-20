@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-19T22:55:17.379290+00:00",
+ "generated": "2026-12-20T01:43:29.460533+00:00",
  "version": 2,
- "ticker": "NFL: SEA 6 - PHI 10 2:00 - 2nd  //  NFL: CHI 0 - BUF 0 12/19 - 8:20 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
+ "ticker": "NFL: CHI 7 - BUF 0 6:53 - 1st  //  NFL: SEA 25 - PHI 17 Final  //  NFL: SF 31 - LAC 21 Final  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50830798",
-  "title": "Sources: Knicks coaches, staffers have now all received rings",
-  "source": "ESPN NBA",
-  "age_min": 22.407251116666664
+  "id": "espn:50812331",
+  "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+  "source": "ESPN NFL",
+  "age_min": 0.5559822333333333
  },
  "games": [
   {
    "league": "NFL",
-   "name": "SEA @ PHI",
-   "away": "SEA",
-   "away_score": "6",
-   "home": "PHI",
-   "home_score": "10",
-   "status": "2:00 - 2nd",
-   "date": "2026-12-19T22:00Z"
+   "name": "CHI @ BUF",
+   "away": "CHI",
+   "away_score": "7",
+   "home": "BUF",
+   "home_score": "0",
+   "status": "6:53 - 1st",
+   "date": "2026-12-20T01:20Z"
   },
   {
    "league": "NFL",
-   "name": "CHI @ BUF",
-   "away": "CHI",
-   "away_score": "0",
-   "home": "BUF",
-   "home_score": "0",
-   "status": "12/19 - 8:20 PM EST",
-   "date": "2026-12-20T01:20Z"
+   "name": "SEA @ PHI",
+   "away": "SEA",
+   "away_score": "25",
+   "home": "PHI",
+   "home_score": "17",
+   "status": "Final",
+   "date": "2026-12-19T22:00Z"
   },
   {
    "league": "NFL",
@@ -73,30 +73,30 @@
    "league": "NBA",
    "name": "POR @ CHA",
    "away": "POR",
-   "away_score": "0",
+   "away_score": "119",
    "home": "CHA",
-   "home_score": "0",
-   "status": "12/19 - 6:00 PM EST",
+   "home_score": "108",
+   "status": "Final/OT",
    "date": "2026-12-19T23:00Z"
   },
   {
    "league": "NBA",
    "name": "ORL @ ATL",
    "away": "ORL",
-   "away_score": "0",
+   "away_score": "65",
    "home": "ATL",
-   "home_score": "0",
-   "status": "12/19 - 7:00 PM EST",
+   "home_score": "74",
+   "status": "3:39 - 3rd",
    "date": "2026-12-20T00:00Z"
   },
   {
    "league": "NBA",
    "name": "CHI @ DAL",
    "away": "CHI",
-   "away_score": "0",
+   "away_score": "25",
    "home": "DAL",
-   "home_score": "0",
-   "status": "12/19 - 8:00 PM EST",
+   "home_score": "38",
+   "status": "9:26 - 2nd",
    "date": "2026-12-20T01:00Z"
   },
   {
@@ -188,23 +188,48 @@
   "gamePk": 849799,
   "source": "statsapi /people/season"
  },
- "abet_lines": [],
+ "abet_lines": [
+  {
+   "event": "PHI @ WSH",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2284h old]",
+   "pp": 10.91,
+   "books": 3,
+   "data_age_min": 137037
+  },
+  {
+   "event": "PHI @ WSH",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2284h old]",
+   "pp": 10.47,
+   "books": 3,
+   "data_age_min": 137037
+  },
+  {
+   "event": "PHI @ WSH",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2284h old]",
+   "pp": 8.54,
+   "books": 4,
+   "data_age_min": 137037
+  }
+ ],
  "sources": {
   "espn": true,
   "reddit": true,
   "mlb_statsapi": true,
-  "abet_board": false
+  "abet_board": true
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Sources: Knicks coaches, staffers have now all received rings",
-  "SEA 6 - PHI 10 (2:00 - 2nd)",
-  "CHI 0 - BUF 0 (12/19 - 8:20 PM EST)",
+  "BREAKING: NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+  "CHI 7 - BUF 0 (6:53 - 1st)",
+  "SEA 25 - PHI 17 (Final)",
   "SF 31 - LAC 21 (Final)",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2284h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2284h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2284h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA."
+  "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA."
+ "script_hint": "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL."
 }
