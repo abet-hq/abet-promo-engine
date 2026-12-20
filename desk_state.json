@@ -1,44 +1,14 @@
 {
- "generated": "2026-12-20T01:43:29.460533+00:00",
+ "generated": "2026-12-20T07:08:00.098669+00:00",
  "version": 2,
- "ticker": "NFL: CHI 7 - BUF 0 6:53 - 1st  //  NFL: SEA 25 - PHI 17 Final  //  NFL: SF 31 - LAC 21 Final  //  NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST",
+ "ticker": "NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST  //  NFL: CLE 0 - NYG 0 12/20 - 1:00 PM EST  //  NFL: BAL 0 - PIT 0 12/20 - 1:00 PM EST  //  NFL: NO 0 - TB 0 12/20 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50812331",
-  "title": "NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
+  "id": "espn:50835505",
+  "title": "Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
   "source": "ESPN NFL",
-  "age_min": 0.5559822333333333
+  "age_min": 2.2977332833333337
  },
  "games": [
-  {
-   "league": "NFL",
-   "name": "CHI @ BUF",
-   "away": "CHI",
-   "away_score": "7",
-   "home": "BUF",
-   "home_score": "0",
-   "status": "6:53 - 1st",
-   "date": "2026-12-20T01:20Z"
-  },
-  {
-   "league": "NFL",
-   "name": "SEA @ PHI",
-   "away": "SEA",
-   "away_score": "25",
-   "home": "PHI",
-   "home_score": "17",
-   "status": "Final",
-   "date": "2026-12-19T22:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "SF @ LAC",
-   "away": "SF",
-   "away_score": "31",
-   "home": "LAC",
-   "home_score": "21",
-   "status": "Final",
-   "date": "2026-12-18T01:15Z"
-  },
   {
    "league": "NFL",
    "name": "MIA @ GB",
@@ -70,6 +40,36 @@
    "date": "2026-12-20T18:00Z"
   },
   {
+   "league": "NFL",
+   "name": "BAL @ PIT",
+   "away": "BAL",
+   "away_score": "0",
+   "home": "PIT",
+   "home_score": "0",
+   "status": "12/20 - 1:00 PM EST",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NO @ TB",
+   "away": "NO",
+   "away_score": "0",
+   "home": "TB",
+   "home_score": "0",
+   "status": "12/20 - 1:00 PM EST",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "ATL @ WSH",
+   "away": "ATL",
+   "away_score": "0",
+   "home": "WSH",
+   "home_score": "0",
+   "status": "12/20 - 1:00 PM EST",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
    "league": "NBA",
    "name": "POR @ CHA",
    "away": "POR",
@@ -83,30 +83,30 @@
    "league": "NBA",
    "name": "ORL @ ATL",
    "away": "ORL",
-   "away_score": "65",
+   "away_score": "91",
    "home": "ATL",
-   "home_score": "74",
-   "status": "3:39 - 3rd",
+   "home_score": "99",
+   "status": "Final",
    "date": "2026-12-20T00:00Z"
   },
   {
    "league": "NBA",
    "name": "CHI @ DAL",
    "away": "CHI",
-   "away_score": "25",
+   "away_score": "107",
    "home": "DAL",
-   "home_score": "38",
-   "status": "9:26 - 2nd",
+   "home_score": "128",
+   "status": "Final",
    "date": "2026-12-20T01:00Z"
   },
   {
    "league": "NBA",
    "name": "LAL @ DEN",
    "away": "LAL",
-   "away_score": "0",
+   "away_score": "114",
    "home": "DEN",
-   "home_score": "0",
-   "status": "12/19 - 9:00 PM EST",
+   "home_score": "106",
+   "status": "Final",
    "date": "2026-12-20T02:00Z"
   },
   {
@@ -191,24 +191,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2284h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2289h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 137037
+   "data_age_min": 137361
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2284h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2289h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 137037
+   "data_age_min": 137361
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2284h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2289h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 137037
+   "data_age_min": 137361
   }
  ],
  "sources": {
@@ -219,17 +219,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games",
-  "CHI 7 - BUF 0 (6:53 - 1st)",
-  "SEA 25 - PHI 17 (Final)",
-  "SF 31 - LAC 21 (Final)",
+  "BREAKING: Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North",
   "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2284h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2284h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2284h old]",
+  "IND 0 - TEN 0 (12/20 - 1:00 PM EST)",
+  "CLE 0 - NYG 0 (12/20 - 1:00 PM EST)",
+  "BAL 0 - PIT 0 (12/20 - 1:00 PM EST)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2289h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2289h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2289h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL."
+  "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL."
  ],
- "script_hint": "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL."
+ "script_hint": "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL."
 }

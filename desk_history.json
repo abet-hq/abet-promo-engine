@@ -1,16 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50700611",
-  "espn:50700189",
-  "espn:50703237",
-  "espn:50679596",
-  "espn:50702100",
-  "espn:50702168",
-  "espn:50701117",
-  "espn:50708457",
-  "espn:50703785",
-  "espn:50708134",
-  "espn:50708060",
   "espn:50707662",
   "espn:50707547",
   "espn:50708144",
@@ -399,17 +388,28 @@
   "espn:50812331",
   "espn:50646627",
   "espn:50832752",
-  "espn:50832043"
+  "espn:50832043",
+  "espn:50835505",
+  "espn:50834913",
+  "espn:50834795",
+  "espn:50832416",
+  "espn:50834582",
+  "espn:50835675",
+  "espn:50835272",
+  "espn:50835099",
+  "espn:50834991",
+  "espn:50834348",
+  "espn:50834268"
  ],
  "recent_topics": [
-  "BREAKING - Bengals RB Samaje Perine questionable with hip injury - per ESPN NFL.",
   "BREAKING - Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process - per ESPN NFL.",
   "BREAKING - Dynasties or Parity? How MLB, the NFL, and the NBA try to find competitive balance - CNBC - per Google News.",
   "BREAKING - NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - per ESPN NFL.",
   "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL.",
   "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL.",
   "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA.",
-  "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL."
+  "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL.",
+  "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,
