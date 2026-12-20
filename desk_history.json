@@ -1,11 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50710667",
-  "espn:50710661",
-  "espn:50710543",
-  "espn:50710730",
-  "espn:50710001",
-  "espn:50714612",
   "espn:50713346",
   "espn:50714542",
   "espn:50714410",
@@ -399,17 +393,23 @@
   "espn:50835770",
   "espn:50608001",
   "espn:50780613",
-  "espn:50836816"
+  "espn:50836816",
+  "espn:50840607",
+  "espn:50840581",
+  "espn:50839573",
+  "espn:50840353",
+  "espn:50839858",
+  "espn:50838704"
  ],
  "recent_topics": [
-  "BREAKING - NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more - per ESPN NFL.",
   "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL.",
   "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL.",
   "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA.",
   "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL.",
   "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL.",
   "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL.",
-  "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL."
+  "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL.",
+  "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,

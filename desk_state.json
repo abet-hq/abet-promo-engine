@@ -1,92 +1,92 @@
 {
- "generated": "2026-12-20T17:53:30.594474+00:00",
+ "generated": "2026-12-20T21:12:33.575697+00:00",
  "version": 2,
- "ticker": "NFL: MIA 0 - GB 0 12/20 - 1:00 PM EST  //  NFL: IND 0 - TEN 0 12/20 - 1:00 PM EST  //  NFL: CLE 0 - NYG 0 12/20 - 1:00 PM EST  //  NFL: BAL 0 - PIT 0 12/20 - 1:00 PM EST  //  NFL: NO 0 - TB 0 12/20 - 1:00 PM EST",
+ "ticker": "NFL: IND 14 - TEN 20 Final  //  NFL: BAL 13 - PIT 13 9:45 - OT  //  NFL: NO 32 - TB 20 1:42 - 4th  //  NFL: CIN 20 - CAR 45 Final  //  NFL: JAX 16 - HOU 10 1:10 - 4th",
  "breaking": {
-  "id": "espn:50608001",
-  "title": "A must-listen: KC Concepcion's powerful message on stuttering",
-  "source": "ESPN NFL",
-  "age_min": 38.10152593333333
+  "id": "espn:50840353",
+  "title": "Grizzlies' Cameron Boozer on verge of return from ankle injury",
+  "source": "ESPN NBA",
+  "age_min": 4.620175016666667
  },
  "games": [
   {
    "league": "NFL",
-   "name": "MIA @ GB",
-   "away": "MIA",
-   "away_score": "0",
-   "home": "GB",
-   "home_score": "0",
-   "status": "12/20 - 1:00 PM EST",
-   "date": "2026-12-20T18:00Z"
-  },
-  {
-   "league": "NFL",
    "name": "IND @ TEN",
    "away": "IND",
-   "away_score": "0",
+   "away_score": "14",
    "home": "TEN",
-   "home_score": "0",
-   "status": "12/20 - 1:00 PM EST",
-   "date": "2026-12-20T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "CLE @ NYG",
-   "away": "CLE",
-   "away_score": "0",
-   "home": "NYG",
-   "home_score": "0",
-   "status": "12/20 - 1:00 PM EST",
+   "home_score": "20",
+   "status": "Final",
    "date": "2026-12-20T18:00Z"
   },
   {
    "league": "NFL",
    "name": "BAL @ PIT",
    "away": "BAL",
-   "away_score": "0",
+   "away_score": "13",
    "home": "PIT",
-   "home_score": "0",
-   "status": "12/20 - 1:00 PM EST",
+   "home_score": "13",
+   "status": "9:45 - OT",
    "date": "2026-12-20T18:00Z"
   },
   {
    "league": "NFL",
    "name": "NO @ TB",
    "away": "NO",
-   "away_score": "0",
+   "away_score": "32",
    "home": "TB",
-   "home_score": "0",
-   "status": "12/20 - 1:00 PM EST",
+   "home_score": "20",
+   "status": "1:42 - 4th",
    "date": "2026-12-20T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "ATL @ WSH",
-   "away": "ATL",
-   "away_score": "0",
-   "home": "WSH",
-   "home_score": "0",
-   "status": "12/20 - 1:00 PM EST",
+   "name": "CIN @ CAR",
+   "away": "CIN",
+   "away_score": "20",
+   "home": "CAR",
+   "home_score": "45",
+   "status": "Final",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "JAX @ HOU",
+   "away": "JAX",
+   "away_score": "16",
+   "home": "HOU",
+   "home_score": "10",
+   "status": "1:10 - 4th",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "MIA @ GB",
+   "away": "MIA",
+   "away_score": "7",
+   "home": "GB",
+   "home_score": "28",
+   "status": "Final",
    "date": "2026-12-20T18:00Z"
   },
   {
    "league": "NBA",
    "name": "WSH @ BKN",
    "away": "WSH",
-   "away_score": "0",
+   "away_score": "49",
    "home": "BKN",
-   "home_score": "0",
-   "status": "12/20 - 3:00 PM EST",
+   "home_score": "51",
+   "status": "Halftime",
    "date": "2026-12-20T20:00Z"
   },
   {
    "league": "NBA",
    "name": "HOU @ TOR",
    "away": "HOU",
-   "away_score": "0",
+   "away_score": "35",
    "home": "TOR",
-   "home_score": "0",
-   "status": "12/20 - 3:30 PM EST",
+   "home_score": "30",
+   "status": "11:27 - 2nd",
    "date": "2026-12-20T20:30Z"
   },
   {
@@ -95,8 +95,8 @@
    "away": "PHX",
    "away_score": "0",
    "home": "MEM",
-   "home_score": "0",
-   "status": "12/20 - 4:00 PM EST",
+   "home_score": "5",
+   "status": "10:10 - 1st",
    "date": "2026-12-20T21:00Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2300h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2303h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 138007
+   "data_age_min": 138206
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2300h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2303h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 138007
+   "data_age_min": 138206
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2300h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2303h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 138007
+   "data_age_min": 138206
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: A must-listen: KC Concepcion's powerful message on stuttering",
-  "MIA 0 - GB 0 (12/20 - 1:00 PM EST)",
-  "IND 0 - TEN 0 (12/20 - 1:00 PM EST)",
-  "CLE 0 - NYG 0 (12/20 - 1:00 PM EST)",
-  "BAL 0 - PIT 0 (12/20 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2300h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2300h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2300h old]",
+  "BREAKING: Grizzlies' Cameron Boozer on verge of return from ankle injury",
+  "IND 14 - TEN 20 (Final)",
+  "BAL 13 - PIT 13 (9:45 - OT)",
+  "NO 32 - TB 20 (1:42 - 4th)",
+  "CIN 20 - CAR 45 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2303h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2303h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2303h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL."
+  "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA."
  ],
- "script_hint": "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL."
+ "script_hint": "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA."
 }
