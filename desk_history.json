@@ -1,17 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50713346",
-  "espn:50714542",
-  "espn:50714410",
-  "espn:50709186",
-  "espn:50713664",
-  "espn:50453060",
-  "espn:50711933",
-  "espn:50711932",
-  "espn:50711577",
-  "espn:50686278",
-  "gnews:Jontay Porter says he bet \u2018roughly $500 ",
-  "espn:50719173",
   "espn:50719496",
   "espn:50719382",
   "espn:50719351",
@@ -399,17 +387,29 @@
   "espn:50839573",
   "espn:50840353",
   "espn:50839858",
-  "espn:50838704"
+  "espn:50838704",
+  "espn:50843212",
+  "espn:50843045",
+  "espn:50842986",
+  "espn:50842919",
+  "espn:50842743",
+  "espn:50841695",
+  "espn:50842744",
+  "espn:50842514",
+  "espn:50842499",
+  "espn:50842347",
+  "espn:50842113",
+  "espn:50841199"
  ],
  "recent_topics": [
-  "BREAKING - Scouts split on Arch Manning as first-round NFL draft pick if he leaves Texas - per ESPN NFL.",
   "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL.",
   "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA.",
   "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL.",
   "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL.",
   "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL.",
   "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL.",
-  "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA."
+  "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA.",
+  "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,

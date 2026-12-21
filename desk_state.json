@@ -1,63 +1,33 @@
 {
- "generated": "2026-12-20T21:12:33.575697+00:00",
+ "generated": "2026-12-21T00:27:07.204184+00:00",
  "version": 2,
- "ticker": "NFL: IND 14 - TEN 20 Final  //  NFL: BAL 13 - PIT 13 9:45 - OT  //  NFL: NO 32 - TB 20 1:42 - 4th  //  NFL: CIN 20 - CAR 45 Final  //  NFL: JAX 16 - HOU 10 1:10 - 4th",
+ "ticker": "NFL: DEN 31 - LV 30 0:17 - 4th  //  NFL: DAL 23 - LAR 30 Final  //  NFL: MIA 7 - GB 28 Final  //  NFL: IND 14 - TEN 20 Final  //  NFL: CLE 13 - NYG 21 Final",
  "breaking": {
-  "id": "espn:50840353",
-  "title": "Grizzlies' Cameron Boozer on verge of return from ankle injury",
-  "source": "ESPN NBA",
-  "age_min": 4.620175016666667
+  "id": "espn:50843212",
+  "title": "Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season",
+  "source": "ESPN NFL",
+  "age_min": 3.5162968666666665
  },
  "games": [
   {
    "league": "NFL",
-   "name": "IND @ TEN",
-   "away": "IND",
-   "away_score": "14",
-   "home": "TEN",
-   "home_score": "20",
+   "name": "DEN @ LV",
+   "away": "DEN",
+   "away_score": "31",
+   "home": "LV",
+   "home_score": "30",
+   "status": "0:17 - 4th",
+   "date": "2026-12-20T21:25Z"
+  },
+  {
+   "league": "NFL",
+   "name": "DAL @ LAR",
+   "away": "DAL",
+   "away_score": "23",
+   "home": "LAR",
+   "home_score": "30",
    "status": "Final",
-   "date": "2026-12-20T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "BAL @ PIT",
-   "away": "BAL",
-   "away_score": "13",
-   "home": "PIT",
-   "home_score": "13",
-   "status": "9:45 - OT",
-   "date": "2026-12-20T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "NO @ TB",
-   "away": "NO",
-   "away_score": "32",
-   "home": "TB",
-   "home_score": "20",
-   "status": "1:42 - 4th",
-   "date": "2026-12-20T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "CIN @ CAR",
-   "away": "CIN",
-   "away_score": "20",
-   "home": "CAR",
-   "home_score": "45",
-   "status": "Final",
-   "date": "2026-12-20T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "JAX @ HOU",
-   "away": "JAX",
-   "away_score": "16",
-   "home": "HOU",
-   "home_score": "10",
-   "status": "1:10 - 4th",
-   "date": "2026-12-20T18:00Z"
+   "date": "2026-12-20T21:25Z"
   },
   {
    "league": "NFL",
@@ -70,63 +40,93 @@
    "date": "2026-12-20T18:00Z"
   },
   {
+   "league": "NFL",
+   "name": "IND @ TEN",
+   "away": "IND",
+   "away_score": "14",
+   "home": "TEN",
+   "home_score": "20",
+   "status": "Final",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "CLE @ NYG",
+   "away": "CLE",
+   "away_score": "13",
+   "home": "NYG",
+   "home_score": "21",
+   "status": "Final",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "BAL @ PIT",
+   "away": "BAL",
+   "away_score": "13",
+   "home": "PIT",
+   "home_score": "13",
+   "status": "Final/OT",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
    "league": "NBA",
    "name": "WSH @ BKN",
    "away": "WSH",
-   "away_score": "49",
+   "away_score": "102",
    "home": "BKN",
-   "home_score": "51",
-   "status": "Halftime",
+   "home_score": "105",
+   "status": "Final",
    "date": "2026-12-20T20:00Z"
   },
   {
    "league": "NBA",
    "name": "HOU @ TOR",
    "away": "HOU",
-   "away_score": "35",
+   "away_score": "106",
    "home": "TOR",
-   "home_score": "30",
-   "status": "11:27 - 2nd",
+   "home_score": "108",
+   "status": "Final",
    "date": "2026-12-20T20:30Z"
   },
   {
    "league": "NBA",
    "name": "PHX @ MEM",
    "away": "PHX",
-   "away_score": "0",
+   "away_score": "105",
    "home": "MEM",
-   "home_score": "5",
-   "status": "10:10 - 1st",
+   "home_score": "96",
+   "status": "Final",
    "date": "2026-12-20T21:00Z"
   },
   {
    "league": "NBA",
    "name": "UTAH @ CLE",
    "away": "UTAH",
-   "away_score": "0",
+   "away_score": "69",
    "home": "CLE",
-   "home_score": "0",
-   "status": "12/20 - 6:00 PM EST",
+   "home_score": "65",
+   "status": "10:14 - 3rd",
    "date": "2026-12-20T23:00Z"
   },
   {
    "league": "NBA",
    "name": "SAC @ MIA",
    "away": "SAC",
-   "away_score": "0",
+   "away_score": "65",
    "home": "MIA",
-   "home_score": "0",
-   "status": "12/20 - 6:00 PM EST",
+   "home_score": "76",
+   "status": "7:27 - 3rd",
    "date": "2026-12-20T23:00Z"
   },
   {
    "league": "NBA",
    "name": "OKC @ ATL",
    "away": "OKC",
-   "away_score": "0",
+   "away_score": "19",
    "home": "ATL",
-   "home_score": "0",
-   "status": "12/20 - 7:00 PM EST",
+   "home_score": "11",
+   "status": "4:44 - 1st",
    "date": "2026-12-21T00:00Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2303h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2307h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 138206
+   "data_age_min": 138400
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2303h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2307h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 138206
+   "data_age_min": 138400
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2303h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2307h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 138206
+   "data_age_min": 138400
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Grizzlies' Cameron Boozer on verge of return from ankle injury",
+  "BREAKING: Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season",
+  "DEN 31 - LV 30 (0:17 - 4th)",
+  "DAL 23 - LAR 30 (Final)",
+  "MIA 7 - GB 28 (Final)",
   "IND 14 - TEN 20 (Final)",
-  "BAL 13 - PIT 13 (9:45 - OT)",
-  "NO 32 - TB 20 (1:42 - 4th)",
-  "CIN 20 - CAR 45 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2303h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2303h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2303h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2307h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2307h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2307h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA."
+  "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA."
+ "script_hint": "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL."
 }
