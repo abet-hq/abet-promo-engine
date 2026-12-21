@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-21T06:07:49.039661+00:00",
+ "generated": "2026-12-21T15:25:24.354072+00:00",
  "version": 2,
  "ticker": "NFL: NE 0 - KC 0 12/21 - 8:15 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final",
  "breaking": {
-  "id": "espn:50845848",
-  "title": "Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124",
+  "id": "espn:50844983",
+  "title": "Has 'Grand Theft Auto VI' affected NBA performance leaguewide?",
   "source": "ESPN NBA",
-  "age_min": 4.20529165
+  "age_min": 4.538871066666667
  },
  "games": [
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2312h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2322h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 138741
+   "data_age_min": 139299
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2312h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2322h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 138741
+   "data_age_min": 139299
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2312h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2322h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 138741
+   "data_age_min": 139299
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124",
+  "BREAKING: Has 'Grand Theft Auto VI' affected NBA performance leaguewide?",
   "NE 0 - KC 0 (12/21 - 8:15 PM EST)",
   "SF 31 - LAC 21 (Final)",
   "SEA 25 - PHI 17 (Final)",
   "CHI 28 - BUF 34 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2312h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2312h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2312h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2322h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2322h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2322h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA."
+  "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA."
  ],
- "script_hint": "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA."
+ "script_hint": "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA."
 }

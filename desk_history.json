@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:39908218",
-  "espn:50715063",
-  "espn:50714680",
-  "gnews:Team Valuations Outpace Surge in America",
-  "espn:50723014",
-  "espn:50718552",
-  "espn:50712074",
-  "espn:50712030",
-  "espn:50711961",
-  "espn:50700327",
-  "espn:50710083",
-  "espn:50721156",
-  "espn:50720273",
   "espn:50720165",
   "espn:50714955",
   "espn:50715816",
@@ -399,17 +386,30 @@
   "espn:50845104",
   "espn:50845032",
   "espn:50845013",
-  "gnews:The NBA risks losing best part of sports"
+  "gnews:The NBA risks losing best part of sports",
+  "espn:50848505",
+  "espn:50848489",
+  "espn:50848291",
+  "espn:50838870",
+  "espn:50848084",
+  "espn:50844983",
+  "espn:50844076",
+  "espn:50819571",
+  "espn:50846167",
+  "espn:50846166",
+  "espn:50846165",
+  "espn:50819219",
+  "espn:50838948"
  ],
  "recent_topics": [
-  "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA.",
   "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL.",
   "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL.",
   "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL.",
   "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL.",
   "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA.",
   "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL.",
-  "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA."
+  "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA.",
+  "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,
