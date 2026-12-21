@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50719496",
-  "espn:50719382",
-  "espn:50719351",
-  "espn:50719655",
-  "espn:50719452",
-  "espn:50719313",
-  "espn:50719275",
-  "espn:50719271",
-  "espn:50719186",
-  "espn:50716190",
   "espn:39908218",
   "espn:50715063",
   "espn:50714680",
@@ -399,17 +389,27 @@
   "espn:50842499",
   "espn:50842347",
   "espn:50842113",
-  "espn:50841199"
+  "espn:50841199",
+  "espn:40699880",
+  "espn:50845520",
+  "espn:50845483",
+  "espn:50845848",
+  "espn:50845799",
+  "espn:50845125",
+  "espn:50845104",
+  "espn:50845032",
+  "espn:50845013",
+  "gnews:The NBA risks losing best part of sports"
  ],
  "recent_topics": [
-  "BREAKING - Dolphins QB Malik Willis returning to face Packers after IR activation - per ESPN NFL.",
   "BREAKING - Sources: Knicks coaches, staffers have now all received rings - per ESPN NBA.",
   "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL.",
   "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL.",
   "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL.",
   "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL.",
   "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA.",
-  "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL."
+  "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL.",
+  "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,

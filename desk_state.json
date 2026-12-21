@@ -1,33 +1,53 @@
 {
- "generated": "2026-12-21T00:27:07.204184+00:00",
+ "generated": "2026-12-21T06:07:49.039661+00:00",
  "version": 2,
- "ticker": "NFL: DEN 31 - LV 30 0:17 - 4th  //  NFL: DAL 23 - LAR 30 Final  //  NFL: MIA 7 - GB 28 Final  //  NFL: IND 14 - TEN 20 Final  //  NFL: CLE 13 - NYG 21 Final",
+ "ticker": "NFL: NE 0 - KC 0 12/21 - 8:15 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final",
  "breaking": {
-  "id": "espn:50843212",
-  "title": "Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season",
-  "source": "ESPN NFL",
-  "age_min": 3.5162968666666665
+  "id": "espn:50845848",
+  "title": "Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124",
+  "source": "ESPN NBA",
+  "age_min": 4.20529165
  },
  "games": [
   {
    "league": "NFL",
-   "name": "DEN @ LV",
-   "away": "DEN",
-   "away_score": "31",
-   "home": "LV",
-   "home_score": "30",
-   "status": "0:17 - 4th",
-   "date": "2026-12-20T21:25Z"
+   "name": "NE @ KC",
+   "away": "NE",
+   "away_score": "0",
+   "home": "KC",
+   "home_score": "0",
+   "status": "12/21 - 8:15 PM EST",
+   "date": "2026-12-22T01:15Z"
   },
   {
    "league": "NFL",
-   "name": "DAL @ LAR",
-   "away": "DAL",
-   "away_score": "23",
-   "home": "LAR",
-   "home_score": "30",
+   "name": "SF @ LAC",
+   "away": "SF",
+   "away_score": "31",
+   "home": "LAC",
+   "home_score": "21",
    "status": "Final",
-   "date": "2026-12-20T21:25Z"
+   "date": "2026-12-18T01:15Z"
+  },
+  {
+   "league": "NFL",
+   "name": "SEA @ PHI",
+   "away": "SEA",
+   "away_score": "25",
+   "home": "PHI",
+   "home_score": "17",
+   "status": "Final",
+   "date": "2026-12-19T22:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "CHI @ BUF",
+   "away": "CHI",
+   "away_score": "28",
+   "home": "BUF",
+   "home_score": "34",
+   "status": "Final",
+   "date": "2026-12-20T01:20Z"
   },
   {
    "league": "NFL",
@@ -47,26 +67,6 @@
    "home": "TEN",
    "home_score": "20",
    "status": "Final",
-   "date": "2026-12-20T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "CLE @ NYG",
-   "away": "CLE",
-   "away_score": "13",
-   "home": "NYG",
-   "home_score": "21",
-   "status": "Final",
-   "date": "2026-12-20T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "BAL @ PIT",
-   "away": "BAL",
-   "away_score": "13",
-   "home": "PIT",
-   "home_score": "13",
-   "status": "Final/OT",
    "date": "2026-12-20T18:00Z"
   },
   {
@@ -103,30 +103,30 @@
    "league": "NBA",
    "name": "UTAH @ CLE",
    "away": "UTAH",
-   "away_score": "69",
+   "away_score": "115",
    "home": "CLE",
-   "home_score": "65",
-   "status": "10:14 - 3rd",
+   "home_score": "119",
+   "status": "Final",
    "date": "2026-12-20T23:00Z"
   },
   {
    "league": "NBA",
    "name": "SAC @ MIA",
    "away": "SAC",
-   "away_score": "65",
+   "away_score": "107",
    "home": "MIA",
-   "home_score": "76",
-   "status": "7:27 - 3rd",
+   "home_score": "119",
+   "status": "Final",
    "date": "2026-12-20T23:00Z"
   },
   {
    "league": "NBA",
    "name": "OKC @ ATL",
    "away": "OKC",
-   "away_score": "19",
+   "away_score": "120",
    "home": "ATL",
-   "home_score": "11",
-   "status": "4:44 - 1st",
+   "home_score": "110",
+   "status": "Final",
    "date": "2026-12-21T00:00Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2307h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2312h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 138400
+   "data_age_min": 138741
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2307h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2312h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 138400
+   "data_age_min": 138741
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2307h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2312h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 138400
+   "data_age_min": 138741
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season",
-  "DEN 31 - LV 30 (0:17 - 4th)",
-  "DAL 23 - LAR 30 (Final)",
-  "MIA 7 - GB 28 (Final)",
-  "IND 14 - TEN 20 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2307h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2307h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2307h old]",
+  "BREAKING: Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124",
+  "NE 0 - KC 0 (12/21 - 8:15 PM EST)",
+  "SF 31 - LAC 21 (Final)",
+  "SEA 25 - PHI 17 (Final)",
+  "CHI 28 - BUF 34 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2312h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2312h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2312h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL."
+  "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA."
  ],
- "script_hint": "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL."
+ "script_hint": "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA."
 }
