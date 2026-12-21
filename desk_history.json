@@ -1,16 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50720165",
-  "espn:50714955",
-  "espn:50715816",
-  "espn:49425027",
-  "espn:50727080",
-  "espn:50726223",
-  "espn:50726164",
-  "espn:50726049",
-  "espn:50725879",
-  "espn:50717440",
-  "espn:50724853",
   "espn:50724837",
   "espn:50724665",
   "espn:50724546",
@@ -399,17 +388,28 @@
   "espn:50846166",
   "espn:50846165",
   "espn:50819219",
-  "espn:50838948"
+  "espn:50838948",
+  "espn:50851834",
+  "espn:50851683",
+  "espn:50851503",
+  "espn:50851497",
+  "espn:50851230",
+  "espn:50850741",
+  "espn:50851513",
+  "espn:50850222",
+  "espn:50849542",
+  "espn:50849150",
+  "espn:50849289"
  ],
  "recent_topics": [
-  "BREAKING - NFL Week 15: Big takeaways, questions and fantasy spin from Saturday's games - per ESPN NFL.",
   "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL.",
   "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL.",
   "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL.",
   "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA.",
   "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL.",
   "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA.",
-  "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA."
+  "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA.",
+  "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,
