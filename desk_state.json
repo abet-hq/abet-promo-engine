@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T17:52:14.052501+00:00",
+ "generated": "2026-12-22T22:49:29.739253+00:00",
  "version": 2,
  "ticker": "NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final  //  NFL: IND 14 - TEN 20 Final",
  "breaking": {
-  "id": "espn:50850544",
-  "title": "Fantasy football flex and superflex rankings for Week 16",
+  "id": "espn:50862222",
+  "title": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
   "source": "ESPN NFL",
-  "age_min": 19.855455866666667
+  "age_min": 3.4695169000000003
  },
  "games": [
   {
@@ -181,24 +181,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2348h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2353h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 140885
+   "data_age_min": 141183
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2348h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2353h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 140885
+   "data_age_min": 141183
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2348h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2353h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 140885
+   "data_age_min": 141183
   }
  ],
  "sources": {
@@ -209,17 +209,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Fantasy football flex and superflex rankings for Week 16",
+  "BREAKING: Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
   "SF 31 - LAC 21 (Final)",
   "SEA 25 - PHI 17 (Final)",
   "CHI 28 - BUF 34 (Final)",
   "MIA 7 - GB 28 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2348h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2348h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2348h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2353h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2353h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2353h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL."
+  "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL."
  ],
- "script_hint": "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL."
+ "script_hint": "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL."
 }
