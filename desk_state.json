@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-21T22:42:31.102017+00:00",
+ "generated": "2026-12-22T03:33:05.820326+00:00",
  "version": 2,
- "ticker": "NFL: NE 0 - KC 0 12/21 - 8:15 PM EST  //  NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final",
+ "ticker": "NFL: NE 13 - KC 20 15:00 - 4th  //  NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final",
  "breaking": {
-  "id": "espn:50851834",
-  "title": "Top safety prospect Ty 'Buck' Benefield declares for NFL draft",
-  "source": "ESPN NFL",
-  "age_min": 1.7975743333333334
+  "id": "espn:50854132",
+  "title": "Heat's Klay Thompson reaches 3,000 career 3-pointers",
+  "source": "ESPN NBA",
+  "age_min": 2.969218933333333
  },
  "games": [
   {
    "league": "NFL",
    "name": "NE @ KC",
    "away": "NE",
-   "away_score": "0",
+   "away_score": "13",
    "home": "KC",
-   "home_score": "0",
-   "status": "12/21 - 8:15 PM EST",
+   "home_score": "20",
+   "status": "15:00 - 4th",
    "date": "2026-12-22T01:15Z"
   },
   {
@@ -73,60 +73,60 @@
    "league": "NBA",
    "name": "PHI @ CHA",
    "away": "PHI",
-   "away_score": "0",
+   "away_score": "96",
    "home": "CHA",
-   "home_score": "0",
-   "status": "12/21 - 7:00 PM EST",
+   "home_score": "107",
+   "status": "Final",
    "date": "2026-12-22T00:00Z"
   },
   {
    "league": "NBA",
    "name": "NY @ CLE",
    "away": "NY",
-   "away_score": "0",
+   "away_score": "100",
    "home": "CLE",
-   "home_score": "0",
-   "status": "12/21 - 7:00 PM EST",
+   "home_score": "107",
+   "status": "Final",
    "date": "2026-12-22T00:00Z"
   },
   {
    "league": "NBA",
    "name": "SAC @ ORL",
    "away": "SAC",
-   "away_score": "0",
+   "away_score": "103",
    "home": "ORL",
-   "home_score": "0",
-   "status": "12/21 - 7:00 PM EST",
+   "home_score": "136",
+   "status": "Final",
    "date": "2026-12-22T00:00Z"
   },
   {
    "league": "NBA",
    "name": "POR @ BKN",
    "away": "POR",
-   "away_score": "0",
+   "away_score": "95",
    "home": "BKN",
-   "home_score": "0",
-   "status": "12/21 - 7:30 PM EST",
+   "home_score": "112",
+   "status": "Final",
    "date": "2026-12-22T00:30Z"
   },
   {
    "league": "NBA",
    "name": "CHI @ MIA",
    "away": "CHI",
-   "away_score": "0",
+   "away_score": "122",
    "home": "MIA",
-   "home_score": "0",
-   "status": "12/21 - 7:30 PM EST",
+   "home_score": "128",
+   "status": "Final",
    "date": "2026-12-22T00:30Z"
   },
   {
    "league": "NBA",
    "name": "PHX @ MIN",
    "away": "PHX",
-   "away_score": "0",
+   "away_score": "117",
    "home": "MIN",
-   "home_score": "0",
-   "status": "12/21 - 8:00 PM EST",
+   "home_score": "113",
+   "status": "9.6 - 4th",
    "date": "2026-12-22T01:00Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2329h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2334h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 139736
+   "data_age_min": 140026
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2329h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2334h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 139736
+   "data_age_min": 140026
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2329h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2334h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 139736
+   "data_age_min": 140026
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Top safety prospect Ty 'Buck' Benefield declares for NFL draft",
-  "NE 0 - KC 0 (12/21 - 8:15 PM EST)",
+  "BREAKING: Heat's Klay Thompson reaches 3,000 career 3-pointers",
+  "NE 13 - KC 20 (15:00 - 4th)",
   "SF 31 - LAC 21 (Final)",
   "SEA 25 - PHI 17 (Final)",
   "CHI 28 - BUF 34 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2329h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2329h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2329h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2334h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2334h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2334h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL."
+  "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA."
  ],
- "script_hint": "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL."
+ "script_hint": "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA."
 }

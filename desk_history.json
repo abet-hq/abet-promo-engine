@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50724837",
-  "espn:50724665",
-  "espn:50724546",
-  "espn:50726030",
-  "espn:50723479",
-  "gnews:The Sports Equinox 2026: When MLB, NBA, ",
-  "gnews:20 Best Athletes to Wear Jersey Number 0",
-  "espn:50731944",
-  "espn:50731933",
-  "espn:50731851",
   "espn:50731748",
   "espn:50731224",
   "espn:50731619",
@@ -399,17 +389,27 @@
   "espn:50850222",
   "espn:50849542",
   "espn:50849150",
-  "espn:50849289"
+  "espn:50849289",
+  "espn:50852404",
+  "espn:50852208",
+  "espn:50852123",
+  "espn:50851930",
+  "espn:50854203",
+  "espn:50854172",
+  "espn:50854132",
+  "espn:50854026",
+  "espn:50854017",
+  "espn:50854012"
  ],
  "recent_topics": [
-  "BREAKING - Buffalo Bills outlast Chicago Bears, improve to 4-0 against juggernaut NFC North - per ESPN NFL.",
   "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL.",
   "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL.",
   "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA.",
   "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL.",
   "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA.",
   "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA.",
-  "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL."
+  "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL.",
+  "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,
