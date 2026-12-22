@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50685612",
-  "espn:50735695",
-  "espn:50735552",
-  "espn:50736875",
-  "espn:50735368",
-  "espn:50735327",
-  "espn:50734990",
-  "espn:50734635",
-  "espn:50737578",
-  "espn:50733763",
-  "espn:50733119",
-  "espn:50745437",
-  "espn:50745414",
   "espn:50745368",
   "espn:50745040",
   "espn:50744982",
@@ -399,17 +386,30 @@
   "espn:50855588",
   "espn:50855587",
   "gnews:The NBA and NFL own Christmas Day. Why d",
-  "gnews:The Sports Equinox 2026: When MLB, NBA, "
+  "gnews:The Sports Equinox 2026: When MLB, NBA, ",
+  "espn:49797082",
+  "espn:49954186",
+  "espn:50119375",
+  "espn:50850102",
+  "espn:50850544",
+  "espn:50859041",
+  "espn:50853637",
+  "espn:50858756",
+  "espn:50858715",
+  "espn:50857243",
+  "espn:50851057",
+  "espn:50819529",
+  "gnews:Jets extend playoff drought to 16 season"
  ],
  "recent_topics": [
-  "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL.",
   "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA.",
   "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL.",
   "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA.",
   "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA.",
   "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL.",
   "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA.",
-  "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News."
+  "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News.",
+  "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,

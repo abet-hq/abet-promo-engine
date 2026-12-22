@@ -1,13 +1,12 @@
 {
- "generated": "2026-12-22T10:49:38.531530+00:00",
+ "generated": "2026-12-22T17:52:14.052501+00:00",
  "version": 2,
  "ticker": "NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final  //  NFL: IND 14 - TEN 20 Final",
  "breaking": {
-  "id": "gnews:The NBA and NFL own Christmas Day. Why d",
-  "title": "The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times",
-  "source": "Google News",
-  "age_min": 30,
-  "score": 0
+  "id": "espn:50850544",
+  "title": "Fantasy football flex and superflex rankings for Week 16",
+  "source": "ESPN NFL",
+  "age_min": 19.855455866666667
  },
  "games": [
   {
@@ -72,63 +71,33 @@
   },
   {
    "league": "NBA",
-   "name": "PHI @ CHA",
-   "away": "PHI",
-   "away_score": "96",
-   "home": "CHA",
-   "home_score": "107",
-   "status": "Final",
-   "date": "2026-12-22T00:00Z"
+   "name": "TOR @ WSH",
+   "away": "TOR",
+   "away_score": "0",
+   "home": "WSH",
+   "home_score": "0",
+   "status": "12/22 - 7:00 PM EST",
+   "date": "2026-12-23T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "NY @ CLE",
-   "away": "NY",
-   "away_score": "100",
-   "home": "CLE",
-   "home_score": "107",
-   "status": "Final",
-   "date": "2026-12-22T00:00Z"
+   "name": "DET @ OKC",
+   "away": "DET",
+   "away_score": "0",
+   "home": "OKC",
+   "home_score": "0",
+   "status": "12/22 - 8:00 PM EST",
+   "date": "2026-12-23T01:00Z"
   },
   {
    "league": "NBA",
-   "name": "SAC @ ORL",
-   "away": "SAC",
-   "away_score": "103",
-   "home": "ORL",
-   "home_score": "136",
-   "status": "Final",
-   "date": "2026-12-22T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "POR @ BKN",
-   "away": "POR",
-   "away_score": "95",
-   "home": "BKN",
-   "home_score": "112",
-   "status": "Final",
-   "date": "2026-12-22T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "CHI @ MIA",
-   "away": "CHI",
-   "away_score": "122",
-   "home": "MIA",
-   "home_score": "128",
-   "status": "Final",
-   "date": "2026-12-22T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "PHX @ MIN",
-   "away": "PHX",
-   "away_score": "119",
-   "home": "MIN",
-   "home_score": "113",
-   "status": "Final",
-   "date": "2026-12-22T01:00Z"
+   "name": "DAL @ GS",
+   "away": "DAL",
+   "away_score": "0",
+   "home": "GS",
+   "home_score": "0",
+   "status": "12/22 - 10:30 PM EST",
+   "date": "2026-12-23T03:30Z"
   },
   {
    "league": "MLB",
@@ -212,24 +181,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2341h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2348h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 140463
+   "data_age_min": 140885
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2341h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2348h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 140463
+   "data_age_min": 140885
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2341h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2348h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 140463
+   "data_age_min": 140885
   }
  ],
  "sources": {
@@ -240,17 +209,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times",
+  "BREAKING: Fantasy football flex and superflex rankings for Week 16",
   "SF 31 - LAC 21 (Final)",
   "SEA 25 - PHI 17 (Final)",
   "CHI 28 - BUF 34 (Final)",
   "MIA 7 - GB 28 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2341h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2341h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2341h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2348h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2348h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2348h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News."
+  "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL."
  ],
- "script_hint": "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News."
+ "script_hint": "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL."
 }
