@@ -1,24 +1,15 @@
 {
- "generated": "2026-12-22T03:33:05.820326+00:00",
+ "generated": "2026-12-22T10:49:38.531530+00:00",
  "version": 2,
- "ticker": "NFL: NE 13 - KC 20 15:00 - 4th  //  NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final",
+ "ticker": "NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final  //  NFL: IND 14 - TEN 20 Final",
  "breaking": {
-  "id": "espn:50854132",
-  "title": "Heat's Klay Thompson reaches 3,000 career 3-pointers",
-  "source": "ESPN NBA",
-  "age_min": 2.969218933333333
+  "id": "gnews:The NBA and NFL own Christmas Day. Why d",
+  "title": "The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times",
+  "source": "Google News",
+  "age_min": 30,
+  "score": 0
  },
  "games": [
-  {
-   "league": "NFL",
-   "name": "NE @ KC",
-   "away": "NE",
-   "away_score": "13",
-   "home": "KC",
-   "home_score": "20",
-   "status": "15:00 - 4th",
-   "date": "2026-12-22T01:15Z"
-  },
   {
    "league": "NFL",
    "name": "SF @ LAC",
@@ -66,6 +57,16 @@
    "away_score": "14",
    "home": "TEN",
    "home_score": "20",
+   "status": "Final",
+   "date": "2026-12-20T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "CLE @ NYG",
+   "away": "CLE",
+   "away_score": "13",
+   "home": "NYG",
+   "home_score": "21",
    "status": "Final",
    "date": "2026-12-20T18:00Z"
   },
@@ -123,10 +124,10 @@
    "league": "NBA",
    "name": "PHX @ MIN",
    "away": "PHX",
-   "away_score": "117",
+   "away_score": "119",
    "home": "MIN",
    "home_score": "113",
-   "status": "9.6 - 4th",
+   "status": "Final",
    "date": "2026-12-22T01:00Z"
   },
   {
@@ -211,24 +212,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2334h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2341h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 140026
+   "data_age_min": 140463
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2334h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2341h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 140026
+   "data_age_min": 140463
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2334h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2341h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 140026
+   "data_age_min": 140463
   }
  ],
  "sources": {
@@ -239,17 +240,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Heat's Klay Thompson reaches 3,000 career 3-pointers",
-  "NE 13 - KC 20 (15:00 - 4th)",
+  "BREAKING: The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times",
   "SF 31 - LAC 21 (Final)",
   "SEA 25 - PHI 17 (Final)",
   "CHI 28 - BUF 34 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2334h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2334h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2334h old]",
+  "MIA 7 - GB 28 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2341h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2341h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2341h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA."
+  "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News."
  ],
- "script_hint": "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA."
+ "script_hint": "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News."
 }

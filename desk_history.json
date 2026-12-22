@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50731748",
-  "espn:50731224",
-  "espn:50731619",
-  "espn:50715077",
-  "espn:50730962",
-  "espn:50725768",
-  "espn:50658808",
-  "espn:50729591",
-  "espn:50729590",
-  "espn:50722858",
-  "espn:50737985",
-  "espn:50736737",
-  "espn:50736417",
   "espn:50685612",
   "espn:50735695",
   "espn:50735552",
@@ -399,17 +386,30 @@
   "espn:50854132",
   "espn:50854026",
   "espn:50854017",
-  "espn:50854012"
+  "espn:50854012",
+  "espn:50855580",
+  "espn:50854866",
+  "espn:50854863",
+  "espn:50853122",
+  "espn:50854755",
+  "espn:50856303",
+  "espn:50855592",
+  "espn:50855591",
+  "espn:50855590",
+  "espn:50855588",
+  "espn:50855587",
+  "gnews:The NBA and NFL own Christmas Day. Why d",
+  "gnews:The Sports Equinox 2026: When MLB, NBA, "
  ],
  "recent_topics": [
-  "BREAKING - Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot - per ESPN NFL.",
   "BREAKING - A must-listen: KC Concepcion's powerful message on stuttering - per ESPN NFL.",
   "BREAKING - Grizzlies' Cameron Boozer on verge of return from ankle injury - per ESPN NBA.",
   "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL.",
   "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA.",
   "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA.",
   "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL.",
-  "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA."
+  "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA.",
+  "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News."
  ],
  "used_highlight_pks": [
   849818,
