@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T17:19:03.698227+00:00",
+ "generated": "2026-12-23T22:03:30.713565+00:00",
  "version": 2,
  "ticker": "NFL: HOU 0 - PHI 0 12/24 - 8:15 PM EST  //  NFL: GB 0 - CHI 0 12/25 - 1:00 PM EST  //  NFL: BUF 0 - DEN 0 12/25 - 4:30 PM EST  //  NFL: LAR 0 - SEA 0 12/25 - 8:15 PM EST  //  NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST",
  "breaking": {
-  "id": "espn:50867411",
-  "title": "Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons",
+  "id": "espn:50868963",
+  "title": "Giants' Dart works on side with trainers, but return unlikely",
   "source": "ESPN NFL",
-  "age_min": 10.0462252
+  "age_min": 2.36198705
  },
  "games": [
   {
@@ -211,45 +211,45 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2372h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2376h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 142292
+   "data_age_min": 142577
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2372h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2376h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 142292
+   "data_age_min": 142577
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2372h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2376h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 142292
+   "data_age_min": 142577
   }
  ],
  "sources": {
   "espn": true,
-  "reddit": false,
+  "reddit": true,
   "mlb_statsapi": true,
   "abet_board": true
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons",
+  "BREAKING: Giants' Dart works on side with trainers, but return unlikely",
   "HOU 0 - PHI 0 (12/24 - 8:15 PM EST)",
   "GB 0 - CHI 0 (12/25 - 1:00 PM EST)",
   "BUF 0 - DEN 0 (12/25 - 4:30 PM EST)",
   "LAR 0 - SEA 0 (12/25 - 8:15 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2372h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2372h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2372h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2376h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2376h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2376h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons - per ESPN NFL."
+  "Tonight's Brewers-Rays Game 5? Complete chess match. Two aces locked in a 0-0 duel through eight, but the Rays' bullpen just collapsed. That's the series."
  ],
- "script_hint": "BREAKING - Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons - per ESPN NFL."
+ "script_hint": "Tonight's Brewers-Rays Game 5? Complete chess match. Two aces locked in a 0-0 duel through eight, but the Rays' bullpen just collapsed. That's the series.  [brain]"
 }
