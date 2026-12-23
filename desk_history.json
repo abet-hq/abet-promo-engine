@@ -1,13 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50732182",
-  "gnews:NFL, MLB, NBA, other pro leagues band to",
-  "espn:50742950",
-  "espn:50741777",
-  "espn:50732975",
-  "espn:50743760",
-  "espn:50743740",
-  "espn:50743387",
   "espn:50749985",
   "espn:50749777",
   "espn:50749776",
@@ -399,17 +391,25 @@
   "espn:50862104",
   "espn:50801947",
   "espn:50861798",
-  "espn:50861200"
+  "espn:50861200",
+  "espn:50860455",
+  "espn:50859047",
+  "espn:50862617",
+  "espn:50862345",
+  "espn:50862236",
+  "espn:50864032",
+  "espn:50862454",
+  "espn:50862295"
  ],
  "recent_topics": [
-  "BREAKING - Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season - per ESPN NFL.",
   "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA.",
   "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA.",
   "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL.",
   "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA.",
   "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News.",
   "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL.",
-  "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL."
+  "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL.",
+  "BREAKING - Toronto Raptors vs. Washington Wizards: Game Highlights - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,

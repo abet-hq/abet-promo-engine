@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-22T22:49:29.739253+00:00",
+ "generated": "2026-12-23T03:09:00.694360+00:00",
  "version": 2,
  "ticker": "NFL: SF 31 - LAC 21 Final  //  NFL: SEA 25 - PHI 17 Final  //  NFL: CHI 28 - BUF 34 Final  //  NFL: MIA 7 - GB 28 Final  //  NFL: IND 14 - TEN 20 Final",
  "breaking": {
-  "id": "espn:50862222",
-  "title": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
-  "source": "ESPN NFL",
-  "age_min": 3.4695169000000003
+  "id": "espn:50864032",
+  "title": "Toronto Raptors vs. Washington Wizards: Game Highlights",
+  "source": "ESPN NBA",
+  "age_min": 2.7733448
  },
  "games": [
   {
@@ -73,20 +73,20 @@
    "league": "NBA",
    "name": "TOR @ WSH",
    "away": "TOR",
-   "away_score": "0",
+   "away_score": "102",
    "home": "WSH",
-   "home_score": "0",
-   "status": "12/22 - 7:00 PM EST",
+   "home_score": "109",
+   "status": "Final",
    "date": "2026-12-23T00:00Z"
   },
   {
    "league": "NBA",
    "name": "DET @ OKC",
    "away": "DET",
-   "away_score": "0",
+   "away_score": "104",
    "home": "OKC",
-   "home_score": "0",
-   "status": "12/22 - 8:00 PM EST",
+   "home_score": "95",
+   "status": "11:27 - 4th",
    "date": "2026-12-23T01:00Z"
   },
   {
@@ -181,24 +181,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2353h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2357h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 141183
+   "data_age_min": 141442
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2353h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2357h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 141183
+   "data_age_min": 141442
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2353h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2357h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 141183
+   "data_age_min": 141442
   }
  ],
  "sources": {
@@ -209,17 +209,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
+  "BREAKING: Toronto Raptors vs. Washington Wizards: Game Highlights",
   "SF 31 - LAC 21 (Final)",
   "SEA 25 - PHI 17 (Final)",
   "CHI 28 - BUF 34 (Final)",
   "MIA 7 - GB 28 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2353h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2353h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2353h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2357h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2357h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2357h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL."
+  "BREAKING - Toronto Raptors vs. Washington Wizards: Game Highlights - per ESPN NBA."
  ],
- "script_hint": "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL."
+ "script_hint": "BREAKING - Toronto Raptors vs. Washington Wizards: Game Highlights - per ESPN NBA."
 }
