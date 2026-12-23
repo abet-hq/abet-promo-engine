@@ -1,12 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50749985",
-  "espn:50749777",
-  "espn:50749776",
-  "espn:50749773",
-  "espn:50749772",
-  "espn:50749771",
-  "espn:50746182",
   "espn:50746108",
   "espn:50746100",
   "espn:50742461",
@@ -399,17 +392,24 @@
   "espn:50862236",
   "espn:50864032",
   "espn:50862454",
-  "espn:50862295"
+  "espn:50862295",
+  "espn:50865356",
+  "espn:50865327",
+  "espn:50865326",
+  "espn:50865295",
+  "espn:50865294",
+  "espn:50865293",
+  "espn:50865292"
  ],
  "recent_topics": [
-  "BREAKING - Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124 - per ESPN NBA.",
   "BREAKING - Has 'Grand Theft Auto VI' affected NBA performance leaguewide? - per ESPN NBA.",
   "BREAKING - Top safety prospect Ty 'Buck' Benefield declares for NFL draft - per ESPN NFL.",
   "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA.",
   "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News.",
   "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL.",
   "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL.",
-  "BREAKING - Toronto Raptors vs. Washington Wizards: Game Highlights - per ESPN NBA."
+  "BREAKING - Toronto Raptors vs. Washington Wizards: Game Highlights - per ESPN NBA.",
+  "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2364h old]."
  ],
  "used_highlight_pks": [
   849818,
