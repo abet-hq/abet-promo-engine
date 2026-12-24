@@ -1,8 +1,13 @@
 {
- "generated": "2026-12-24T09:26:02.860327+00:00",
+ "generated": "2026-12-24T16:44:24.296438+00:00",
  "version": 2,
  "ticker": "NFL: HOU 0 - PHI 0 12/24 - 8:15 PM EST  //  NFL: GB 0 - CHI 0 12/25 - 1:00 PM EST  //  NFL: BUF 0 - DEN 0 12/25 - 4:30 PM EST  //  NFL: LAR 0 - SEA 0 12/25 - 8:15 PM EST  //  NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST",
- "breaking": null,
+ "breaking": {
+  "id": "espn:50874003",
+  "title": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
+  "source": "ESPN NBA",
+  "age_min": 7.30180955
+ },
  "games": [
   {
    "league": "NFL",
@@ -66,63 +71,53 @@
   },
   {
    "league": "NBA",
-   "name": "DET @ ATL",
-   "away": "DET",
-   "away_score": "102",
-   "home": "ATL",
-   "home_score": "129",
-   "status": "Final",
-   "date": "2026-12-24T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "CHA @ ORL",
-   "away": "CHA",
-   "away_score": "129",
-   "home": "ORL",
-   "home_score": "114",
-   "status": "Final",
-   "date": "2026-12-24T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "CLE @ WSH",
-   "away": "CLE",
-   "away_score": "125",
-   "home": "WSH",
-   "home_score": "112",
-   "status": "Final",
-   "date": "2026-12-24T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "POR @ BOS",
-   "away": "POR",
-   "away_score": "104",
-   "home": "BOS",
-   "home_score": "107",
-   "status": "Final/OT",
-   "date": "2026-12-24T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "SA @ BKN",
+   "name": "SA @ NY",
    "away": "SA",
-   "away_score": "94",
-   "home": "BKN",
-   "home_score": "90",
-   "status": "Final",
-   "date": "2026-12-24T00:30Z"
+   "away_score": "0",
+   "home": "NY",
+   "home_score": "0",
+   "status": "12/25 - 12:00 PM EST",
+   "date": "2026-12-25T17:00Z"
   },
   {
    "league": "NBA",
-   "name": "CHI @ MIA",
-   "away": "CHI",
-   "away_score": "143",
-   "home": "MIA",
-   "home_score": "110",
-   "status": "Final",
-   "date": "2026-12-24T00:30Z"
+   "name": "MIA @ BOS",
+   "away": "MIA",
+   "away_score": "0",
+   "home": "BOS",
+   "home_score": "0",
+   "status": "12/25 - 2:30 PM EST",
+   "date": "2026-12-25T19:30Z"
+  },
+  {
+   "league": "NBA",
+   "name": "PHI @ LAL",
+   "away": "PHI",
+   "away_score": "0",
+   "home": "LAL",
+   "home_score": "0",
+   "status": "12/25 - 5:00 PM EST",
+   "date": "2026-12-25T22:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "OKC @ MIN",
+   "away": "OKC",
+   "away_score": "0",
+   "home": "MIN",
+   "home_score": "0",
+   "status": "12/25 - 8:00 PM EST",
+   "date": "2026-12-26T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "DEN @ GS",
+   "away": "DEN",
+   "away_score": "0",
+   "home": "GS",
+   "home_score": "0",
+   "status": "12/25 - 10:30 PM EST",
+   "date": "2026-12-26T03:30Z"
   },
   {
    "league": "MLB",
@@ -206,24 +201,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2388h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2395h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 143259
+   "data_age_min": 143698
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2388h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2395h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 143259
+   "data_age_min": 143698
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2388h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2395h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 143259
+   "data_age_min": 143698
   }
  ],
  "sources": {
@@ -234,16 +229,17 @@
  },
  "chat": [],
  "ticker_items": [
+  "BREAKING: Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
   "HOU 0 - PHI 0 (12/24 - 8:15 PM EST)",
   "GB 0 - CHI 0 (12/25 - 1:00 PM EST)",
   "BUF 0 - DEN 0 (12/25 - 4:30 PM EST)",
   "LAR 0 - SEA 0 (12/25 - 8:15 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2388h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2388h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2388h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2395h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2395h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2395h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2388h old]."
+  "Good morning. That Rays bullpen just collapsed, throwing away a golden opportunity to take the series. Brewers win 4-2."
  ],
- "script_hint": "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2388h old]."
+ "script_hint": "Good morning. That Rays bullpen just collapsed, throwing away a golden opportunity to take the series. Brewers win 4-2.  [brain]"
 }

@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50774907",
-  "espn:50774846",
-  "espn:50774659",
-  "espn:50774536",
-  "espn:50774114",
-  "espn:50774288",
-  "espn:50774188",
-  "espn:50774022",
-  "espn:50779767",
-  "espn:50779481",
-  "espn:50770766",
-  "espn:50771422",
-  "espn:50776574",
   "espn:50776378",
   "espn:50771971",
   "espn:50778264",
@@ -399,17 +386,30 @@
   "espn:50871601",
   "espn:50871600",
   "espn:50871598",
-  "espn:50871597"
+  "espn:50871597",
+  "espn:50873889",
+  "espn:50871121",
+  "espn:50873742",
+  "espn:50868827",
+  "espn:50865388",
+  "espn:50444161",
+  "espn:50874003",
+  "espn:50873371",
+  "espn:50872922",
+  "espn:50869310",
+  "espn:50872572",
+  "espn:50849172",
+  "gnews:NFL expert picks for 49ers-Chiefs, loade"
  ],
  "recent_topics": [
-  "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL.",
   "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL.",
   "BREAKING - Toronto Raptors vs. Washington Wizards: Game Highlights - per ESPN NBA.",
   "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2364h old].",
   "BREAKING - Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons - per ESPN NFL.",
   "Tonight's Brewers-Rays Game 5? Complete chess match. Two aces locked in a 0-0 duel through eight, but the Rays' bullpen just collapsed. That's the series.",
   "That Rays rally feels like a playoff game, not a regular season finale. Brewers had no answer.",
-  "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2388h old]."
+  "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2388h old].",
+  "Good morning. That Rays bullpen just collapsed, throwing away a golden opportunity to take the series. Brewers win 4-2."
  ],
  "used_highlight_pks": [
   849818,
