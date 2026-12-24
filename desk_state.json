@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T22:03:30.713565+00:00",
+ "generated": "2026-12-24T02:39:48.794551+00:00",
  "version": 2,
  "ticker": "NFL: HOU 0 - PHI 0 12/24 - 8:15 PM EST  //  NFL: GB 0 - CHI 0 12/25 - 1:00 PM EST  //  NFL: BUF 0 - DEN 0 12/25 - 4:30 PM EST  //  NFL: LAR 0 - SEA 0 12/25 - 8:15 PM EST  //  NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST",
  "breaking": {
-  "id": "espn:50868963",
-  "title": "Giants' Dart works on side with trainers, but return unlikely",
+  "id": "espn:50870457",
+  "title": "Shane Day says Chargers 'need to fix' turnover issue",
   "source": "ESPN NFL",
-  "age_min": 2.36198705
+  "age_min": 1.6998293
  },
  "games": [
   {
@@ -73,60 +73,60 @@
    "league": "NBA",
    "name": "DET @ ATL",
    "away": "DET",
-   "away_score": "0",
+   "away_score": "102",
    "home": "ATL",
-   "home_score": "0",
-   "status": "12/23 - 7:00 PM EST",
+   "home_score": "129",
+   "status": "Final",
    "date": "2026-12-24T00:00Z"
   },
   {
    "league": "NBA",
    "name": "CHA @ ORL",
    "away": "CHA",
-   "away_score": "0",
+   "away_score": "129",
    "home": "ORL",
-   "home_score": "0",
-   "status": "12/23 - 7:00 PM EST",
+   "home_score": "114",
+   "status": "Final",
    "date": "2026-12-24T00:00Z"
   },
   {
    "league": "NBA",
    "name": "CLE @ WSH",
    "away": "CLE",
-   "away_score": "0",
+   "away_score": "125",
    "home": "WSH",
-   "home_score": "0",
-   "status": "12/23 - 7:00 PM EST",
+   "home_score": "112",
+   "status": "Final",
    "date": "2026-12-24T00:00Z"
   },
   {
    "league": "NBA",
    "name": "POR @ BOS",
    "away": "POR",
-   "away_score": "0",
+   "away_score": "83",
    "home": "BOS",
-   "home_score": "0",
-   "status": "12/23 - 7:30 PM EST",
+   "home_score": "82",
+   "status": "3:43 - 4th",
    "date": "2026-12-24T00:30Z"
   },
   {
    "league": "NBA",
    "name": "SA @ BKN",
    "away": "SA",
-   "away_score": "0",
+   "away_score": "76",
    "home": "BKN",
-   "home_score": "0",
-   "status": "12/23 - 7:30 PM EST",
+   "home_score": "65",
+   "status": "9:40 - 4th",
    "date": "2026-12-24T00:30Z"
   },
   {
    "league": "NBA",
    "name": "CHI @ MIA",
    "away": "CHI",
-   "away_score": "0",
+   "away_score": "122",
    "home": "MIA",
-   "home_score": "0",
-   "status": "12/23 - 7:30 PM EST",
+   "home_score": "91",
+   "status": "6:57 - 4th",
    "date": "2026-12-24T00:30Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2376h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2381h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 142577
+   "data_age_min": 142853
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2376h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2381h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 142577
+   "data_age_min": 142853
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2376h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2381h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 142577
+   "data_age_min": 142853
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Giants' Dart works on side with trainers, but return unlikely",
+  "BREAKING: Shane Day says Chargers 'need to fix' turnover issue",
   "HOU 0 - PHI 0 (12/24 - 8:15 PM EST)",
   "GB 0 - CHI 0 (12/25 - 1:00 PM EST)",
   "BUF 0 - DEN 0 (12/25 - 4:30 PM EST)",
   "LAR 0 - SEA 0 (12/25 - 8:15 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2376h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2376h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2376h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2381h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2381h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2381h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Tonight's Brewers-Rays Game 5? Complete chess match. Two aces locked in a 0-0 duel through eight, but the Rays' bullpen just collapsed. That's the series."
+  "That Rays rally feels like a playoff game, not a regular season finale. Brewers had no answer."
  ],
- "script_hint": "Tonight's Brewers-Rays Game 5? Complete chess match. Two aces locked in a 0-0 duel through eight, but the Rays' bullpen just collapsed. That's the series.  [brain]"
+ "script_hint": "That Rays rally feels like a playoff game, not a regular season finale. Brewers had no answer.  [brain]"
 }

@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50762210",
-  "espn:50761975",
-  "espn:50761239",
-  "espn:50757826",
-  "espn:50724364",
-  "espn:50758789",
-  "espn:50764510",
-  "espn:50763453",
-  "espn:50767954",
-  "espn:50767953",
-  "espn:50767952",
-  "espn:50767951",
-  "espn:50767950",
   "espn:50767822",
   "espn:50763849",
   "espn:50775182",
@@ -399,17 +386,30 @@
   "espn:50868291",
   "espn:50867672",
   "espn:50867702",
-  "espn:50868180"
+  "espn:50868180",
+  "espn:50870457",
+  "espn:50870060",
+  "espn:50869763",
+  "espn:50869470",
+  "espn:50869602",
+  "espn:50869068",
+  "espn:50870579",
+  "espn:50870553",
+  "espn:50870351",
+  "espn:50869599",
+  "espn:50869539",
+  "gnews:Most consecutive games played in MLB, NF",
+  "gnews:Sports equinox features MLB, NFL, NBA, W"
  ],
  "recent_topics": [
-  "BREAKING - Heat's Klay Thompson reaches 3,000 career 3-pointers - per ESPN NBA.",
   "BREAKING - The NBA and NFL own Christmas Day. Why does the Premier League avoid it? \u2013 Soccer Weekender - The New York Times - per Google News.",
   "BREAKING - Fantasy football flex and superflex rankings for Week 16 - per ESPN NFL.",
   "BREAKING - Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16? - per ESPN NFL.",
   "BREAKING - Toronto Raptors vs. Washington Wizards: Game Highlights - per ESPN NBA.",
   "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2364h old].",
   "BREAKING - Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons - per ESPN NFL.",
-  "Tonight's Brewers-Rays Game 5? Complete chess match. Two aces locked in a 0-0 duel through eight, but the Rays' bullpen just collapsed. That's the series."
+  "Tonight's Brewers-Rays Game 5? Complete chess match. Two aces locked in a 0-0 duel through eight, but the Rays' bullpen just collapsed. That's the series.",
+  "That Rays rally feels like a playoff game, not a regular season finale. Brewers had no answer."
  ],
  "used_highlight_pks": [
   849818,
