@@ -1,14 +1,8 @@
 {
- "generated": "2026-12-25T08:42:05.901184+00:00",
+ "generated": "2026-12-25T16:00:02.985359+00:00",
  "version": 2,
  "ticker": "NFL: GB 0 - CHI 0 12/25 - 1:00 PM EST  //  NFL: BUF 0 - DEN 0 12/25 - 4:30 PM EST  //  NFL: LAR 0 - SEA 0 12/25 - 8:15 PM EST  //  NFL: HOU 17 - PHI 13 Final  //  NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST",
- "breaking": {
-  "id": "gnews:The 2026 MLB trivia extravaganza: Can yo",
-  "title": "The 2026 MLB trivia extravaganza: Can you ace our challenging mega quiz? - The Athletic - The New York Times",
-  "source": "Google News",
-  "age_min": 30,
-  "score": 0
- },
+ "breaking": null,
  "games": [
   {
    "league": "NFL",
@@ -202,24 +196,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2411h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 144655
+   "data_age_min": 145093
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2411h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2418h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 144655
+   "data_age_min": 145093
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2411h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2418h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 144655
+   "data_age_min": 145093
   }
  ],
  "sources": {
@@ -230,17 +224,16 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: The 2026 MLB trivia extravaganza: Can you ace our challenging mega quiz? - The Athletic - The New York Times",
   "GB 0 - CHI 0 (12/25 - 1:00 PM EST)",
   "BUF 0 - DEN 0 (12/25 - 4:30 PM EST)",
   "LAR 0 - SEA 0 (12/25 - 8:15 PM EST)",
   "HOU 17 - PHI 13 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2411h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2411h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2411h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2418h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2418h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "You can't hide the Brewers' offense in October \u2014 that Ray's pitcher had no answer for the surge. Simply devastating."
+  "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old]."
  ],
- "script_hint": "You can't hide the Brewers' offense in October \u2014 that Ray's pitcher had no answer for the surge. Simply devastating.  [brain]"
+ "script_hint": "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old]."
 }
