@@ -1,17 +1,22 @@
 {
- "generated": "2026-12-25T16:00:02.985359+00:00",
+ "generated": "2026-12-25T21:15:28.688946+00:00",
  "version": 2,
- "ticker": "NFL: GB 0 - CHI 0 12/25 - 1:00 PM EST  //  NFL: BUF 0 - DEN 0 12/25 - 4:30 PM EST  //  NFL: LAR 0 - SEA 0 12/25 - 8:15 PM EST  //  NFL: HOU 17 - PHI 13 Final  //  NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST",
- "breaking": null,
+ "ticker": "NFL: GB 19 - CHI 21 Final  //  NFL: BUF 0 - DEN 0 12/25 - 4:30 PM EST  //  NFL: LAR 0 - SEA 0 12/25 - 8:15 PM EST  //  NFL: HOU 17 - PHI 13 Final  //  NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST",
+ "breaking": {
+  "id": "espn:50879760",
+  "title": "Browns RB Judkins to return from 2-game absence vs. Ravens",
+  "source": "ESPN NFL",
+  "age_min": 2.342998016666667
+ },
  "games": [
   {
    "league": "NFL",
    "name": "GB @ CHI",
    "away": "GB",
-   "away_score": "0",
+   "away_score": "19",
    "home": "CHI",
-   "home_score": "0",
-   "status": "12/25 - 1:00 PM EST",
+   "home_score": "21",
+   "status": "Final",
    "date": "2026-12-25T18:00Z"
   },
   {
@@ -68,20 +73,20 @@
    "league": "NBA",
    "name": "SA @ NY",
    "away": "SA",
-   "away_score": "0",
+   "away_score": "93",
    "home": "NY",
-   "home_score": "0",
-   "status": "12/25 - 12:00 PM EST",
+   "home_score": "91",
+   "status": "Final",
    "date": "2026-12-25T17:00Z"
   },
   {
    "league": "NBA",
    "name": "MIA @ BOS",
    "away": "MIA",
-   "away_score": "0",
+   "away_score": "41",
    "home": "BOS",
-   "home_score": "0",
-   "status": "12/25 - 2:30 PM EST",
+   "home_score": "69",
+   "status": "8:27 - 3rd",
    "date": "2026-12-25T19:30Z"
   },
   {
@@ -196,24 +201,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2423h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 145093
+   "data_age_min": 145409
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2418h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2423h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 145093
+   "data_age_min": 145409
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2418h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2423h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 145093
+   "data_age_min": 145409
   }
  ],
  "sources": {
@@ -224,16 +229,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "GB 0 - CHI 0 (12/25 - 1:00 PM EST)",
+  "BREAKING: Browns RB Judkins to return from 2-game absence vs. Ravens",
+  "GB 19 - CHI 21 (Final)",
   "BUF 0 - DEN 0 (12/25 - 4:30 PM EST)",
   "LAR 0 - SEA 0 (12/25 - 8:15 PM EST)",
   "HOU 17 - PHI 13 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2418h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2418h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2423h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2423h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2423h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old]."
+  "Fastball's missing the zone, but the Brewers found a way to snatch that rubber game\u2014some nights you just have to win ugly."
  ],
- "script_hint": "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old]."
+ "script_hint": "Fastball's missing the zone, but the Brewers found a way to snatch that rubber game\u2014some nights you just have to win ugly.  [brain]"
 }
