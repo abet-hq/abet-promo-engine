@@ -1,14 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50787037",
-  "espn:50786598",
-  "espn:50786518",
-  "espn:50787066",
-  "espn:50787065",
-  "espn:50787064",
-  "espn:50787063",
-  "espn:50787062",
-  "espn:50787061",
   "gnews:Sports Equinox viewing guide: How to wat",
   "gnews:NFL Has No Plan to Follow MLB, NBA in Lo",
   "gnews:Sports equinox brings NFL, MLB, NBA, NHL",
@@ -399,17 +390,26 @@
   "espn:50874652",
   "espn:50874523",
   "espn:50874352",
-  "espn:50874247"
+  "espn:50874247",
+  "espn:50876017",
+  "espn:50875482",
+  "espn:50875446",
+  "espn:50858086",
+  "espn:50875352",
+  "espn:50875336",
+  "espn:50876022",
+  "espn:50875713",
+  "espn:50875643"
  ],
  "recent_topics": [
-  "BREAKING - Toronto Raptors vs. Washington Wizards: Game Highlights - per ESPN NBA.",
   "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2364h old].",
   "BREAKING - Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons - per ESPN NFL.",
   "Tonight's Brewers-Rays Game 5? Complete chess match. Two aces locked in a 0-0 duel through eight, but the Rays' bullpen just collapsed. That's the series.",
   "That Rays rally feels like a playoff game, not a regular season finale. Brewers had no answer.",
   "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2388h old].",
   "Good morning. That Rays bullpen just collapsed, throwing away a golden opportunity to take the series. Brewers win 4-2.",
-  "They didn't need extra innings to call this one: Rays walk it off in nine, Brewers go quietly."
+  "They didn't need extra innings to call this one: Rays walk it off in nine, Brewers go quietly.",
+  "Well, that was the most uneventful ninth inning in October history. Brewers win, Rays lose, and nobody in Tampa Bay is checking the waiver wire for a new identi"
  ],
  "used_highlight_pks": [
   849818,
