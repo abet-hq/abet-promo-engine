@@ -1,11 +1,5 @@
 {
  "seen_news_ids": [
-  "gnews:Sports equinox underway with MLB, NFL, N",
-  "espn:50807955",
-  "espn:50807952",
-  "espn:50807885",
-  "espn:50807884",
-  "espn:50807883",
   "espn:50807882",
   "gnews:This Week in Sports Trivia: Dec. 10, 202",
   "espn:50809852",
@@ -399,17 +393,23 @@
   "espn:50873046",
   "espn:50873890",
   "espn:50725352",
-  "espn:50871065"
+  "espn:50871065",
+  "espn:50885422",
+  "espn:50885262",
+  "espn:50845192",
+  "espn:50874333",
+  "espn:50857690",
+  "espn:50884610"
  ],
  "recent_topics": [
-  "They didn't need extra innings to call this one: Rays walk it off in nine, Brewers go quietly.",
   "Well, that was the most uneventful ninth inning in October history. Brewers win, Rays lose, and nobody in Tampa Bay is checking the waiver wire for a new identi",
   "You can't hide the Brewers' offense in October \u2014 that Ray's pitcher had no answer for the surge. Simply devastating.",
   "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old].",
   "Fastball's missing the zone, but the Brewers found a way to snatch that rubber game\u2014some nights you just have to win ugly.",
   "BREAKING - NBA Christmas games: Reasons for hope, concern for 10 contenders - per ESPN NBA.",
   "Simpson .306? Tampa\u2019s bullpen just erased that average in the seventh. Brewers were asleep at the switch.",
-  "Bottom of the ninth, runners on, two outs, and the Rays still haven't learned that the Brewers play for October, not the offseason."
+  "Bottom of the ninth, runners on, two outs, and the Rays still haven't learned that the Brewers play for October, not the offseason.",
+  "Classic October drama\u2014simply perfection with two outs, nobody on, and two runs crossing to shift this series back in Tampa's favor."
  ],
  "used_highlight_pks": [
   849818,
