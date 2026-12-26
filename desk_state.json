@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-26T19:07:49.010133+00:00",
+ "generated": "2026-12-26T22:48:13.373285+00:00",
  "version": 2,
- "ticker": "NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST  //  NFL: WSH 0 - MIN 0 12/26 - 8:00 PM EST  //  NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final",
+ "ticker": "NFL: CIN 20 - IND 13 0:52 - 2nd  //  NFL: WSH 0 - MIN 0 12/26 - 8:00 PM EST  //  NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final",
  "breaking": {
-  "id": "espn:50885422",
-  "title": "Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
+  "id": "espn:50886865",
+  "title": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
   "source": "ESPN NFL",
-  "age_min": 11.90369315
+  "age_min": 2.26299145
  },
  "games": [
   {
    "league": "NFL",
    "name": "CIN @ IND",
    "away": "CIN",
-   "away_score": "0",
+   "away_score": "20",
    "home": "IND",
-   "home_score": "0",
-   "status": "12/26 - 4:30 PM EST",
+   "home_score": "13",
+   "status": "0:52 - 2nd",
    "date": "2026-12-26T21:30Z"
   },
   {
@@ -73,30 +73,30 @@
    "league": "NBA",
    "name": "POR @ WSH",
    "away": "POR",
-   "away_score": "49",
+   "away_score": "113",
    "home": "WSH",
-   "home_score": "55",
-   "status": "3:13 - 2nd",
+   "home_score": "123",
+   "status": "Final",
    "date": "2026-12-26T18:00Z"
   },
   {
    "league": "NBA",
    "name": "CHA @ ATL",
    "away": "CHA",
-   "away_score": "0",
+   "away_score": "108",
    "home": "ATL",
-   "home_score": "0",
-   "status": "12/26 - 3:30 PM EST",
+   "home_score": "107",
+   "status": "17.5 - 4th",
    "date": "2026-12-26T20:30Z"
   },
   {
    "league": "NBA",
    "name": "IND @ UTAH",
    "away": "IND",
-   "away_score": "0",
+   "away_score": "40",
    "home": "UTAH",
-   "home_score": "0",
-   "status": "12/26 - 5:00 PM EST",
+   "home_score": "25",
+   "status": "7:36 - 2nd",
    "date": "2026-12-26T22:00Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2445h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2449h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 146721
+   "data_age_min": 146941
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2445h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2449h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 146721
+   "data_age_min": 146941
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2445h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2449h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 146721
+   "data_age_min": 146941
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
-  "CIN 0 - IND 0 (12/26 - 4:30 PM EST)",
+  "BREAKING: First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
+  "CIN 20 - IND 13 (0:52 - 2nd)",
   "WSH 0 - MIN 0 (12/26 - 8:00 PM EST)",
   "HOU 17 - PHI 13 (Final)",
   "GB 19 - CHI 21 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2445h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2445h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2445h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2449h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2449h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2449h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Classic October drama\u2014simply perfection with two outs, nobody on, and two runs crossing to shift this series back in Tampa's favor."
+  "Another bullpen collapse in Game Five. Baseball hasn't changed since 1903, folks."
  ],
- "script_hint": "Classic October drama\u2014simply perfection with two outs, nobody on, and two runs crossing to shift this series back in Tampa's favor.  [brain]"
+ "script_hint": "Another bullpen collapse in Game Five. Baseball hasn't changed since 1903, folks.  [brain]"
 }
