@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50801204",
-  "espn:50801281",
-  "espn:50801424",
-  "espn:50801161",
-  "espn:50800639",
-  "espn:50803326",
-  "espn:50802795",
-  "espn:50803041",
-  "espn:50805391",
-  "espn:50805388",
   "espn:50805272",
   "espn:50805185",
   "espn:50805182",
@@ -399,17 +389,27 @@
   "espn:50880960",
   "espn:50850095",
   "espn:50880469",
-  "espn:50880361"
+  "espn:50880361",
+  "espn:50882736",
+  "espn:50882495",
+  "espn:50882069",
+  "espn:50882023",
+  "espn:50882128",
+  "espn:50882823",
+  "espn:50882693",
+  "espn:50882499",
+  "espn:50882467",
+  "espn:47987750"
  ],
  "recent_topics": [
-  "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2388h old].",
   "Good morning. That Rays bullpen just collapsed, throwing away a golden opportunity to take the series. Brewers win 4-2.",
   "They didn't need extra innings to call this one: Rays walk it off in nine, Brewers go quietly.",
   "Well, that was the most uneventful ninth inning in October history. Brewers win, Rays lose, and nobody in Tampa Bay is checking the waiver wire for a new identi",
   "You can't hide the Brewers' offense in October \u2014 that Ray's pitcher had no answer for the surge. Simply devastating.",
   "Line watch - PHI @ WSH - WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2418h old].",
   "Fastball's missing the zone, but the Brewers found a way to snatch that rubber game\u2014some nights you just have to win ugly.",
-  "BREAKING - NBA Christmas games: Reasons for hope, concern for 10 contenders - per ESPN NBA."
+  "BREAKING - NBA Christmas games: Reasons for hope, concern for 10 contenders - per ESPN NBA.",
+  "Simpson .306? Tampa\u2019s bullpen just erased that average in the seventh. Brewers were asleep at the switch."
  ],
  "used_highlight_pks": [
   849818,

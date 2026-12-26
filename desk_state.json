@@ -1,23 +1,43 @@
 {
- "generated": "2026-12-26T01:29:46.286066+00:00",
+ "generated": "2026-12-26T07:45:54.371885+00:00",
  "version": 2,
- "ticker": "NFL: LAR 7 - SEA 0 8:02 - 1st  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final  //  NFL: HOU 17 - PHI 13 Final  //  NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST",
+ "ticker": "NFL: CIN 0 - IND 0 12/26 - 4:30 PM EST  //  NFL: WSH 0 - MIN 0 12/26 - 8:00 PM EST  //  NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final",
  "breaking": {
-  "id": "espn:50850095",
-  "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+  "id": "espn:50882823",
+  "title": "Minnesota faces Golden State, looks for 4th straight road win",
   "source": "ESPN NBA",
-  "age_min": 2.1441948833333333
+  "age_min": 2.2800138666666667
  },
  "games": [
   {
    "league": "NFL",
-   "name": "LAR @ SEA",
-   "away": "LAR",
-   "away_score": "7",
-   "home": "SEA",
+   "name": "CIN @ IND",
+   "away": "CIN",
+   "away_score": "0",
+   "home": "IND",
    "home_score": "0",
-   "status": "8:02 - 1st",
-   "date": "2026-12-26T01:15Z"
+   "status": "12/26 - 4:30 PM EST",
+   "date": "2026-12-26T21:30Z"
+  },
+  {
+   "league": "NFL",
+   "name": "WSH @ MIN",
+   "away": "WSH",
+   "away_score": "0",
+   "home": "MIN",
+   "home_score": "0",
+   "status": "12/26 - 8:00 PM EST",
+   "date": "2026-12-27T01:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "HOU @ PHI",
+   "away": "HOU",
+   "away_score": "17",
+   "home": "PHI",
+   "home_score": "13",
+   "status": "Final",
+   "date": "2026-12-25T01:15Z"
   },
   {
    "league": "NFL",
@@ -41,33 +61,13 @@
   },
   {
    "league": "NFL",
-   "name": "HOU @ PHI",
-   "away": "HOU",
-   "away_score": "17",
-   "home": "PHI",
-   "home_score": "13",
+   "name": "LAR @ SEA",
+   "away": "LAR",
+   "away_score": "13",
+   "home": "SEA",
+   "home_score": "20",
    "status": "Final",
-   "date": "2026-12-25T01:15Z"
-  },
-  {
-   "league": "NFL",
-   "name": "CIN @ IND",
-   "away": "CIN",
-   "away_score": "0",
-   "home": "IND",
-   "home_score": "0",
-   "status": "12/26 - 4:30 PM EST",
-   "date": "2026-12-26T21:30Z"
-  },
-  {
-   "league": "NFL",
-   "name": "WSH @ MIN",
-   "away": "WSH",
-   "away_score": "0",
-   "home": "MIN",
-   "home_score": "0",
-   "status": "12/26 - 8:00 PM EST",
-   "date": "2026-12-27T01:00Z"
+   "date": "2026-12-26T01:15Z"
   },
   {
    "league": "NBA",
@@ -103,20 +103,20 @@
    "league": "NBA",
    "name": "OKC @ MIN",
    "away": "OKC",
-   "away_score": "22",
+   "away_score": "114",
    "home": "MIN",
-   "home_score": "20",
-   "status": "3:38 - 1st",
+   "home_score": "107",
+   "status": "Final",
    "date": "2026-12-26T01:00Z"
   },
   {
    "league": "NBA",
    "name": "DEN @ GS",
    "away": "DEN",
-   "away_score": "0",
+   "away_score": "116",
    "home": "GS",
-   "home_score": "0",
-   "status": "12/25 - 10:30 PM EST",
+   "home_score": "108",
+   "status": "Final",
    "date": "2026-12-26T03:30Z"
   },
   {
@@ -201,24 +201,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2428h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2434h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 145663
+   "data_age_min": 146039
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2428h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2434h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 145663
+   "data_age_min": 146039
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2428h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2434h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 145663
+   "data_age_min": 146039
   }
  ],
  "sources": {
@@ -229,17 +229,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: NBA Christmas games: Reasons for hope, concern for 10 contenders",
-  "LAR 7 - SEA 0 (8:02 - 1st)",
-  "GB 19 - CHI 21 (Final)",
-  "BUF 24 - DEN 20 (Final)",
+  "BREAKING: Minnesota faces Golden State, looks for 4th straight road win",
+  "CIN 0 - IND 0 (12/26 - 4:30 PM EST)",
+  "WSH 0 - MIN 0 (12/26 - 8:00 PM EST)",
   "HOU 17 - PHI 13 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2428h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2428h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2428h old]",
+  "GB 19 - CHI 21 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2434h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2434h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2434h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - NBA Christmas games: Reasons for hope, concern for 10 contenders - per ESPN NBA."
+  "Simpson .306? Tampa\u2019s bullpen just erased that average in the seventh. Brewers were asleep at the switch."
  ],
- "script_hint": "BREAKING - NBA Christmas games: Reasons for hope, concern for 10 contenders - per ESPN NBA."
+ "script_hint": "Simpson .306? Tampa\u2019s bullpen just erased that average in the seventh. Brewers were asleep at the switch.  [brain]"
 }
