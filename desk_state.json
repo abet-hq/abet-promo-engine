@@ -1,73 +1,74 @@
 {
- "generated": "2026-12-27T02:19:01.439945+00:00",
+ "generated": "2026-12-27T09:15:37.832519+00:00",
  "version": 2,
- "ticker": "NFL: WSH 0 - MIN 10 1:50 - 2nd  //  NFL: CIN 41 - IND 23 Final  //  NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final",
+ "ticker": "NFL: TB 0 - ATL 0 12/27 - 1:00 PM EST  //  NFL: LAC 0 - MIA 0 12/27 - 1:00 PM EST  //  NFL: ARI 0 - NO 0 12/27 - 1:00 PM EST  //  NFL: NE 0 - NYJ 0 12/27 - 1:00 PM EST  //  NFL: CAR 0 - PIT 0 12/27 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50888189",
-  "title": "Pistons' John Collins exits with ankle injury, adding to team's injury woes",
-  "source": "ESPN NBA",
-  "age_min": 6.1169759
+  "id": "gnews:Jontay Porter says he bet \u2018roughly $500 ",
+  "title": "Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times",
+  "source": "Google News",
+  "age_min": 30,
+  "score": 0
  },
  "games": [
   {
    "league": "NFL",
-   "name": "WSH @ MIN",
-   "away": "WSH",
+   "name": "TB @ ATL",
+   "away": "TB",
    "away_score": "0",
-   "home": "MIN",
-   "home_score": "10",
-   "status": "1:50 - 2nd",
-   "date": "2026-12-27T01:00Z"
+   "home": "ATL",
+   "home_score": "0",
+   "status": "12/27 - 1:00 PM EST",
+   "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "CIN @ IND",
-   "away": "CIN",
-   "away_score": "41",
-   "home": "IND",
-   "home_score": "23",
-   "status": "Final",
-   "date": "2026-12-26T21:30Z"
+   "name": "LAC @ MIA",
+   "away": "LAC",
+   "away_score": "0",
+   "home": "MIA",
+   "home_score": "0",
+   "status": "12/27 - 1:00 PM EST",
+   "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "HOU @ PHI",
-   "away": "HOU",
-   "away_score": "17",
-   "home": "PHI",
-   "home_score": "13",
-   "status": "Final",
-   "date": "2026-12-25T01:15Z"
+   "name": "ARI @ NO",
+   "away": "ARI",
+   "away_score": "0",
+   "home": "NO",
+   "home_score": "0",
+   "status": "12/27 - 1:00 PM EST",
+   "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "GB @ CHI",
-   "away": "GB",
-   "away_score": "19",
-   "home": "CHI",
-   "home_score": "21",
-   "status": "Final",
-   "date": "2026-12-25T18:00Z"
+   "name": "NE @ NYJ",
+   "away": "NE",
+   "away_score": "0",
+   "home": "NYJ",
+   "home_score": "0",
+   "status": "12/27 - 1:00 PM EST",
+   "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "BUF @ DEN",
-   "away": "BUF",
-   "away_score": "24",
-   "home": "DEN",
-   "home_score": "20",
-   "status": "Final",
-   "date": "2026-12-25T21:30Z"
+   "name": "CAR @ PIT",
+   "away": "CAR",
+   "away_score": "0",
+   "home": "PIT",
+   "home_score": "0",
+   "status": "12/27 - 1:00 PM EST",
+   "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
-   "name": "LAR @ SEA",
-   "away": "LAR",
-   "away_score": "13",
-   "home": "SEA",
-   "home_score": "20",
-   "status": "Final",
-   "date": "2026-12-26T01:15Z"
+   "name": "CLE @ BAL",
+   "away": "CLE",
+   "away_score": "0",
+   "home": "BAL",
+   "home_score": "0",
+   "status": "12/27 - 1:00 PM EST",
+   "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NBA",
@@ -113,20 +114,20 @@
    "league": "NBA",
    "name": "TOR @ ORL",
    "away": "TOR",
-   "away_score": "78",
+   "away_score": "84",
    "home": "ORL",
-   "home_score": "86",
-   "status": "4:20 - 4th",
+   "home_score": "94",
+   "status": "Final",
    "date": "2026-12-27T00:00Z"
   },
   {
    "league": "NBA",
    "name": "DET @ CHI",
    "away": "DET",
-   "away_score": "63",
+   "away_score": "115",
    "home": "CHI",
-   "home_score": "58",
-   "status": "Halftime",
+   "home_score": "106",
+   "status": "Final",
    "date": "2026-12-27T01:00Z"
   },
   {
@@ -211,24 +212,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2453h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2459h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 147152
+   "data_age_min": 147569
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2453h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2459h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 147152
+   "data_age_min": 147569
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2453h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2459h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 147152
+   "data_age_min": 147569
   }
  ],
  "sources": {
@@ -239,17 +240,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Pistons' John Collins exits with ankle injury, adding to team's injury woes",
-  "WSH 0 - MIN 10 (1:50 - 2nd)",
-  "CIN 41 - IND 23 (Final)",
-  "HOU 17 - PHI 13 (Final)",
-  "GB 19 - CHI 21 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2453h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2453h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2453h old]",
+  "BREAKING: Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times",
+  "TB 0 - ATL 0 (12/27 - 1:00 PM EST)",
+  "LAC 0 - MIA 0 (12/27 - 1:00 PM EST)",
+  "ARI 0 - NO 0 (12/27 - 1:00 PM EST)",
+  "NE 0 - NYJ 0 (12/27 - 1:00 PM EST)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2459h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2459h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2459h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Watch that \u2014 he\u2019s stealing second while the defense sleeps, proving the Rays\u2019 playoff run isn\u2019t just about the big bats, it\u2019s about the stolen bases, too."
+  "BREAKING - Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times - per Google News."
  ],
- "script_hint": "Watch that \u2014 he\u2019s stealing second while the defense sleeps, proving the Rays\u2019 playoff run isn\u2019t just about the big bats, it\u2019s about the stolen bases, too.  [brain]"
+ "script_hint": "BREAKING - Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times - per Google News."
 }
