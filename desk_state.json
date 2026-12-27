@@ -1,13 +1,12 @@
 {
- "generated": "2026-12-27T09:15:37.832519+00:00",
+ "generated": "2026-12-27T16:29:02.737172+00:00",
  "version": 2,
  "ticker": "NFL: TB 0 - ATL 0 12/27 - 1:00 PM EST  //  NFL: LAC 0 - MIA 0 12/27 - 1:00 PM EST  //  NFL: ARI 0 - NO 0 12/27 - 1:00 PM EST  //  NFL: NE 0 - NYJ 0 12/27 - 1:00 PM EST  //  NFL: CAR 0 - PIT 0 12/27 - 1:00 PM EST",
  "breaking": {
-  "id": "gnews:Jontay Porter says he bet \u2018roughly $500 ",
-  "title": "Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times",
-  "source": "Google News",
-  "age_min": 30,
-  "score": 0
+  "id": "espn:50891661",
+  "title": "Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
+  "source": "ESPN NFL",
+  "age_min": 14.574322666666665
  },
  "games": [
   {
@@ -72,63 +71,63 @@
   },
   {
    "league": "NBA",
-   "name": "POR @ WSH",
-   "away": "POR",
-   "away_score": "113",
-   "home": "WSH",
-   "home_score": "123",
-   "status": "Final",
-   "date": "2026-12-26T18:00Z"
+   "name": "OKC @ HOU",
+   "away": "OKC",
+   "away_score": "0",
+   "home": "HOU",
+   "home_score": "0",
+   "status": "12/27 - 3:30 PM EST",
+   "date": "2026-12-27T20:30Z"
   },
   {
    "league": "NBA",
-   "name": "CHA @ ATL",
+   "name": "WSH @ CLE",
+   "away": "WSH",
+   "away_score": "0",
+   "home": "CLE",
+   "home_score": "0",
+   "status": "12/27 - 6:00 PM EST",
+   "date": "2026-12-27T23:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "CHA @ MIA",
    "away": "CHA",
-   "away_score": "111",
-   "home": "ATL",
-   "home_score": "107",
-   "status": "Final",
-   "date": "2026-12-26T20:30Z"
+   "away_score": "0",
+   "home": "MIA",
+   "home_score": "0",
+   "status": "12/27 - 6:00 PM EST",
+   "date": "2026-12-27T23:00Z"
   },
   {
    "league": "NBA",
-   "name": "IND @ UTAH",
-   "away": "IND",
-   "away_score": "118",
-   "home": "UTAH",
-   "home_score": "114",
-   "status": "Final",
-   "date": "2026-12-26T22:00Z"
+   "name": "BKN @ NY",
+   "away": "BKN",
+   "away_score": "0",
+   "home": "NY",
+   "home_score": "0",
+   "status": "12/27 - 6:00 PM EST",
+   "date": "2026-12-27T23:00Z"
   },
   {
    "league": "NBA",
-   "name": "NO @ BKN",
-   "away": "NO",
-   "away_score": "110",
-   "home": "BKN",
-   "home_score": "113",
-   "status": "Final",
-   "date": "2026-12-26T23:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "TOR @ ORL",
-   "away": "TOR",
-   "away_score": "84",
+   "name": "MIL @ ORL",
+   "away": "MIL",
+   "away_score": "0",
    "home": "ORL",
-   "home_score": "94",
-   "status": "Final",
-   "date": "2026-12-27T00:00Z"
+   "home_score": "0",
+   "status": "12/27 - 6:00 PM EST",
+   "date": "2026-12-27T23:00Z"
   },
   {
    "league": "NBA",
-   "name": "DET @ CHI",
-   "away": "DET",
-   "away_score": "115",
-   "home": "CHI",
-   "home_score": "106",
-   "status": "Final",
-   "date": "2026-12-27T01:00Z"
+   "name": "UTAH @ SAC",
+   "away": "UTAH",
+   "away_score": "0",
+   "home": "SAC",
+   "home_score": "0",
+   "status": "12/27 - 6:00 PM EST",
+   "date": "2026-12-27T23:00Z"
   },
   {
    "league": "MLB",
@@ -212,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2459h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2467h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 147569
+   "data_age_min": 148002
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2459h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2467h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 147569
+   "data_age_min": 148002
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2459h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2467h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 147569
+   "data_age_min": 148002
   }
  ],
  "sources": {
@@ -240,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times",
+  "BREAKING: Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
   "TB 0 - ATL 0 (12/27 - 1:00 PM EST)",
   "LAC 0 - MIA 0 (12/27 - 1:00 PM EST)",
   "ARI 0 - NO 0 (12/27 - 1:00 PM EST)",
   "NE 0 - NYJ 0 (12/27 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2459h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2459h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2459h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2467h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2467h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2467h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times - per Google News."
+  "Game Five, folks. Tampa stole one with late-inning magic, but Milwaukee's power arms threw a wrench in the Tampa tide. Brewers win it 3-2."
  ],
- "script_hint": "BREAKING - Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times - per Google News."
+ "script_hint": "Game Five, folks. Tampa stole one with late-inning magic, but Milwaukee's power arms threw a wrench in the Tampa tide. Brewers win it 3-2.  [brain]"
 }

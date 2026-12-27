@@ -1,13 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50813145",
-  "espn:50813128",
-  "espn:50813108",
-  "espn:50812658",
-  "espn:50812648",
-  "espn:50812002",
-  "espn:50815509",
-  "espn:50810635",
   "espn:50664996",
   "espn:50814226",
   "espn:50815370",
@@ -399,17 +391,25 @@
   "espn:50889839",
   "espn:50889838",
   "espn:50889837",
-  "gnews:Jontay Porter says he bet \u2018roughly $500 "
+  "gnews:Jontay Porter says he bet \u2018roughly $500 ",
+  "espn:50891661",
+  "espn:50891495",
+  "espn:50891375",
+  "espn:50891303",
+  "espn:50891090",
+  "espn:50888676",
+  "espn:50890572",
+  "gnews:NFL Has No Plan to Follow MLB, NBA in Lo"
  ],
  "recent_topics": [
-  "Fastball's missing the zone, but the Brewers found a way to snatch that rubber game\u2014some nights you just have to win ugly.",
   "BREAKING - NBA Christmas games: Reasons for hope, concern for 10 contenders - per ESPN NBA.",
   "Simpson .306? Tampa\u2019s bullpen just erased that average in the seventh. Brewers were asleep at the switch.",
   "Bottom of the ninth, runners on, two outs, and the Rays still haven't learned that the Brewers play for October, not the offseason.",
   "Classic October drama\u2014simply perfection with two outs, nobody on, and two runs crossing to shift this series back in Tampa's favor.",
   "Another bullpen collapse in Game Five. Baseball hasn't changed since 1903, folks.",
   "Watch that \u2014 he\u2019s stealing second while the defense sleeps, proving the Rays\u2019 playoff run isn\u2019t just about the big bats, it\u2019s about the stolen bases, too.",
-  "BREAKING - Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times - per Google News."
+  "BREAKING - Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times - per Google News.",
+  "Game Five, folks. Tampa stole one with late-inning magic, but Milwaukee's power arms threw a wrench in the Tampa tide. Brewers win it 3-2."
  ],
  "used_highlight_pks": [
   849818,
