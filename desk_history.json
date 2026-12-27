@@ -1,11 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50664996",
-  "espn:50814226",
-  "espn:50815370",
-  "espn:50793237",
-  "espn:50815653",
-  "espn:50815512",
   "espn:50815466",
   "espn:50814737",
   "espn:50814666",
@@ -399,17 +393,23 @@
   "espn:50891090",
   "espn:50888676",
   "espn:50890572",
-  "gnews:NFL Has No Plan to Follow MLB, NBA in Lo"
+  "gnews:NFL Has No Plan to Follow MLB, NBA in Lo",
+  "espn:50893338",
+  "espn:50893247",
+  "espn:50893089",
+  "espn:50893018",
+  "espn:50892707",
+  "espn:50892569"
  ],
  "recent_topics": [
-  "BREAKING - NBA Christmas games: Reasons for hope, concern for 10 contenders - per ESPN NBA.",
   "Simpson .306? Tampa\u2019s bullpen just erased that average in the seventh. Brewers were asleep at the switch.",
   "Bottom of the ninth, runners on, two outs, and the Rays still haven't learned that the Brewers play for October, not the offseason.",
   "Classic October drama\u2014simply perfection with two outs, nobody on, and two runs crossing to shift this series back in Tampa's favor.",
   "Another bullpen collapse in Game Five. Baseball hasn't changed since 1903, folks.",
   "Watch that \u2014 he\u2019s stealing second while the defense sleeps, proving the Rays\u2019 playoff run isn\u2019t just about the big bats, it\u2019s about the stolen bases, too.",
   "BREAKING - Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times - per Google News.",
-  "Game Five, folks. Tampa stole one with late-inning magic, but Milwaukee's power arms threw a wrench in the Tampa tide. Brewers win it 3-2."
+  "Game Five, folks. Tampa stole one with late-inning magic, but Milwaukee's power arms threw a wrench in the Tampa tide. Brewers win it 3-2.",
+  "Simpson\u2019s speed is his only weapon, but today the Brewers defense just didn\u2019t miss. Rays win it in five."
  ],
  "used_highlight_pks": [
   849818,

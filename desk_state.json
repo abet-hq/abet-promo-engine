@@ -1,42 +1,37 @@
 {
- "generated": "2026-12-27T16:29:02.737172+00:00",
+ "generated": "2026-12-27T20:56:43.612939+00:00",
  "version": 2,
- "ticker": "NFL: TB 0 - ATL 0 12/27 - 1:00 PM EST  //  NFL: LAC 0 - MIA 0 12/27 - 1:00 PM EST  //  NFL: ARI 0 - NO 0 12/27 - 1:00 PM EST  //  NFL: NE 0 - NYJ 0 12/27 - 1:00 PM EST  //  NFL: CAR 0 - PIT 0 12/27 - 1:00 PM EST",
- "breaking": {
-  "id": "espn:50891661",
-  "title": "Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
-  "source": "ESPN NFL",
-  "age_min": 14.574322666666665
- },
+ "ticker": "NFL: TB 26 - ATL 9 3:03 - 4th  //  NFL: LAC 19 - MIA 20 1:43 - 4th  //  NFL: ARI 16 - NO 38 6:36 - 4th  //  NFL: NE 0 - NYJ 34 0:45 - 4th  //  NFL: CAR 16 - PIT 6 4:51 - 4th",
+ "breaking": null,
  "games": [
   {
    "league": "NFL",
    "name": "TB @ ATL",
    "away": "TB",
-   "away_score": "0",
+   "away_score": "26",
    "home": "ATL",
-   "home_score": "0",
-   "status": "12/27 - 1:00 PM EST",
+   "home_score": "9",
+   "status": "3:03 - 4th",
    "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
    "name": "LAC @ MIA",
    "away": "LAC",
-   "away_score": "0",
+   "away_score": "19",
    "home": "MIA",
-   "home_score": "0",
-   "status": "12/27 - 1:00 PM EST",
+   "home_score": "20",
+   "status": "1:43 - 4th",
    "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
    "name": "ARI @ NO",
    "away": "ARI",
-   "away_score": "0",
+   "away_score": "16",
    "home": "NO",
-   "home_score": "0",
-   "status": "12/27 - 1:00 PM EST",
+   "home_score": "38",
+   "status": "6:36 - 4th",
    "date": "2026-12-27T18:00Z"
   },
   {
@@ -45,38 +40,38 @@
    "away": "NE",
    "away_score": "0",
    "home": "NYJ",
-   "home_score": "0",
-   "status": "12/27 - 1:00 PM EST",
+   "home_score": "34",
+   "status": "0:45 - 4th",
    "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
    "name": "CAR @ PIT",
    "away": "CAR",
-   "away_score": "0",
+   "away_score": "16",
    "home": "PIT",
-   "home_score": "0",
-   "status": "12/27 - 1:00 PM EST",
+   "home_score": "6",
+   "status": "4:51 - 4th",
    "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
    "name": "CLE @ BAL",
    "away": "CLE",
-   "away_score": "0",
+   "away_score": "13",
    "home": "BAL",
-   "home_score": "0",
-   "status": "12/27 - 1:00 PM EST",
+   "home_score": "20",
+   "status": "1:49 - 4th",
    "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NBA",
    "name": "OKC @ HOU",
    "away": "OKC",
-   "away_score": "0",
+   "away_score": "21",
    "home": "HOU",
-   "home_score": "0",
-   "status": "12/27 - 3:30 PM EST",
+   "home_score": "17",
+   "status": "4:11 - 1st",
    "date": "2026-12-27T20:30Z"
   },
   {
@@ -211,24 +206,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2467h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2471h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 148002
+   "data_age_min": 148270
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2467h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2471h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 148002
+   "data_age_min": 148270
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2467h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2471h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 148002
+   "data_age_min": 148270
   }
  ],
  "sources": {
@@ -239,17 +234,16 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
-  "TB 0 - ATL 0 (12/27 - 1:00 PM EST)",
-  "LAC 0 - MIA 0 (12/27 - 1:00 PM EST)",
-  "ARI 0 - NO 0 (12/27 - 1:00 PM EST)",
-  "NE 0 - NYJ 0 (12/27 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2467h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2467h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2467h old]",
+  "TB 26 - ATL 9 (3:03 - 4th)",
+  "LAC 19 - MIA 20 (1:43 - 4th)",
+  "ARI 16 - NO 38 (6:36 - 4th)",
+  "NE 0 - NYJ 34 (0:45 - 4th)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2471h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2471h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2471h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Game Five, folks. Tampa stole one with late-inning magic, but Milwaukee's power arms threw a wrench in the Tampa tide. Brewers win it 3-2."
+  "Simpson\u2019s speed is his only weapon, but today the Brewers defense just didn\u2019t miss. Rays win it in five."
  ],
- "script_hint": "Game Five, folks. Tampa stole one with late-inning magic, but Milwaukee's power arms threw a wrench in the Tampa tide. Brewers win it 3-2.  [brain]"
+ "script_hint": "Simpson\u2019s speed is his only weapon, but today the Brewers defense just didn\u2019t miss. Rays win it in five.  [brain]"
 }
