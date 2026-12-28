@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T07:49:50.388500+00:00",
+ "generated": "2026-12-28T18:42:33.691286+00:00",
  "version": 2,
  "ticker": "NFL: NYG 0 - DET 0 12/28 - 8:15 PM EST  //  NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final  //  NFL: LAR 13 - SEA 20 Final",
  "breaking": {
-  "id": "espn:50898632",
-  "title": "Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
-  "source": "ESPN NBA",
-  "age_min": 3.737946033333333
+  "id": "espn:50902321",
+  "title": "Schefter: Drake Maye has a chance to return in Week 18",
+  "source": "ESPN NFL",
+  "age_min": 2.8557821333333333
  },
  "games": [
   {
@@ -71,63 +71,43 @@
   },
   {
    "league": "NBA",
-   "name": "OKC @ HOU",
-   "away": "OKC",
-   "away_score": "119",
-   "home": "HOU",
-   "home_score": "102",
-   "status": "Final",
-   "date": "2026-12-27T20:30Z"
+   "name": "NO @ TOR",
+   "away": "NO",
+   "away_score": "0",
+   "home": "TOR",
+   "home_score": "0",
+   "status": "12/28 - 7:30 PM EST",
+   "date": "2026-12-29T00:30Z"
   },
   {
    "league": "NBA",
-   "name": "WSH @ CLE",
-   "away": "WSH",
-   "away_score": "104",
-   "home": "CLE",
-   "home_score": "123",
-   "status": "Final",
-   "date": "2026-12-27T23:00Z"
+   "name": "CLE @ BOS",
+   "away": "CLE",
+   "away_score": "0",
+   "home": "BOS",
+   "home_score": "0",
+   "status": "12/28 - 8:00 PM EST",
+   "date": "2026-12-29T01:00Z"
   },
   {
    "league": "NBA",
-   "name": "CHA @ MIA",
-   "away": "CHA",
-   "away_score": "129",
-   "home": "MIA",
-   "home_score": "123",
-   "status": "Final",
-   "date": "2026-12-27T23:00Z"
+   "name": "GS @ PHX",
+   "away": "GS",
+   "away_score": "0",
+   "home": "PHX",
+   "home_score": "0",
+   "status": "12/28 - 9:00 PM EST",
+   "date": "2026-12-29T02:00Z"
   },
   {
    "league": "NBA",
-   "name": "BKN @ NY",
-   "away": "BKN",
-   "away_score": "106",
-   "home": "NY",
-   "home_score": "115",
-   "status": "Final",
-   "date": "2026-12-27T23:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "MIL @ ORL",
-   "away": "MIL",
-   "away_score": "92",
-   "home": "ORL",
-   "home_score": "113",
-   "status": "Final",
-   "date": "2026-12-27T23:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "UTAH @ SAC",
-   "away": "UTAH",
-   "away_score": "122",
-   "home": "SAC",
-   "home_score": "117",
-   "status": "Final",
-   "date": "2026-12-27T23:00Z"
+   "name": "MIN @ DEN",
+   "away": "MIN",
+   "away_score": "0",
+   "home": "DEN",
+   "home_score": "0",
+   "status": "12/28 - 10:30 PM EST",
+   "date": "2026-12-29T03:30Z"
   },
   {
    "league": "MLB",
@@ -211,24 +191,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2482h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2493h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 148923
+   "data_age_min": 149576
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2482h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2493h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 148923
+   "data_age_min": 149576
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2482h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2493h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 148923
+   "data_age_min": 149576
   }
  ],
  "sources": {
@@ -239,17 +219,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
+  "BREAKING: Schefter: Drake Maye has a chance to return in Week 18",
   "NYG 0 - DET 0 (12/28 - 8:15 PM EST)",
   "HOU 17 - PHI 13 (Final)",
   "GB 19 - CHI 21 (Final)",
   "BUF 24 - DEN 20 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2482h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2482h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2482h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2493h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2493h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2493h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "So here's the thing\u2014Brewers win, avoid elimination. Rays pitching got sloppy in the sixth. Simpson's speed's the only thing keeping this series interesting."
+  "Bottom of the 9th, game on the line\u2014Rays up one, Brewers threatening. One swing and it\u2019s a whole new ballgame."
  ],
- "script_hint": "So here's the thing\u2014Brewers win, avoid elimination. Rays pitching got sloppy in the sixth. Simpson's speed's the only thing keeping this series interesting.  [brain]"
+ "script_hint": "Bottom of the 9th, game on the line\u2014Rays up one, Brewers threatening. One swing and it\u2019s a whole new ballgame.  [brain]"
 }

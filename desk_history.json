@@ -1,18 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50818772",
-  "espn:50820622",
-  "espn:50820580",
-  "espn:50820509",
-  "espn:50799439",
-  "espn:50820296",
-  "espn:50820210",
-  "espn:50820370",
-  "espn:50820071",
-  "espn:50820283",
-  "espn:50817835",
-  "espn:50809116",
-  "espn:50821638",
   "espn:50821430",
   "espn:50821308",
   "espn:50821305",
@@ -399,17 +386,30 @@
   "espn:50898563",
   "espn:50898562",
   "espn:50898561",
-  "gnews:What is a sports equinox? Here's when ML"
+  "gnews:What is a sports equinox? Here's when ML",
+  "espn:50902321",
+  "espn:50902206",
+  "espn:50902045",
+  "espn:50901961",
+  "espn:50900891",
+  "espn:50901624",
+  "espn:50901680",
+  "espn:50028196",
+  "espn:50860930",
+  "espn:50898970",
+  "espn:50867814",
+  "gnews:The World\u2019s 50 Most Valuable Sports Team",
+  "gnews:MLB owners want what NBA, NFL owners hav"
  ],
  "recent_topics": [
-  "Classic October drama\u2014simply perfection with two outs, nobody on, and two runs crossing to shift this series back in Tampa's favor.",
   "Another bullpen collapse in Game Five. Baseball hasn't changed since 1903, folks.",
   "Watch that \u2014 he\u2019s stealing second while the defense sleeps, proving the Rays\u2019 playoff run isn\u2019t just about the big bats, it\u2019s about the stolen bases, too.",
   "BREAKING - Jontay Porter says he bet \u2018roughly $500 million\u2019 on sports before NBA ban - The Athletic - The New York Times - per Google News.",
   "Game Five, folks. Tampa stole one with late-inning magic, but Milwaukee's power arms threw a wrench in the Tampa tide. Brewers win it 3-2.",
   "Simpson\u2019s speed is his only weapon, but today the Brewers defense just didn\u2019t miss. Rays win it in five.",
   "Your browser does not support video.",
-  "So here's the thing\u2014Brewers win, avoid elimination. Rays pitching got sloppy in the sixth. Simpson's speed's the only thing keeping this series interesting."
+  "So here's the thing\u2014Brewers win, avoid elimination. Rays pitching got sloppy in the sixth. Simpson's speed's the only thing keeping this series interesting.",
+  "Bottom of the 9th, game on the line\u2014Rays up one, Brewers threatening. One swing and it\u2019s a whole new ballgame."
  ],
  "used_highlight_pks": [
   849818,
