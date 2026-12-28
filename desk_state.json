@@ -1,8 +1,13 @@
 {
- "generated": "2026-12-27T20:56:43.612939+00:00",
+ "generated": "2026-12-28T00:49:33.615203+00:00",
  "version": 2,
- "ticker": "NFL: TB 26 - ATL 9 3:03 - 4th  //  NFL: LAC 19 - MIA 20 1:43 - 4th  //  NFL: ARI 16 - NO 38 6:36 - 4th  //  NFL: NE 0 - NYJ 34 0:45 - 4th  //  NFL: CAR 16 - PIT 6 4:51 - 4th",
- "breaking": null,
+ "ticker": "NFL: TB 26 - ATL 9 Final  //  NFL: LAC 22 - MIA 20 Final  //  NFL: ARI 16 - NO 41 Final  //  NFL: NE 0 - NYJ 34 Final  //  NFL: CAR 16 - PIT 6 Final",
+ "breaking": {
+  "id": "espn:50896428",
+  "title": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+  "source": "ESPN NFL",
+  "age_min": 1.13454075
+ },
  "games": [
   {
    "league": "NFL",
@@ -11,17 +16,17 @@
    "away_score": "26",
    "home": "ATL",
    "home_score": "9",
-   "status": "3:03 - 4th",
+   "status": "Final",
    "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
    "name": "LAC @ MIA",
    "away": "LAC",
-   "away_score": "19",
+   "away_score": "22",
    "home": "MIA",
    "home_score": "20",
-   "status": "1:43 - 4th",
+   "status": "Final",
    "date": "2026-12-27T18:00Z"
   },
   {
@@ -30,8 +35,8 @@
    "away": "ARI",
    "away_score": "16",
    "home": "NO",
-   "home_score": "38",
-   "status": "6:36 - 4th",
+   "home_score": "41",
+   "status": "Final",
    "date": "2026-12-27T18:00Z"
   },
   {
@@ -41,7 +46,7 @@
    "away_score": "0",
    "home": "NYJ",
    "home_score": "34",
-   "status": "0:45 - 4th",
+   "status": "Final",
    "date": "2026-12-27T18:00Z"
   },
   {
@@ -51,77 +56,77 @@
    "away_score": "16",
    "home": "PIT",
    "home_score": "6",
-   "status": "4:51 - 4th",
+   "status": "Final",
    "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NFL",
    "name": "CLE @ BAL",
    "away": "CLE",
-   "away_score": "13",
+   "away_score": "20",
    "home": "BAL",
-   "home_score": "20",
-   "status": "1:49 - 4th",
+   "home_score": "23",
+   "status": "Final/OT",
    "date": "2026-12-27T18:00Z"
   },
   {
    "league": "NBA",
    "name": "OKC @ HOU",
    "away": "OKC",
-   "away_score": "21",
+   "away_score": "119",
    "home": "HOU",
-   "home_score": "17",
-   "status": "4:11 - 1st",
+   "home_score": "102",
+   "status": "Final",
    "date": "2026-12-27T20:30Z"
   },
   {
    "league": "NBA",
    "name": "WSH @ CLE",
    "away": "WSH",
-   "away_score": "0",
+   "away_score": "72",
    "home": "CLE",
-   "home_score": "0",
-   "status": "12/27 - 6:00 PM EST",
+   "home_score": "90",
+   "status": "20.3 - 3rd",
    "date": "2026-12-27T23:00Z"
   },
   {
    "league": "NBA",
    "name": "CHA @ MIA",
    "away": "CHA",
-   "away_score": "0",
+   "away_score": "92",
    "home": "MIA",
-   "home_score": "0",
-   "status": "12/27 - 6:00 PM EST",
+   "home_score": "87",
+   "status": "1:50 - 3rd",
    "date": "2026-12-27T23:00Z"
   },
   {
    "league": "NBA",
    "name": "BKN @ NY",
    "away": "BKN",
-   "away_score": "0",
+   "away_score": "74",
    "home": "NY",
-   "home_score": "0",
-   "status": "12/27 - 6:00 PM EST",
+   "home_score": "79",
+   "status": "3:53 - 3rd",
    "date": "2026-12-27T23:00Z"
   },
   {
    "league": "NBA",
    "name": "MIL @ ORL",
    "away": "MIL",
-   "away_score": "0",
+   "away_score": "66",
    "home": "ORL",
-   "home_score": "0",
-   "status": "12/27 - 6:00 PM EST",
+   "home_score": "83",
+   "status": "1:24 - 3rd",
    "date": "2026-12-27T23:00Z"
   },
   {
    "league": "NBA",
    "name": "UTAH @ SAC",
    "away": "UTAH",
-   "away_score": "0",
+   "away_score": "93",
    "home": "SAC",
-   "home_score": "0",
-   "status": "12/27 - 6:00 PM EST",
+   "home_score": "88",
+   "status": "1:04 - 3rd",
    "date": "2026-12-27T23:00Z"
   },
   {
@@ -206,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2471h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2475h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 148270
+   "data_age_min": 148503
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2471h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2475h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 148270
+   "data_age_min": 148503
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2471h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2475h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 148270
+   "data_age_min": 148503
   }
  ],
  "sources": {
@@ -234,16 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "TB 26 - ATL 9 (3:03 - 4th)",
-  "LAC 19 - MIA 20 (1:43 - 4th)",
-  "ARI 16 - NO 38 (6:36 - 4th)",
-  "NE 0 - NYJ 34 (0:45 - 4th)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2471h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2471h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2471h old]",
+  "BREAKING: Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+  "TB 26 - ATL 9 (Final)",
+  "LAC 22 - MIA 20 (Final)",
+  "ARI 16 - NO 41 (Final)",
+  "NE 0 - NYJ 34 (Final)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2475h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2475h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2475h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Simpson\u2019s speed is his only weapon, but today the Brewers defense just didn\u2019t miss. Rays win it in five."
+  "Your browser does not support video."
  ],
- "script_hint": "Simpson\u2019s speed is his only weapon, but today the Brewers defense just didn\u2019t miss. Rays win it in five.  [brain]"
+ "script_hint": "Your browser does not support video.  [brain]"
 }
