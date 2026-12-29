@@ -1,13 +1,12 @@
 {
- "generated": "2026-12-29T09:38:04.601565+00:00",
+ "generated": "2026-12-29T17:33:46.809037+00:00",
  "version": 2,
  "ticker": "NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final  //  NFL: LAR 13 - SEA 20 Final  //  NFL: CIN 41 - IND 23 Final",
  "breaking": {
-  "id": "gnews:How Canadian Sports Fans Follow the NFL,",
-  "title": "How Canadian Sports Fans Follow the NFL, NBA, and MLB From North of the Border - NGSC Sports -",
-  "source": "Google News",
-  "age_min": 30,
-  "score": 0
+  "id": "espn:50910489",
+  "title": "Sources: Giants QB J.J. McCarthy has fractured thumb, could require surgery",
+  "source": "ESPN NFL",
+  "age_min": 3.02352295
  },
  "games": [
   {
@@ -72,43 +71,63 @@
   },
   {
    "league": "NBA",
-   "name": "NO @ TOR",
-   "away": "NO",
-   "away_score": "95",
-   "home": "TOR",
-   "home_score": "108",
-   "status": "Final",
-   "date": "2026-12-29T00:30Z"
+   "name": "CHI @ ATL",
+   "away": "CHI",
+   "away_score": "0",
+   "home": "ATL",
+   "home_score": "0",
+   "status": "12/29 - 7:00 PM EST",
+   "date": "2026-12-30T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "CLE @ BOS",
-   "away": "CLE",
-   "away_score": "120",
-   "home": "BOS",
-   "home_score": "134",
-   "status": "Final",
-   "date": "2026-12-29T01:00Z"
+   "name": "ORL @ CHA",
+   "away": "ORL",
+   "away_score": "0",
+   "home": "CHA",
+   "home_score": "0",
+   "status": "12/29 - 7:00 PM EST",
+   "date": "2026-12-30T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "GS @ PHX",
-   "away": "GS",
-   "away_score": "107",
-   "home": "PHX",
-   "home_score": "110",
-   "status": "Final",
-   "date": "2026-12-29T02:00Z"
+   "name": "LAC @ IND",
+   "away": "LAC",
+   "away_score": "0",
+   "home": "IND",
+   "home_score": "0",
+   "status": "12/29 - 7:00 PM EST",
+   "date": "2026-12-30T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "MIN @ DEN",
-   "away": "MIN",
-   "away_score": "113",
-   "home": "DEN",
-   "home_score": "101",
-   "status": "Final",
-   "date": "2026-12-29T03:30Z"
+   "name": "MIA @ DAL",
+   "away": "MIA",
+   "away_score": "0",
+   "home": "DAL",
+   "home_score": "0",
+   "status": "12/29 - 8:00 PM EST",
+   "date": "2026-12-30T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "SA @ MEM",
+   "away": "SA",
+   "away_score": "0",
+   "home": "MEM",
+   "home_score": "0",
+   "status": "12/29 - 8:00 PM EST",
+   "date": "2026-12-30T01:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "MIL @ OKC",
+   "away": "MIL",
+   "away_score": "0",
+   "home": "OKC",
+   "home_score": "0",
+   "status": "12/29 - 8:00 PM EST",
+   "date": "2026-12-30T01:00Z"
   },
   {
    "league": "MLB",
@@ -192,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2508h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2516h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 150471
+   "data_age_min": 150947
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2508h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2516h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 150471
+   "data_age_min": 150947
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2508h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2516h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 150471
+   "data_age_min": 150947
   }
  ],
  "sources": {
@@ -220,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: How Canadian Sports Fans Follow the NFL, NBA, and MLB From North of the Border - NGSC Sports -",
+  "BREAKING: Sources: Giants QB J.J. McCarthy has fractured thumb, could require surgery",
   "HOU 17 - PHI 13 (Final)",
   "GB 19 - CHI 21 (Final)",
   "BUF 24 - DEN 20 (Final)",
   "LAR 13 - SEA 20 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2508h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2508h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2508h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2516h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2516h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2516h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Folks, if the Brewers/Rays Game 5 is any indication, we aren't watching baseball right now\u2014we're watching a soap opera played on a diamond."
+  "Bottom of the 9th, Rays up one, Brewers down to their final strike\u2014Rays walk off, Brewers bow out. Classic Tampa, classic October."
  ],
- "script_hint": "Folks, if the Brewers/Rays Game 5 is any indication, we aren't watching baseball right now\u2014we're watching a soap opera played on a diamond.  [brain]"
+ "script_hint": "Bottom of the 9th, Rays up one, Brewers down to their final strike\u2014Rays walk off, Brewers bow out. Classic Tampa, classic October.  [brain]"
 }
