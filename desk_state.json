@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T18:42:33.691286+00:00",
+ "generated": "2026-12-29T02:05:41.796084+00:00",
  "version": 2,
- "ticker": "NFL: NYG 0 - DET 0 12/28 - 8:15 PM EST  //  NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final  //  NFL: LAR 13 - SEA 20 Final",
+ "ticker": "NFL: NYG 0 - DET 7 11:19 - 2nd  //  NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final  //  NFL: LAR 13 - SEA 20 Final",
  "breaking": {
-  "id": "espn:50902321",
-  "title": "Schefter: Drake Maye has a chance to return in Week 18",
+  "id": "espn:50905118",
+  "title": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
   "source": "ESPN NFL",
-  "age_min": 2.8557821333333333
+  "age_min": 2.5696731833333333
  },
  "games": [
   {
@@ -15,8 +15,8 @@
    "away": "NYG",
    "away_score": "0",
    "home": "DET",
-   "home_score": "0",
-   "status": "12/28 - 8:15 PM EST",
+   "home_score": "7",
+   "status": "11:19 - 2nd",
    "date": "2026-12-29T01:15Z"
   },
   {
@@ -73,20 +73,20 @@
    "league": "NBA",
    "name": "NO @ TOR",
    "away": "NO",
-   "away_score": "0",
+   "away_score": "54",
    "home": "TOR",
-   "home_score": "0",
-   "status": "12/28 - 7:30 PM EST",
+   "home_score": "67",
+   "status": "9:19 - 3rd",
    "date": "2026-12-29T00:30Z"
   },
   {
    "league": "NBA",
    "name": "CLE @ BOS",
    "away": "CLE",
-   "away_score": "0",
+   "away_score": "47",
    "home": "BOS",
-   "home_score": "0",
-   "status": "12/28 - 8:00 PM EST",
+   "home_score": "55",
+   "status": "2:36 - 2nd",
    "date": "2026-12-29T01:00Z"
   },
   {
@@ -191,24 +191,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2493h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2500h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 149576
+   "data_age_min": 150019
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2493h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2500h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 149576
+   "data_age_min": 150019
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2493h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2500h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 149576
+   "data_age_min": 150019
   }
  ],
  "sources": {
@@ -219,17 +219,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Schefter: Drake Maye has a chance to return in Week 18",
-  "NYG 0 - DET 0 (12/28 - 8:15 PM EST)",
+  "BREAKING: Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
+  "NYG 0 - DET 7 (11:19 - 2nd)",
   "HOU 17 - PHI 13 (Final)",
   "GB 19 - CHI 21 (Final)",
   "BUF 24 - DEN 20 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2493h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2493h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2493h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2500h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2500h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2500h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Bottom of the 9th, game on the line\u2014Rays up one, Brewers threatening. One swing and it\u2019s a whole new ballgame."
+  "Game 5 coming down to the wire always feels right in Milwaukee. Rays couldn't answer the bell in the 9th. Brewers in 4."
  ],
- "script_hint": "Bottom of the 9th, game on the line\u2014Rays up one, Brewers threatening. One swing and it\u2019s a whole new ballgame.  [brain]"
+ "script_hint": "Game 5 coming down to the wire always feels right in Milwaukee. Rays couldn't answer the bell in the 9th. Brewers in 4.  [brain]"
 }
