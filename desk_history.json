@@ -1,16 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50835505",
-  "espn:50834913",
-  "espn:50834795",
-  "espn:50832416",
-  "espn:50834582",
-  "espn:50835675",
-  "espn:50835272",
-  "espn:50835099",
-  "espn:50834991",
-  "espn:50834348",
-  "espn:50834268",
   "espn:50834001",
   "espn:50834837",
   "espn:50834602",
@@ -399,17 +388,28 @@
   "espn:50911589",
   "espn:50912452",
   "espn:28925920",
-  "gnews:News: Fox Sports, Charlie Neal, NBA Draf"
+  "gnews:News: Fox Sports, Charlie Neal, NBA Draf",
+  "espn:50913417",
+  "espn:50914130",
+  "espn:50914114",
+  "espn:50913980",
+  "espn:50913760",
+  "espn:50913905",
+  "espn:50915951",
+  "espn:50915907",
+  "espn:50915826",
+  "espn:50915772",
+  "gnews:The Cap Question: An SBJ analysis challe"
  ],
  "recent_topics": [
-  "Simpson\u2019s speed is his only weapon, but today the Brewers defense just didn\u2019t miss. Rays win it in five.",
   "Your browser does not support video.",
   "So here's the thing\u2014Brewers win, avoid elimination. Rays pitching got sloppy in the sixth. Simpson's speed's the only thing keeping this series interesting.",
   "Bottom of the 9th, game on the line\u2014Rays up one, Brewers threatening. One swing and it\u2019s a whole new ballgame.",
   "Game 5 coming down to the wire always feels right in Milwaukee. Rays couldn't answer the bell in the 9th. Brewers in 4.",
   "Folks, if the Brewers/Rays Game 5 is any indication, we aren't watching baseball right now\u2014we're watching a soap opera played on a diamond.",
   "Bottom of the 9th, Rays up one, Brewers down to their final strike\u2014Rays walk off, Brewers bow out. Classic Tampa, classic October.",
-  "What a swing-and-a-miss from the bullpen\u2014Brewers left it all on the field, but that Rays rally was a masterclass in seizing the moment."
+  "What a swing-and-a-miss from the bullpen\u2014Brewers left it all on the field, but that Rays rally was a masterclass in seizing the moment.",
+  "BREAKING - Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118 - per ESPN NBA."
  ],
  "used_highlight_pks": [
   849818,
