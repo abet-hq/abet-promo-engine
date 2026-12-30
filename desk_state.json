@@ -1,73 +1,73 @@
 {
- "generated": "2026-12-30T03:17:19.946466+00:00",
+ "generated": "2026-12-30T11:07:07.241275+00:00",
  "version": 2,
- "ticker": "NFL: HOU 17 - PHI 13 Final  //  NFL: GB 19 - CHI 21 Final  //  NFL: BUF 24 - DEN 20 Final  //  NFL: LAR 13 - SEA 20 Final  //  NFL: CIN 41 - IND 23 Final",
+ "ticker": "NFL: BAL 0 - CIN 0 12/31 - 8:15 PM EST  //  NFL: WSH 0 - JAX 0 1/2 - 4:30 PM EST  //  NFL: KC 0 - LAC 0 1/2 - 8:00 PM EST  //  NFL: NO 0 - ATL 0 1/3 - 1:00 PM EST  //  NFL: IND 0 - CLE 0 1/3 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50915951",
-  "title": "Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118",
-  "source": "ESPN NBA",
-  "age_min": 17.74802165
+  "id": "espn:50915244",
+  "title": "Why the Cowboys' offense isn't as good as you might think",
+  "source": "ESPN NFL",
+  "age_min": 6.962999016666667
  },
  "games": [
   {
    "league": "NFL",
-   "name": "HOU @ PHI",
-   "away": "HOU",
-   "away_score": "17",
-   "home": "PHI",
-   "home_score": "13",
-   "status": "Final",
-   "date": "2026-12-25T01:15Z"
+   "name": "BAL @ CIN",
+   "away": "BAL",
+   "away_score": "0",
+   "home": "CIN",
+   "home_score": "0",
+   "status": "12/31 - 8:15 PM EST",
+   "date": "2027-01-01T01:15Z"
   },
   {
    "league": "NFL",
-   "name": "GB @ CHI",
-   "away": "GB",
-   "away_score": "19",
-   "home": "CHI",
-   "home_score": "21",
-   "status": "Final",
-   "date": "2026-12-25T18:00Z"
-  },
-  {
-   "league": "NFL",
-   "name": "BUF @ DEN",
-   "away": "BUF",
-   "away_score": "24",
-   "home": "DEN",
-   "home_score": "20",
-   "status": "Final",
-   "date": "2026-12-25T21:30Z"
-  },
-  {
-   "league": "NFL",
-   "name": "LAR @ SEA",
-   "away": "LAR",
-   "away_score": "13",
-   "home": "SEA",
-   "home_score": "20",
-   "status": "Final",
-   "date": "2026-12-26T01:15Z"
-  },
-  {
-   "league": "NFL",
-   "name": "CIN @ IND",
-   "away": "CIN",
-   "away_score": "41",
-   "home": "IND",
-   "home_score": "23",
-   "status": "Final",
-   "date": "2026-12-26T21:30Z"
-  },
-  {
-   "league": "NFL",
-   "name": "WSH @ MIN",
+   "name": "WSH @ JAX",
    "away": "WSH",
-   "away_score": "17",
-   "home": "MIN",
-   "home_score": "10",
-   "status": "Final",
-   "date": "2026-12-27T01:00Z"
+   "away_score": "0",
+   "home": "JAX",
+   "home_score": "0",
+   "status": "1/2 - 4:30 PM EST",
+   "date": "2027-01-02T21:30Z"
+  },
+  {
+   "league": "NFL",
+   "name": "KC @ LAC",
+   "away": "KC",
+   "away_score": "0",
+   "home": "LAC",
+   "home_score": "0",
+   "status": "1/2 - 8:00 PM EST",
+   "date": "2027-01-03T01:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NO @ ATL",
+   "away": "NO",
+   "away_score": "0",
+   "home": "ATL",
+   "home_score": "0",
+   "status": "1/3 - 1:00 PM EST",
+   "date": "2027-01-03T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "IND @ CLE",
+   "away": "IND",
+   "away_score": "0",
+   "home": "CLE",
+   "home_score": "0",
+   "status": "1/3 - 1:00 PM EST",
+   "date": "2027-01-03T18:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "NYG @ DAL",
+   "away": "NYG",
+   "away_score": "0",
+   "home": "DAL",
+   "home_score": "0",
+   "status": "1/3 - 1:00 PM EST",
+   "date": "2027-01-03T18:00Z"
   },
   {
    "league": "NBA",
@@ -103,30 +103,30 @@
    "league": "NBA",
    "name": "MIA @ DAL",
    "away": "MIA",
-   "away_score": "89",
+   "away_score": "99",
    "home": "DAL",
-   "home_score": "97",
-   "status": "8:49 - 4th",
+   "home_score": "115",
+   "status": "Final",
    "date": "2026-12-30T01:00Z"
   },
   {
    "league": "NBA",
    "name": "SA @ MEM",
    "away": "SA",
-   "away_score": "112",
+   "away_score": "123",
    "home": "MEM",
-   "home_score": "92",
-   "status": "4:02 - 4th",
+   "home_score": "104",
+   "status": "Final",
    "date": "2026-12-30T01:00Z"
   },
   {
    "league": "NBA",
    "name": "MIL @ OKC",
    "away": "MIL",
-   "away_score": "100",
+   "away_score": "104",
    "home": "OKC",
-   "home_score": "111",
-   "status": "1:44 - 4th",
+   "home_score": "116",
+   "status": "Final",
    "date": "2026-12-30T01:00Z"
   },
   {
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2526h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2533h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 151531
+   "data_age_min": 152000
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2526h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2533h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 151531
+   "data_age_min": 152000
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2526h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2533h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 151531
+   "data_age_min": 152000
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118",
-  "HOU 17 - PHI 13 (Final)",
-  "GB 19 - CHI 21 (Final)",
-  "BUF 24 - DEN 20 (Final)",
-  "LAR 13 - SEA 20 (Final)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2526h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2526h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2526h old]",
+  "BREAKING: Why the Cowboys' offense isn't as good as you might think",
+  "BAL 0 - CIN 0 (12/31 - 8:15 PM EST)",
+  "WSH 0 - JAX 0 (1/2 - 4:30 PM EST)",
+  "KC 0 - LAC 0 (1/2 - 8:00 PM EST)",
+  "NO 0 - ATL 0 (1/3 - 1:00 PM EST)",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2533h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2533h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2533h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118 - per ESPN NBA."
+  "Another Game 5, another standstill. Tampa\u2019s bullpen just served up a masterclass in how not to protect a lead. Brewers walk off, Rays stare into the abyss."
  ],
- "script_hint": "BREAKING - Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118 - per ESPN NBA."
+ "script_hint": "Another Game 5, another standstill. Tampa\u2019s bullpen just served up a masterclass in how not to protect a lead. Brewers walk off, Rays stare into the abyss.  [brain]"
 }
