@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50842514",
-  "espn:50842499",
-  "espn:50842347",
-  "espn:50842113",
-  "espn:50841199",
-  "espn:40699880",
-  "espn:50845520",
-  "espn:50845483",
-  "espn:50845848",
-  "espn:50845799",
   "espn:50845125",
   "espn:50845104",
   "espn:50845032",
@@ -399,17 +389,27 @@
   "espn:50903752",
   "espn:50910813",
   "gnews:Sports business predictions for 2027: ML",
-  "gnews:Best IPTV for Sports in the USA 2027: NF"
+  "gnews:Best IPTV for Sports in the USA 2027: NF",
+  "espn:50923870",
+  "espn:50923654",
+  "espn:50922344",
+  "espn:50923172",
+  "espn:50923143",
+  "espn:50922942",
+  "espn:50923822",
+  "espn:50923142",
+  "espn:50922635",
+  "espn:49959975"
  ],
  "recent_topics": [
-  "Bottom of the 9th, game on the line\u2014Rays up one, Brewers threatening. One swing and it\u2019s a whole new ballgame.",
   "Game 5 coming down to the wire always feels right in Milwaukee. Rays couldn't answer the bell in the 9th. Brewers in 4.",
   "Folks, if the Brewers/Rays Game 5 is any indication, we aren't watching baseball right now\u2014we're watching a soap opera played on a diamond.",
   "Bottom of the 9th, Rays up one, Brewers down to their final strike\u2014Rays walk off, Brewers bow out. Classic Tampa, classic October.",
   "What a swing-and-a-miss from the bullpen\u2014Brewers left it all on the field, but that Rays rally was a masterclass in seizing the moment.",
   "BREAKING - Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118 - per ESPN NBA.",
   "Another Game 5, another standstill. Tampa\u2019s bullpen just served up a masterclass in how not to protect a lead. Brewers walk off, Rays stare into the abyss.",
-  "And that baserunning blunder? The 38 RBI man just got caught in no-man's land, gifting Tampa Bay the run that decided Game 5."
+  "And that baserunning blunder? The 38 RBI man just got caught in no-man's land, gifting Tampa Bay the run that decided Game 5.",
+  "BREAKING - Zach Ertz disappointed not to set Eagles record at home, frustrated with role - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,
