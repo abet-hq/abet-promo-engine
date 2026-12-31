@@ -1,15 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50851230",
-  "espn:50850741",
-  "espn:50851513",
-  "espn:50850222",
-  "espn:50849542",
-  "espn:50849150",
-  "espn:50849289",
-  "espn:50852404",
-  "espn:50852208",
-  "espn:50852123",
   "espn:50851930",
   "espn:50854203",
   "espn:50854172",
@@ -399,17 +389,27 @@
   "espn:50927691",
   "espn:50927670",
   "espn:50927669",
-  "espn:50927668"
+  "espn:50927668",
+  "espn:50914016",
+  "espn:50931630",
+  "espn:50931510",
+  "espn:50931465",
+  "espn:50931436",
+  "espn:50931224",
+  "espn:50930925",
+  "espn:50929463",
+  "espn:50921183",
+  "espn:50923168"
  ],
  "recent_topics": [
-  "Bottom of the 9th, Rays up one, Brewers down to their final strike\u2014Rays walk off, Brewers bow out. Classic Tampa, classic October.",
   "What a swing-and-a-miss from the bullpen\u2014Brewers left it all on the field, but that Rays rally was a masterclass in seizing the moment.",
   "BREAKING - Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118 - per ESPN NBA.",
   "Another Game 5, another standstill. Tampa\u2019s bullpen just served up a masterclass in how not to protect a lead. Brewers walk off, Rays stare into the abyss.",
   "And that baserunning blunder? The 38 RBI man just got caught in no-man's land, gifting Tampa Bay the run that decided Game 5.",
   "BREAKING - Zach Ertz disappointed not to set Eagles record at home, frustrated with role - per ESPN NFL.",
   "Well folks, that was a script as dry as the Arizona desert. Brewers and Rays went five games, but honestly? That defensive gem in the ninth is the only reason a",
-  "Simpson\u2019s speed was the only thing faster than the Brewers' exit velocity last night."
+  "Simpson\u2019s speed was the only thing faster than the Brewers' exit velocity last night.",
+  "BREAKING - NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls' - per ESPN NFL."
  ],
  "used_highlight_pks": [
   849818,

@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T13:29:51.543358+00:00",
+ "generated": "2026-12-31T20:40:21.158350+00:00",
  "version": 2,
  "ticker": "NFL: BAL 0 - CIN 0 12/31 - 8:15 PM EST  //  NFL: WSH 0 - JAX 0 1/2 - 4:30 PM EST  //  NFL: KC 0 - LAC 0 1/2 - 8:00 PM EST  //  NFL: NO 0 - ATL 0 1/3 - 1:00 PM EST  //  NFL: IND 0 - CLE 0 1/3 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50928261",
-  "title": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
+  "id": "espn:50914016",
+  "title": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
   "source": "ESPN NFL",
-  "age_min": 16.347460516666665
+  "age_min": 17.601441150000003
  },
  "games": [
   {
@@ -71,63 +71,63 @@
   },
   {
    "league": "NBA",
-   "name": "NO @ DET",
-   "away": "NO",
-   "away_score": "97",
-   "home": "DET",
-   "home_score": "115",
-   "status": "Final",
-   "date": "2026-12-31T00:00Z"
-  },
-  {
-   "league": "NBA",
-   "name": "WSH @ TOR",
-   "away": "WSH",
-   "away_score": "100",
-   "home": "TOR",
-   "home_score": "113",
-   "status": "Final",
-   "date": "2026-12-31T00:30Z"
-  },
-  {
-   "league": "NBA",
-   "name": "BOS @ CHI",
-   "away": "BOS",
+   "name": "SA @ CHA",
+   "away": "SA",
    "away_score": "115",
-   "home": "CHI",
-   "home_score": "100",
+   "home": "CHA",
+   "home_score": "93",
    "status": "Final",
-   "date": "2026-12-31T01:00Z"
+   "date": "2026-12-31T18:00Z"
   },
   {
    "league": "NBA",
-   "name": "PHI @ PHX",
-   "away": "PHI",
-   "away_score": "117",
-   "home": "PHX",
-   "home_score": "123",
-   "status": "Final",
-   "date": "2026-12-31T02:00Z"
+   "name": "MIL @ ATL",
+   "away": "MIL",
+   "away_score": "29",
+   "home": "ATL",
+   "home_score": "31",
+   "status": "10:21 - 2nd",
+   "date": "2026-12-31T20:00Z"
   },
   {
    "league": "NBA",
-   "name": "NY @ UTAH",
-   "away": "NY",
-   "away_score": "115",
-   "home": "UTAH",
-   "home_score": "111",
-   "status": "Final",
-   "date": "2026-12-31T02:00Z"
+   "name": "LAC @ CLE",
+   "away": "LAC",
+   "away_score": "31",
+   "home": "CLE",
+   "home_score": "39",
+   "status": "10:18 - 2nd",
+   "date": "2026-12-31T20:00Z"
   },
   {
    "league": "NBA",
-   "name": "HOU @ GS",
-   "away": "HOU",
-   "away_score": "105",
-   "home": "GS",
-   "home_score": "106",
-   "status": "Final",
-   "date": "2026-12-31T03:00Z"
+   "name": "ORL @ IND",
+   "away": "ORL",
+   "away_score": "37",
+   "home": "IND",
+   "home_score": "24",
+   "status": "10:25 - 2nd",
+   "date": "2026-12-31T20:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "DEN @ MIN",
+   "away": "DEN",
+   "away_score": "0",
+   "home": "MIN",
+   "home_score": "0",
+   "status": "12/31 - 4:00 PM EST",
+   "date": "2026-12-31T21:00Z"
+  },
+  {
+   "league": "NBA",
+   "name": "BKN @ SAC",
+   "away": "BKN",
+   "away_score": "0",
+   "home": "SAC",
+   "home_score": "0",
+   "status": "12/31 - 6:00 PM EST",
+   "date": "2026-12-31T23:00Z"
   },
   {
    "league": "MLB",
@@ -211,24 +211,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2560h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2567h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 153583
+   "data_age_min": 154014
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2560h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2567h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 153583
+   "data_age_min": 154014
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2560h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2567h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 153583
+   "data_age_min": 154014
   }
  ],
  "sources": {
@@ -239,17 +239,17 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
+  "BREAKING: NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
   "BAL 0 - CIN 0 (12/31 - 8:15 PM EST)",
   "WSH 0 - JAX 0 (1/2 - 4:30 PM EST)",
   "KC 0 - LAC 0 (1/2 - 8:00 PM EST)",
   "NO 0 - ATL 0 (1/3 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2560h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2560h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2560h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2567h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2567h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2567h old]",
   "Chandler Simpson AVG .306 HR 0",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Simpson\u2019s speed was the only thing faster than the Brewers' exit velocity last night."
+  "BREAKING - NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls' - per ESPN NFL."
  ],
- "script_hint": "Simpson\u2019s speed was the only thing faster than the Brewers' exit velocity last night.  [brain]"
+ "script_hint": "BREAKING - NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls' - per ESPN NFL."
 }
