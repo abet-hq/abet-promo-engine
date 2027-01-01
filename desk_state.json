@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T20:40:21.158350+00:00",
+ "generated": "2027-01-01T01:41:28.946654+00:00",
  "version": 2,
- "ticker": "NFL: BAL 0 - CIN 0 12/31 - 8:15 PM EST  //  NFL: WSH 0 - JAX 0 1/2 - 4:30 PM EST  //  NFL: KC 0 - LAC 0 1/2 - 8:00 PM EST  //  NFL: NO 0 - ATL 0 1/3 - 1:00 PM EST  //  NFL: IND 0 - CLE 0 1/3 - 1:00 PM EST",
+ "ticker": "NFL: BAL 0 - CIN 7 4:52 - 1st  //  NFL: WSH 0 - JAX 0 1/2 - 4:30 PM EST  //  NFL: KC 0 - LAC 0 1/2 - 8:00 PM EST  //  NFL: NO 0 - ATL 0 1/3 - 1:00 PM EST  //  NFL: IND 0 - CLE 0 1/3 - 1:00 PM EST",
  "breaking": {
-  "id": "espn:50914016",
-  "title": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+  "id": "espn:50933338",
+  "title": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
   "source": "ESPN NFL",
-  "age_min": 17.601441150000003
+  "age_min": 1.8708045
  },
  "games": [
   {
@@ -15,8 +15,8 @@
    "away": "BAL",
    "away_score": "0",
    "home": "CIN",
-   "home_score": "0",
-   "status": "12/31 - 8:15 PM EST",
+   "home_score": "7",
+   "status": "4:52 - 1st",
    "date": "2027-01-01T01:15Z"
   },
   {
@@ -83,50 +83,50 @@
    "league": "NBA",
    "name": "MIL @ ATL",
    "away": "MIL",
-   "away_score": "29",
+   "away_score": "111",
    "home": "ATL",
-   "home_score": "31",
-   "status": "10:21 - 2nd",
+   "home_score": "128",
+   "status": "Final",
    "date": "2026-12-31T20:00Z"
   },
   {
    "league": "NBA",
    "name": "LAC @ CLE",
    "away": "LAC",
-   "away_score": "31",
+   "away_score": "123",
    "home": "CLE",
-   "home_score": "39",
-   "status": "10:18 - 2nd",
+   "home_score": "135",
+   "status": "Final",
    "date": "2026-12-31T20:00Z"
   },
   {
    "league": "NBA",
    "name": "ORL @ IND",
    "away": "ORL",
-   "away_score": "37",
+   "away_score": "135",
    "home": "IND",
-   "home_score": "24",
-   "status": "10:25 - 2nd",
+   "home_score": "110",
+   "status": "Final",
    "date": "2026-12-31T20:00Z"
   },
   {
    "league": "NBA",
    "name": "DEN @ MIN",
    "away": "DEN",
-   "away_score": "0",
+   "away_score": "123",
    "home": "MIN",
-   "home_score": "0",
-   "status": "12/31 - 4:00 PM EST",
+   "home_score": "114",
+   "status": "Final",
    "date": "2026-12-31T21:00Z"
   },
   {
    "league": "NBA",
    "name": "BKN @ SAC",
    "away": "BKN",
-   "away_score": "0",
+   "away_score": "129",
    "home": "SAC",
-   "home_score": "0",
-   "status": "12/31 - 6:00 PM EST",
+   "home_score": "105",
+   "status": "Final",
    "date": "2026-12-31T23:00Z"
   },
   {
@@ -197,38 +197,28 @@
    "url": "https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-10/28/339e3c19-0c49d98d-bdf80d65-csvm-diamondgcp-asset_1280x720_59_4000K.mp4"
   }
  ],
- "season_profile": {
-  "player": "Chandler Simpson",
-  "team": "TB",
-  "avg": ".306",
-  "hr": 0,
-  "rbi": 38,
-  "hits": 175,
-  "ops": ".689",
-  "gamePk": 849799,
-  "source": "statsapi /people/season"
- },
+ "season_profile": null,
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2567h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2572h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 154014
+   "data_age_min": 154315
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2567h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2572h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 154014
+   "data_age_min": 154315
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2567h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2572h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 154014
+   "data_age_min": 154315
   }
  ],
  "sources": {
@@ -239,17 +229,16 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
-  "BAL 0 - CIN 0 (12/31 - 8:15 PM EST)",
+  "BREAKING: Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
+  "BAL 0 - CIN 7 (4:52 - 1st)",
   "WSH 0 - JAX 0 (1/2 - 4:30 PM EST)",
   "KC 0 - LAC 0 (1/2 - 8:00 PM EST)",
   "NO 0 - ATL 0 (1/3 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2567h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2567h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2567h old]",
-  "Chandler Simpson AVG .306 HR 0",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2572h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2572h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2572h old]",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "BREAKING - NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls' - per ESPN NFL."
+  "Look at this Brewers rally. Their offense woke up from a coma in the 8th, finally cracking a Rays team that looked untouchable all night. Game on."
  ],
- "script_hint": "BREAKING - NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls' - per ESPN NFL."
+ "script_hint": "Look at this Brewers rally. Their offense woke up from a coma in the 8th, finally cracking a Rays team that looked untouchable all night. Game on.  [brain]"
 }
