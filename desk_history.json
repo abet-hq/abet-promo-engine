@@ -1,16 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50856303",
-  "espn:50855592",
-  "espn:50855591",
-  "espn:50855590",
-  "espn:50855588",
-  "espn:50855587",
-  "gnews:The NBA and NFL own Christmas Day. Why d",
-  "gnews:The Sports Equinox 2026: When MLB, NBA, ",
-  "espn:49797082",
-  "espn:49954186",
-  "espn:50119375",
   "espn:50850102",
   "espn:50850544",
   "espn:50859041",
@@ -399,17 +388,28 @@
   "espn:50933484",
   "espn:50933291",
   "espn:50933236",
-  "espn:50933215"
+  "espn:50933215",
+  "espn:50936139",
+  "espn:50936077",
+  "espn:50931670",
+  "espn:50935551",
+  "espn:50935508",
+  "espn:50936036",
+  "espn:50936035",
+  "espn:50936034",
+  "espn:50936033",
+  "espn:50936032",
+  "espn:50936031"
  ],
  "recent_topics": [
-  "BREAKING - Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118 - per ESPN NBA.",
   "Another Game 5, another standstill. Tampa\u2019s bullpen just served up a masterclass in how not to protect a lead. Brewers walk off, Rays stare into the abyss.",
   "And that baserunning blunder? The 38 RBI man just got caught in no-man's land, gifting Tampa Bay the run that decided Game 5.",
   "BREAKING - Zach Ertz disappointed not to set Eagles record at home, frustrated with role - per ESPN NFL.",
   "Well folks, that was a script as dry as the Arizona desert. Brewers and Rays went five games, but honestly? That defensive gem in the ninth is the only reason a",
   "Simpson\u2019s speed was the only thing faster than the Brewers' exit velocity last night.",
   "BREAKING - NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls' - per ESPN NFL.",
-  "Look at this Brewers rally. Their offense woke up from a coma in the 8th, finally cracking a Rays team that looked untouchable all night. Game on."
+  "Look at this Brewers rally. Their offense woke up from a coma in the 8th, finally cracking a Rays team that looked untouchable all night. Game on.",
+  "Byron Buxton's glove was prettier than a Tampa Bay sunset, but the Brewers' lack of offense made this a 'must-win' they forgot to show up for."
  ],
  "used_highlight_pks": [
   849818,
