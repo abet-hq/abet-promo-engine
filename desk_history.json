@@ -1,12 +1,5 @@
 {
  "seen_news_ids": [
-  "espn:50865293",
-  "espn:50865292",
-  "espn:50867411",
-  "espn:50867378",
-  "espn:50867307",
-  "espn:50867278",
-  "espn:50867130",
   "espn:50867127",
   "espn:50862918",
   "espn:50861617",
@@ -399,17 +392,24 @@
   "espn:50943355",
   "espn:50943354",
   "espn:50943353",
-  "espn:50943205"
+  "espn:50943205",
+  "espn:50945425",
+  "espn:50945063",
+  "espn:50944960",
+  "espn:50930442",
+  "espn:50920561",
+  "espn:50945271",
+  "espn:50944636"
  ],
  "recent_topics": [
-  "Simpson\u2019s speed was the only thing faster than the Brewers' exit velocity last night.",
   "BREAKING - NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls' - per ESPN NFL.",
   "Look at this Brewers rally. Their offense woke up from a coma in the 8th, finally cracking a Rays team that looked untouchable all night. Game on.",
   "Byron Buxton's glove was prettier than a Tampa Bay sunset, but the Brewers' lack of offense made this a 'must-win' they forgot to show up for.",
   "BREAKING - 'First Take' crew not in agreement on whether Cowboys should keep Pickens - per ESPN NFL.",
   "Wow, the Brewers just wiped that grin off the Rays' face with a clean 4-2 series win\u2014tampa got buried in their own backyard.",
   "Mike's swing-and-a-miss actually looked like a swing-and-a-miss for once.",
-  "Kurt Suzuki steps up with the Brewers down 5-1, and somehow they\u2019re still talking about a rain delay. Classic Rays drama."
+  "Kurt Suzuki steps up with the Brewers down 5-1, and somehow they\u2019re still talking about a rain delay. Classic Rays drama.",
+  "Brewers take Game 5, steal the spotlight, ending the Rays' final home stand in style."
  ],
  "used_highlight_pks": [
   849818,

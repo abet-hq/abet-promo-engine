@@ -1,8 +1,13 @@
 {
- "generated": "2027-01-02T10:24:51.554375+00:00",
+ "generated": "2027-01-02T17:00:03.778999+00:00",
  "version": 2,
  "ticker": "NFL: WSH 0 - JAX 0 1/2 - 4:30 PM EST  //  NFL: KC 0 - LAC 0 1/2 - 8:00 PM EST  //  NFL: BAL 30 - CIN 37 Final/OT  //  NFL: NO 0 - ATL 0 1/3 - 1:00 PM EST  //  NFL: IND 0 - CLE 0 1/3 - 1:00 PM EST",
- "breaking": null,
+ "breaking": {
+  "id": "espn:50945063",
+  "title": "Miami QB Darian Mensah declaring for NFL draft, sources say",
+  "source": "ESPN NFL",
+  "age_min": 10.38642445
+ },
  "games": [
   {
    "league": "NFL",
@@ -66,63 +71,63 @@
   },
   {
    "league": "NBA",
-   "name": "SA @ WSH",
-   "away": "SA",
-   "away_score": "120",
-   "home": "WSH",
-   "home_score": "101",
-   "status": "Final",
-   "date": "2027-01-01T22:00Z"
+   "name": "CLE @ CHA",
+   "away": "CLE",
+   "away_score": "0",
+   "home": "CHA",
+   "home_score": "0",
+   "status": "1/2 - 1:00 PM EST",
+   "date": "2027-01-02T18:00Z"
   },
   {
    "league": "NBA",
-   "name": "ORL @ DET",
-   "away": "ORL",
-   "away_score": "104",
-   "home": "DET",
-   "home_score": "119",
-   "status": "Final",
-   "date": "2027-01-02T00:30Z"
+   "name": "NY @ DEN",
+   "away": "NY",
+   "away_score": "0",
+   "home": "DEN",
+   "home_score": "0",
+   "status": "1/2 - 5:00 PM EST",
+   "date": "2027-01-02T22:00Z"
   },
   {
    "league": "NBA",
-   "name": "LAC @ TOR",
-   "away": "LAC",
-   "away_score": "95",
-   "home": "TOR",
-   "home_score": "130",
-   "status": "Final",
-   "date": "2027-01-02T00:30Z"
+   "name": "MIN @ IND",
+   "away": "MIN",
+   "away_score": "0",
+   "home": "IND",
+   "home_score": "0",
+   "status": "1/2 - 7:00 PM EST",
+   "date": "2027-01-03T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "PHI @ MIL",
-   "away": "PHI",
-   "away_score": "113",
-   "home": "MIL",
-   "home_score": "101",
-   "status": "Final",
-   "date": "2027-01-02T01:00Z"
+   "name": "MIA @ NO",
+   "away": "MIA",
+   "away_score": "0",
+   "home": "NO",
+   "home_score": "0",
+   "status": "1/2 - 7:00 PM EST",
+   "date": "2027-01-03T00:00Z"
   },
   {
    "league": "NBA",
-   "name": "DAL @ HOU",
+   "name": "DAL @ ATL",
    "away": "DAL",
-   "away_score": "114",
-   "home": "HOU",
-   "home_score": "104",
-   "status": "Final",
-   "date": "2027-01-02T01:30Z"
+   "away_score": "0",
+   "home": "ATL",
+   "home_score": "0",
+   "status": "1/2 - 7:30 PM EST",
+   "date": "2027-01-03T00:30Z"
   },
   {
    "league": "NBA",
-   "name": "BOS @ UTAH",
-   "away": "BOS",
-   "away_score": "121",
-   "home": "UTAH",
-   "home_score": "107",
-   "status": "Final",
-   "date": "2027-01-02T02:30Z"
+   "name": "LAL @ CHI",
+   "away": "LAL",
+   "away_score": "0",
+   "home": "CHI",
+   "home_score": "0",
+   "status": "1/2 - 8:00 PM EST",
+   "date": "2027-01-03T01:00Z"
   },
   {
    "league": "MLB",
@@ -196,24 +201,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2605h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2611h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 156278
+   "data_age_min": 156673
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2605h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2611h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 156278
+   "data_age_min": 156673
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2605h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2611h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 156278
+   "data_age_min": 156673
   }
  ],
  "sources": {
@@ -224,15 +229,16 @@
  },
  "chat": [],
  "ticker_items": [
+  "BREAKING: Miami QB Darian Mensah declaring for NFL draft, sources say",
   "WSH 0 - JAX 0 (1/2 - 4:30 PM EST)",
   "KC 0 - LAC 0 (1/2 - 8:00 PM EST)",
   "BAL 30 - CIN 37 (Final/OT)",
   "NO 0 - ATL 0 (1/3 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2605h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2605h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2605h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2611h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2611h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2611h old]",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Kurt Suzuki steps up with the Brewers down 5-1, and somehow they\u2019re still talking about a rain delay. Classic Rays drama."
+  "Brewers take Game 5, steal the spotlight, ending the Rays' final home stand in style."
  ],
- "script_hint": "Kurt Suzuki steps up with the Brewers down 5-1, and somehow they\u2019re still talking about a rain delay. Classic Rays drama.  [brain]"
+ "script_hint": "Brewers take Game 5, steal the spotlight, ending the Rays' final home stand in style.  [brain]"
 }
