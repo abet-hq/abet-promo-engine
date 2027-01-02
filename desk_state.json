@@ -1,24 +1,9 @@
 {
- "generated": "2027-01-02T03:09:23.633012+00:00",
+ "generated": "2027-01-02T10:24:51.554375+00:00",
  "version": 2,
- "ticker": "NFL: BAL 30 - CIN 37 Final/OT  //  NFL: WSH 0 - JAX 0 1/2 - 4:30 PM EST  //  NFL: KC 0 - LAC 0 1/2 - 8:00 PM EST  //  NFL: NO 0 - ATL 0 1/3 - 1:00 PM EST  //  NFL: IND 0 - CLE 0 1/3 - 1:00 PM EST",
- "breaking": {
-  "id": "espn:50942409",
-  "title": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
-  "source": "ESPN NBA",
-  "age_min": 20.46347725
- },
+ "ticker": "NFL: WSH 0 - JAX 0 1/2 - 4:30 PM EST  //  NFL: KC 0 - LAC 0 1/2 - 8:00 PM EST  //  NFL: BAL 30 - CIN 37 Final/OT  //  NFL: NO 0 - ATL 0 1/3 - 1:00 PM EST  //  NFL: IND 0 - CLE 0 1/3 - 1:00 PM EST",
+ "breaking": null,
  "games": [
-  {
-   "league": "NFL",
-   "name": "BAL @ CIN",
-   "away": "BAL",
-   "away_score": "30",
-   "home": "CIN",
-   "home_score": "37",
-   "status": "Final/OT",
-   "date": "2027-01-01T01:15Z"
-  },
   {
    "league": "NFL",
    "name": "WSH @ JAX",
@@ -38,6 +23,16 @@
    "home_score": "0",
    "status": "1/2 - 8:00 PM EST",
    "date": "2027-01-03T01:00Z"
+  },
+  {
+   "league": "NFL",
+   "name": "BAL @ CIN",
+   "away": "BAL",
+   "away_score": "30",
+   "home": "CIN",
+   "home_score": "37",
+   "status": "Final/OT",
+   "date": "2027-01-01T01:15Z"
   },
   {
    "league": "NFL",
@@ -103,41 +98,31 @@
    "league": "NBA",
    "name": "PHI @ MIL",
    "away": "PHI",
-   "away_score": "98",
+   "away_score": "113",
    "home": "MIL",
-   "home_score": "96",
-   "status": "4:28 - 4th",
+   "home_score": "101",
+   "status": "Final",
    "date": "2027-01-02T01:00Z"
   },
   {
    "league": "NBA",
    "name": "DAL @ HOU",
    "away": "DAL",
-   "away_score": "80",
+   "away_score": "114",
    "home": "HOU",
-   "home_score": "66",
-   "status": "5:16 - 3rd",
+   "home_score": "104",
+   "status": "Final",
    "date": "2027-01-02T01:30Z"
   },
   {
    "league": "NBA",
    "name": "BOS @ UTAH",
    "away": "BOS",
-   "away_score": "35",
+   "away_score": "121",
    "home": "UTAH",
-   "home_score": "28",
-   "status": "11:57 - 2nd",
+   "home_score": "107",
+   "status": "Final",
    "date": "2027-01-02T02:30Z"
-  },
-  {
-   "league": "MLB",
-   "name": "CLE @ CIN",
-   "away": "CLE",
-   "away_score": "0",
-   "home": "CIN",
-   "home_score": "0",
-   "status": "TBD",
-   "date": "2027-02-19T05:00Z"
   },
   {
    "league": "MLB",
@@ -188,6 +173,16 @@
    "home_score": "0",
    "status": "2/19 - 1:10 PM EST",
    "date": "2027-02-19T18:10Z"
+  },
+  {
+   "league": "MLB",
+   "name": "STL @ MIA",
+   "away": "STL",
+   "away_score": "0",
+   "home": "MIA",
+   "home_score": "0",
+   "status": "2/19 - 1:10 PM EST",
+   "date": "2027-02-19T18:10Z"
   }
  ],
  "highlights": [
@@ -201,24 +196,24 @@
  "abet_lines": [
   {
    "event": "PHI @ WSH",
-   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2597h old]",
+   "note": "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2605h old]",
    "pp": 10.91,
    "books": 3,
-   "data_age_min": 155843
+   "data_age_min": 156278
   },
   {
    "event": "PHI @ WSH",
-   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2597h old]",
+   "note": "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2605h old]",
    "pp": 10.47,
    "books": 3,
-   "data_age_min": 155843
+   "data_age_min": 156278
   },
   {
    "event": "PHI @ WSH",
-   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2597h old]",
+   "note": "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2605h old]",
    "pp": 8.54,
    "books": 4,
-   "data_age_min": 155843
+   "data_age_min": 156278
   }
  ],
  "sources": {
@@ -229,16 +224,15 @@
  },
  "chat": [],
  "ticker_items": [
-  "BREAKING: Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
-  "BAL 30 - CIN 37 (Final/OT)",
   "WSH 0 - JAX 0 (1/2 - 4:30 PM EST)",
   "KC 0 - LAC 0 (1/2 - 8:00 PM EST)",
+  "BAL 30 - CIN 37 (Final/OT)",
   "NO 0 - ATL 0 (1/3 - 1:00 PM EST)",
-  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2597h old]",
-  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2597h old]",
-  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2597h old]",
+  "WSH Moneyline: 160 to 100 (3 books, 10.91pp, shorter) [events 2605h old]",
+  "PHI Moneyline: -222 to -137 (3 books, 10.47pp, longer) [events 2605h old]",
+  "WSH Run Line: -138 to -320 (4 books, 8.54pp, shorter) [events 2605h old]",
   "HIGHLIGHT: Brewers vs. Rays Game 5 Highlights",
-  "Mike's swing-and-a-miss actually looked like a swing-and-a-miss for once."
+  "Kurt Suzuki steps up with the Brewers down 5-1, and somehow they\u2019re still talking about a rain delay. Classic Rays drama."
  ],
- "script_hint": "Mike's swing-and-a-miss actually looked like a swing-and-a-miss for once.  [brain]"
+ "script_hint": "Kurt Suzuki steps up with the Brewers down 5-1, and somehow they\u2019re still talking about a rain delay. Classic Rays drama.  [brain]"
 }
